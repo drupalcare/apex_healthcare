@@ -1,4 +1,4 @@
-/* cspell:ignore brandrow */
+/* cspell:ignore brandrow useraccountmenu */
 /**
  * @file
  * APEX Healthcare: the header region (logo and site name), layout and type only.
@@ -7,8 +7,11 @@
  * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
  * Verdicts (CSS-10): SUB, Healthcare's own look; APEX has no setting for the logo
  * size or the branding gap. The fonts and the site name size are APEX settings,
- * written by mockup-to-spec.py. The mockup's emergency line and quick tasks rows
- * above the logo need an APEX header preset (BLOCKERS.md).
+ * written by mockup-to-spec.py. The mockup's emergency line and quick tasks row sit
+ * above the logo; APEX's header presets (default, default-center, default-stacked)
+ * only center the logo, so the three rows are laid out here as a grid. The
+ * appointment link stays a text link: its text format strips the class APEX's
+ * button needs (BLOCKERS.md).
  */
 
 @layer apex.subtheme {
@@ -25,5 +28,55 @@
 
   .hx-sc-site-logo .site-name {
     margin: 0;
+  }
+
+  /* Three rows, as in the mockup: the emergency line; the quick tasks and account links on the right; the logo on the left with search, the appointment button and the menu button on the right. */
+  .apex-header__inner:has(> .hx-sc-header-block-block-header-one) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    row-gap: var(--apex-px8);
+  }
+
+  .apex-header__inner > :where(.apex-skip-target) {
+    grid-area: 1 / 1;
+  }
+
+  .hx-sc-header-block-block-header-one {
+    grid-row: 1;
+    grid-column: 1 / -1;
+  }
+
+  .hx-sc-menu-block-nav-quick-tasks {
+    grid-row: 2;
+    grid-column: 1 / 3;
+    justify-self: end;
+  }
+
+  .apex-header__inner > :where([id$="-useraccountmenu"]) {
+    grid-row: 2;
+    grid-column: 3;
+  }
+
+  .hx-sc-site-logo {
+    grid-row: 3;
+    grid-column: 1;
+  }
+
+  .hx-sc-header-block-block-header-two {
+    grid-row: 3;
+    grid-column: 2;
+  }
+
+  .apex-header__inner > :where(.apex-header__utilities) {
+    grid-row: 3;
+    grid-column: 3;
+  }
+
+  /* Search and the appointment button side by side, 16px apart, as in the mockup. */
+  .hx-sc-header-block-block-header-two {
+    display: flex;
+    align-items: center;
+    gap: var(--apex-px16);
   }
 }
