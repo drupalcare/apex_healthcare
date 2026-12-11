@@ -9,9 +9,10 @@
  * size or the branding gap. The fonts and the site name size are APEX settings,
  * written by mockup-to-spec.py. The mockup's emergency line and quick tasks row sit
  * above the logo; APEX's header presets (default, default-center, default-stacked)
- * only center the logo, so the three rows are laid out here as a grid. The
- * appointment link stays a text link: its text format strips the class APEX's
- * button needs (BLOCKERS.md).
+ * only center the logo, so the three rows are laid out here as a grid. Search and
+ * the appointment request are a two-link menu (fw-header-actions); APEX does not
+ * style a button inside a nav, so their shapes are here and their colors in
+ * css/scheme/apex_healthcare-scheme.css.
  */
 
 @layer apex.subtheme {
@@ -63,7 +64,7 @@
     grid-column: 1;
   }
 
-  .hx-sc-header-block-block-header-two {
+  .hx-sc-menu-block-header-actions {
     grid-row: 3;
     grid-column: 2;
   }
@@ -73,10 +74,29 @@
     grid-column: 3;
   }
 
-  /* Search and the appointment button side by side, 16px apart, as in the mockup. */
-  .hx-sc-header-block-block-header-two {
-    display: flex;
+  /* Search and the appointment button side by side, 12px apart, as in the mockup. */
+  .hx-sc-menu-block-header-actions .apex-menu__menubar {
     align-items: center;
-    gap: var(--apex-px16);
+    gap: var(--apex-px12);
+  }
+
+  /* Search: a 46px round icon button with a 1px ring. */
+  .hx-sc-menu-block-header-actions .hx-header-action--search {
+    justify-content: center;
+    box-sizing: border-box;
+    inline-size: calc(var(--apex-px48) - var(--apex-px2));
+    block-size: calc(var(--apex-px48) - var(--apex-px2));
+    border-width: var(--apex-border-thin);
+    border-style: solid;
+    border-radius: 50%;
+  }
+
+  /* Request an appointment: a 46px pill button, 22px side padding, as in the mockup (the link is a button, not a menu item). */
+  .hx-sc-menu-block-header-actions .hx-header-action--appointment {
+    box-sizing: border-box;
+    min-block-size: calc(var(--apex-px48) - var(--apex-px2));
+    padding-inline: calc(var(--apex-px24) - var(--apex-px2));
+    border-radius: var(--apex-radius-full);
+    font-weight: var(--apex-font-semibold);
   }
 }

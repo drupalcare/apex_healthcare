@@ -1,0 +1,23 @@
+/**
+ * @file
+ * APEX Healthcare: color declarations of the theme's own CSS (website rule CSS-87).
+ *
+ * Only the scheme's own variables are read here; no color value and no new
+ * color variable (CSS-98). Attached last, as the apex_healthcare/scheme library.
+ */
+
+/* Header search: a ring in the heading color, as in the mockup. */
+.hx-sc-menu-block-header-actions .hx-header-action--search {
+  border-color: var(--r-heading);
+}
+
+/* Request an appointment: the region's button colors. */
+.hx-sc-menu-block-header-actions .hx-header-action--appointment {
+  color: var(--r-button-text);
+  background-color: var(--r-button-background);
+}
+
+.hx-sc-menu-block-header-actions .hx-header-action--appointment:hover {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
+}

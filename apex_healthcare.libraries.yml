@@ -8,3 +8,12 @@ global:
       css/pb/highlight-alert.css: {}
   dependencies:
     - apex_theme/global
+
+# Color declarations, kept apart from layout (website rule CSS-87); attached
+# after global in apex_healthcare.info.yml.
+scheme:
+  css:
+    theme:
+      css/scheme/apex_healthcare-scheme.css: {}
+  dependencies:
+    - apex_healthcare/global
