@@ -13,8 +13,8 @@
 
 @layer apex.subtheme {
   /* Column headings: the APEX xl text size (25px at desktop) semibold in the body font (mockup 27px), no space above the lines, as in the mockup. */
-  :where(nav-patients, nav-about, .hx-sc-menu-block-nav-patients, .hx-sc-menu-block-nav-about) h2 {
-    margin: 0 0 0;
+  :where(.hx-sc-menu-block-nav-patients, .hx-sc-menu-block-nav-about) h2 {
+    margin: 0;
     font-family: inherit;
     font-size: var(--apex-text-xl);
     font-weight: var(--apex-font-semibold);
@@ -35,6 +35,7 @@
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: var(--apex-px24);
+    padding-inline: 0;
   }
 
   .hx-sc-social-links .apex-social__icon {
@@ -44,5 +45,40 @@
 
   .hx-sc-social-links .apex-social__label {
     text-decoration-line: underline;
+  }
+
+  /* Footer logo: 56px high on a light tile with 8px around it and 12px corners, as in the mockup (tile color: css/scheme/apex_healthcare-scheme.css). */
+  .hx-sc-footer-logo .apex-branding__logo-svg {
+    display: inline-flex;
+    padding: var(--apex-px8);
+    border-radius: var(--apex-px12);
+  }
+
+  .hx-sc-footer-logo .apex-branding__logo-svg > :where(svg) {
+    inline-size: auto;
+    block-size: calc(var(--apex-px48) + var(--apex-px8));
+  }
+
+  /* Footer brand: the logo and the site name in one row, the name 26px body font, 14px after the tile, 12px above the text below, as in the mockup (name color: the scheme file). */
+  .hx-sc-footer-logo {
+    margin-block-end: var(--apex-px12);
+  }
+
+  .hx-sc-footer-logo .apex-branding__wrapper {
+    display: flex;
+    align-items: center;
+    gap: var(--apex-px14);
+  }
+
+  .hx-sc-footer-logo .site-name {
+    margin: 0;
+    font-family: var(--apex-font-global, inherit);
+    font-size: var(--apex-text-xl);
+    font-weight: var(--apex-font-normal);
+    line-height: var(--apex-leading-display);
+  }
+
+  .hx-sc-footer-logo .site-name-link {
+    text-decoration: none;
   }
 }
