@@ -1,0 +1,48 @@
+/**
+ * @file
+ * APEX Healthcare: the footer columns (headings, menus, social links), layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/healthcare/v001/home.html.
+ * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
+ * Verdicts (CSS-10): SUB, Healthcare's own look; APEX has no setting for the footer
+ * heading style or a menu shown as a column. The column widths are the APEX setting
+ * layout__footer_3col, written by mockup-to-spec.py. Contact lines drawn with icons
+ * are Paragraphs Bundles icons whose size is a field, never CSS (the icon list
+ * in Paragraphs Bundles replaces them).
+ */
+
+@layer apex.subtheme {
+  /* Column headings: the APEX xl text size (25px at desktop) semibold in the body font (mockup 27px), no space above the lines, as in the mockup. */
+  :where(nav-patients, nav-about, .hx-sc-menu-block-nav-patients, .hx-sc-menu-block-nav-about) h2 {
+    margin: 0 0 0;
+    font-family: inherit;
+    font-size: var(--apex-text-xl);
+    font-weight: var(--apex-font-semibold);
+  }
+  /* The footer menus: one link per line, 40px lines, the icon right before its words, as in the mockup. */
+  :where(.hx-sc-menu-block-nav-patients, .hx-sc-menu-block-nav-about) .apex-menu__menubar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  :where(.hx-sc-menu-block-nav-patients, .hx-sc-menu-block-nav-about) .apex-menu__link {
+    min-block-size: calc(var(--apex-px32) + var(--apex-px8));
+    text-decoration-line: underline;
+  }
+
+  /* Social links: small icons beside their names, side by side from the left, as in the mockup. */
+  .hx-sc-social-links .apex-social__list {
+    justify-content: flex-start;
+    gap: var(--apex-px24);
+  }
+
+  .hx-sc-social-links .apex-social__icon {
+    inline-size: var(--apex-px16);
+    block-size: var(--apex-px16);
+  }
+
+  .hx-sc-social-links .apex-social__label {
+    text-decoration-line: underline;
+  }
+}

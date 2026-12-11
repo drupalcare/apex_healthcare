@@ -1,0 +1,29 @@
+/* cspell:ignore brandrow */
+/**
+ * @file
+ * APEX Healthcare: the header region (logo and site name), layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/healthcare/v001/home.html (.brandrow).
+ * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
+ * Verdicts (CSS-10): SUB, Healthcare's own look; APEX has no setting for the logo
+ * size or the branding gap. The fonts and the site name size are APEX settings,
+ * written by mockup-to-spec.py. The mockup's emergency line and quick tasks rows
+ * above the logo need an APEX header preset (BLOCKERS.md).
+ */
+
+@layer apex.subtheme {
+  /* Logo 56px high, as in the mockup. */
+  .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
+    inline-size: auto;
+    block-size: calc(var(--apex-px48) + var(--apex-px8));
+  }
+
+  .hx-sc-site-logo .apex-branding__wrapper {
+    align-items: center;
+    gap: var(--apex-px8);
+  }
+
+  .hx-sc-site-logo .site-name {
+    margin: 0;
+  }
+}

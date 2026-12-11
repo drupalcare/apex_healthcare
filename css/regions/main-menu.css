@@ -1,0 +1,18 @@
+/* cspell:ignore mainmenu */
+/**
+ * @file
+ * APEX Healthcare: the main menu (in the primary navigation bar), layout only.
+ *
+ * Source: the approved mockup, mockups/view/healthcare/v001/home.html (#mainmenu).
+ * Verdicts (CSS-10): SUB; the variables are the ones apex_menu reads (CSS-94).
+ * The links spread across the bar by the block setting menu__alignment
+ * (space-between), written by mockup_frame.py.
+ */
+
+@layer apex.subtheme {
+  /* The arrow right after its label (24px), as in the mockup. */
+  .hx-sc-main-menu {
+    --apex-menu-toggler-size: var(--apex-px24);
+    --apex-menu-toggler-icon-size: var(--apex-px16);
+  }
+}
