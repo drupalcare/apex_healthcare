@@ -17,3 +17,11 @@ scheme:
       css/scheme/apex_healthcare-scheme.css: {}
   dependencies:
     - apex_healthcare/global
+
+# Location page printed as one visit card (print only; feature HC1).
+visit_card:
+  css:
+    theme:
+      css/print/visit-card.css: { media: print }
+  dependencies:
+    - apex_healthcare/global

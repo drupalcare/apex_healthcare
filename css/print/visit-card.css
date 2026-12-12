@@ -1,0 +1,43 @@
+/**
+ * @file
+ * APEX Healthcare: the location page printed as one visit card (print only, no screen change).
+ *
+ * Extends the print rules apex_theme already ships (the primary navigation, the
+ * overlays and the header utility are hidden by css/layout/apex-layout.css and
+ * css/components/header.css; text color comes from --apex-print-text in
+ * css/base/apex-base.css). This file hides only the regions those rules leave
+ * on the page. Every rule is scoped to the location content type and uses APEX
+ * region ids, never Paragraphs Bundles classes.
+ */
+
+@layer apex.subtheme {
+  @media print {
+    body.page-node-type-apex-location :is(#highlight, #header, #messages, #breadcrumb, #content-above, #footer-container, #nav-footer, #copyright) {
+      display: none !important;
+    }
+
+    /* Photos and artwork are decoration on the card; the facts are text. */
+    body.page-node-type-apex-location #main-middle :is(img, picture, video, svg) {
+      display: none !important;
+    }
+
+    /* The phone number prints as plain text, with no underline and no address added after it. */
+    body.page-node-type-apex-location #main-middle a[href^="tel:"] {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    body.page-node-type-apex-location #main-middle a[href^="tel:"]::after {
+      content: none;
+    }
+
+    /* Keep each fact with its label on one page. */
+    body.page-node-type-apex-location #main-middle dl > dt {
+      break-after: avoid;
+    }
+
+    body.page-node-type-apex-location #main-middle dl > dd {
+      break-inside: avoid;
+    }
+  }
+}

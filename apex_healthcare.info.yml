@@ -12,6 +12,7 @@ php: 8.3
 libraries:
   - apex_healthcare/global
   - apex_healthcare/scheme
+  - apex_healthcare/visit_card
 
 # The 28 regions of apex_theme, declared again because Drupal does not
 # inherit regions from a base theme.
