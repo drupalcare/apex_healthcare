@@ -21,3 +21,13 @@
   color: var(--r-button-text-hover);
   background-color: var(--r-button-background-hover);
 }
+
+/* The footer logo tile: the region's form background, as the mockup's tile. */
+.hx-sc-footer-logo .apex-branding__logo-svg {
+  background-color: var(--r-form-background);
+}
+
+/* Footer brand name (css/regions/footer.css sets its size): the footer's heading color, as in the mockup. */
+.hx-sc-footer-logo .site-name-link {
+  color: var(--r-heading);
+}
