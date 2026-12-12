@@ -93,8 +93,10 @@
 
   /* Request an appointment: a 46px pill button, 22px side padding, as in the mockup (the link is a button, not a menu item). */
   .hx-sc-menu-block-header-actions .hx-header-action--appointment {
+    align-items: center;
     box-sizing: border-box;
-    min-block-size: calc(var(--apex-px48) - var(--apex-px2));
+    block-size: calc(var(--apex-px48) - var(--apex-px2));
+    padding-block: 0;
     padding-inline: calc(var(--apex-px24) - var(--apex-px2));
     border-radius: var(--apex-radius-full);
     font-weight: var(--apex-font-semibold);
