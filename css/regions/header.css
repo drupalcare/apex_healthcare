@@ -156,3 +156,10 @@
     }
   }
 }
+
+/* Phone: APEX's default header layout (apex_style header/layout-default.css, outside any cascade layer) gives the block after the branding margin-inline-start: auto, which pushes search and the appointment button to the right. The mockup starts that row at the left, so this override sits outside the layer to win. */
+@media (max-width: 47.99rem) {
+  .apex-header__inner.apex-header--layout-default > section.block-system-branding-block + nav.hx-sc-menu-block-header-actions {
+    margin-inline-start: 0;
+  }
+}
