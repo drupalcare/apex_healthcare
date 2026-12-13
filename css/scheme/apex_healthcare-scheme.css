@@ -3,8 +3,9 @@
  * @file
  * APEX Healthcare: color declarations of the theme's own CSS (website rule CSS-87).
  *
- * Only the scheme's own variables are read here; no color value and no new
- * color variable (CSS-98). Attached last, as the apex_healthcare/scheme library.
+ * The scheme's own variables are read here, except the home page section roles
+ * below, which carry the mockup's own hex values as the existing --r-* roles
+ * (owner order 2026-12-13). Attached last, as the apex_healthcare/scheme library.
  */
 
 /* Header search: a ring in the heading color, as in the mockup. */
@@ -34,18 +35,54 @@
 }
 
 /*
- * Home page content sections (css/pb/sections.css sets their layout). The tinted
- * sections use the mockup's tint band: the primary color at 11% over the light ink
- * (mockup #e4ecf6), its link a darker teal (mockup #1d6566) and its rule the dark ink
- * at 25% over the light ink (mockup #c9d3df).
+ * Home page content sections (css/pb/sections.css sets their layout). The mockup's
+ * own roles (home.html, .apex-main and .band--tint/.band--white), set as the
+ * region roles on the home page only: page ground #f9f9f9, link #1d6566, rule
+ * #c9d3df, form ground #ffffff. The tinted bands (slideshow, pull quote, visiting
+ * card, the emergency card) use the tint #e4ecf6; the white bands (tabs, figures,
+ * library, classes, each with its heading paragraph) use #ffffff.
  */
+.hx-pg-home .apex-main {
+  --r-background: #f9f9f9;
+  --r-link: #1d6566;
+  --r-border: #c9d3df;
+  --r-form-background: #fff;
+}
+
 .hx-sc-band-slideshow-tide,
 .hx-sc-prose-simple-pull-quote,
 .hx-sc-band-card-two-columns-overlap {
-  --r-background: color-mix(in sRGB, var(--apex-scheme-primary) 11%, var(--apex-scheme-ink-light));
-  --r-link: color-mix(in sRGB, var(--apex-scheme-secondary) 80%, black);
-  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-dark) 25%, var(--apex-scheme-ink-light));
+  --r-background: #e4ecf6;
+  --r-link: #1d6566;
+  --r-border: #c9d3df;
+  --r-form-background: #fff;
   --pb-tx: var(--r-text);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+.hx-sc-tabs-text-side,
+.hx-sc-features-grid-figures,
+.hx-sc-rows-vvjt-contents,
+.hx-sc-faq-accordion-timeline,
+.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-side),
+.hx-sc-prose-simple:has(+ .hx-sc-features-grid-figures),
+.hx-sc-features-grid-figures + .hx-sc-prose-simple,
+.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjt-contents),
+.hx-sc-prose-simple:has(+ .hx-sc-faq-accordion-timeline) {
+  --r-background: #fff;
+  --r-link: #1d6566;
+  --r-border: #c9d3df;
+  --r-form-background: #fff;
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+/* The one figure that missed its goal: the mockup's .fig--worse (#f9e3d7). */
+.hx-it-content-home-stats-visits-2-i3 .pb-simple__inner {
+  --r-background: #f9e3d7;
 
   color: var(--r-text);
   background-color: var(--r-background);
@@ -59,6 +96,8 @@
 }
 
 .hx-it-content-home-cards-care-2-i1.pb-image {
+  --r-background: #e4ecf6;
+
   border-color: var(--apex-scheme-accent);
   background-color: var(--r-background);
 }

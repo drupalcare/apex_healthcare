@@ -1,3 +1,4 @@
+/* cspell:ignore basebar */
 /**
  * @file
  * APEX Healthcare: the footer menu row (the nav_footer region), layout only.
@@ -7,13 +8,28 @@
  */
 
 @layer apex.subtheme {
-  /* One row from the left, 24px between links, labels underlined, as in the mockup. */
+  /* The row: 12px above and below, a 1px line and 12px inside it, as in the mockup (.basebar, .basebar nav). */
+  .apex-nav-footer .apex-container__inner {
+    padding-block: var(--apex-px12);
+  }
+
+  .hx-sc-menu-block-footer-menu {
+    --apex-menu-padding-block: 0;
+    --apex-menu-padding-inline: 0;
+
+    padding-block-start: var(--apex-px12);
+    border-block-start: var(--apex-border-thin) solid var(--r-border);
+  }
+
+  /* One row from the left, 28px (24px + 4px) between links, 40px lines, normal weight, labels underlined, as in the mockup (.basebar ul gap 0 28px; nav a min-height 40px). */
   .hx-sc-menu-block-footer-menu .apex-menu__menubar {
     justify-content: flex-start;
-    gap: 0 var(--apex-px24);
+    gap: 0 calc(var(--apex-px24) + var(--apex-px4));
   }
 
   .hx-sc-menu-block-footer-menu .apex-menu__link {
+    min-block-size: calc(var(--apex-px32) + var(--apex-px8));
+    font-weight: var(--apex-font-normal);
     text-decoration-line: underline;
   }
 }

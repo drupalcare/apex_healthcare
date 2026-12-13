@@ -1,3 +1,4 @@
+/* cspell:ignore copybar */
 /**
  * @file
  * APEX Healthcare: the footer columns (headings, menus, social links), layout and type only.
@@ -12,6 +13,13 @@
  */
 
 @layer apex.subtheme {
+  /* Footer, footer menu and copyright text stay 18px on a phone, as in the mockup (body: 1.125rem at every width); APEX's fluid base would make it 15px. */
+  :where(.apex-footer, .apex-nav-footer, .apex-copyright, .apex-nav-primary) {
+    --apex-text-base: 1.125rem;
+
+    font-size: 1.125rem;
+  }
+
   /* Column headings: 27px (24px + 2px + 1px, no token) semibold in the body font, no space above the lines, as in the mockup. */
   :where(.hx-sc-menu-block-nav-patients, .hx-sc-menu-block-nav-about) h2 {
     margin: 0;
@@ -39,16 +47,24 @@
   /* Social links: small icons beside their names, side by side from the left, as in the mockup. */
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
-    gap: var(--apex-px24);
+    gap: 0 calc(var(--apex-px24) + var(--apex-px4));
+    padding-block: 0;
+    padding-inline: 0;
+  }
+
+  .hx-sc-social-links .apex-social__link {
+    gap: 0.4em;
+    min-block-size: calc(var(--apex-px32) + var(--apex-px8));
     padding-inline: 0;
   }
 
   .hx-sc-social-links .apex-social__icon {
-    inline-size: var(--apex-px16);
-    block-size: var(--apex-px16);
+    inline-size: 1em;
+    block-size: 1em;
   }
 
   .hx-sc-social-links .apex-social__label {
+    font-size: inherit;
     text-decoration-line: underline;
   }
 
@@ -64,9 +80,9 @@
     block-size: calc(var(--apex-px48) + var(--apex-px8));
   }
 
-  /* Footer brand: the logo and the site name in one row, the name 26px body font, 14px after the tile, 12px above the text below, as in the mockup (name color: the scheme file). */
+  /* Footer brand: the logo and the site name in one row, the name 26px body font, 14px after the tile, the list right under it, as in the mockup (name color: the scheme file). */
   .hx-sc-footer-logo {
-    margin-block-end: var(--apex-px12);
+    margin-block-end: 0;
   }
 
   .hx-sc-footer-logo .apex-branding__wrapper {
@@ -85,5 +101,48 @@
 
   .hx-sc-footer-logo .site-name-link {
     text-decoration: none;
+  }
+
+  /* The footer block: 48px above and 24px below the columns, 32px between them, no extra slot padding, as in the mockup (.foot: gap 32px; padding-block 48px 24px). */
+  .apex-footer .apex-footer__inner {
+    column-gap: var(--apex-px32);
+    padding-block: var(--apex-px48) var(--apex-px24);
+  }
+
+  .apex-footer .apex-footer__slot-inner {
+    padding-block: 0;
+  }
+
+  /* The copyright row: 16px text (the link inherits it) and 14px above and below, as in the mockup (.copybar: padding-block 14px; font-size 1rem). */
+  .apex-copyright .apex-container__inner {
+    padding-block: var(--apex-px14);
+  }
+
+  .hx-sc-copyright .apex-copyright-block {
+    font-size: var(--apex-px16);
+  }
+
+  .hx-sc-copyright .apex-copyright-block a {
+    font-size: inherit;
+  }
+
+  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it (mockup .copybar: flex-wrap, space-between, gap 8px 32px). */
+  @media (max-width: 47.99rem) {
+    .hx-sc-copyright .apex-copyright-block {
+      text-align: start;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary {
+      gap: var(--apex-px8);
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right {
+      display: block;
+      text-align: end;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right > span {
+      display: inline;
+    }
   }
 }

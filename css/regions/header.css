@@ -16,6 +16,13 @@
  */
 
 @layer apex.subtheme {
+  /* The header text stays 18px on a phone, as in the mockup (body: 1.125rem at every width); APEX's fluid base would make it 15px. */
+  .apex-header {
+    --apex-text-base: 1.125rem;
+
+    font-size: 1.125rem;
+  }
+
   /* Logo 56px high, as in the mockup. */
   .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
     inline-size: auto;
@@ -24,7 +31,7 @@
 
   .hx-sc-site-logo .apex-branding__wrapper {
     align-items: center;
-    gap: var(--apex-px8);
+    gap: var(--apex-px14);
   }
 
   .hx-sc-site-logo .site-name {
@@ -36,7 +43,13 @@
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto auto;
     align-items: center;
-    row-gap: var(--apex-px8);
+    gap: 0;
+    padding-block: 0 calc(var(--apex-px24) - var(--apex-px2));
+  }
+
+  /* The logo row sits 14px under the quick tasks, as in the mockup (.brandrow: padding-block 14px). */
+  .apex-header__inner > :where(.hx-sc-site-logo, .hx-sc-menu-block-header-actions, .apex-header__utilities) {
+    margin-block-start: var(--apex-px14);
   }
 
   .apex-header__inner > :where(.apex-skip-target) {
@@ -115,5 +128,31 @@
 
   .hx-sc-menu-block-nav-quick-tasks .apex-menu__link {
     min-block-size: calc(var(--apex-px32) + var(--apex-px8));
+  }
+
+  /* Phone: the logo and name on one row, search and the appointment button on their own row under them, from the left; quick tasks from the left (mockup, max-width 47.99rem). */
+  @media (max-width: 47.99rem) {
+    .apex-header__inner > :where(.hx-sc-site-logo) {
+      grid-column: 1 / -1;
+    }
+
+    .hx-sc-menu-block-header-actions {
+      grid-row: 4;
+      grid-column: 1 / -1;
+      justify-self: start;
+    }
+
+    .hx-sc-menu-block-nav-quick-tasks {
+      grid-column: 1 / -1;
+      justify-self: start;
+    }
+
+    .hx-sc-menu-block-nav-quick-tasks .apex-menu__menubar {
+      justify-content: flex-start;
+    }
+
+    .hx-sc-site-logo .site-name {
+      font-size: 1.375rem;
+    }
   }
 }

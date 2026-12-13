@@ -321,3 +321,52 @@
     gap: var(--apex-px24);
   }
 }
+
+/* Footer address and phone lines (footer_first): Paragraphs Bundles styles these paragraphs and links outside any layer, so
+ * these rules are outside the layers too. Each line is a 40px row, the 18px icon .4em before its words, no paragraph
+ * spacing, as in the mockup (home.html .foot a: inline-flex, gap .4em, min-height 40px). */
+.hx-sc-footer-block > .paragraph {
+  margin: 0;
+}
+
+.hx-sc-footer-block .pb-icon .pb-content__full {
+  align-items: center;
+  min-block-size: 40px;
+  gap: 0.4em;
+}
+
+/* 18px icons (1.125rem): the paragraph's own icon size rule (#pb-icon-N, 1rem) sets the font size, so em does not work here. */
+.hx-sc-footer-block .icon-wrapper,
+.hx-sc-footer-block .pb-svg,
+.hx-sc-footer-block .pb-svg svg {
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+}
+
+.hx-sc-footer-block .field p {
+  margin: 0;
+}
+
+.hx-sc-footer-block .field a {
+  text-decoration-line: underline;
+}
+
+/* The emergency line at the top of the header: a 40px row, semibold, the 18px icon .5em before the words, as in the
+ * mockup (.alarm p: min-height 40px; font-weight 600; gap .5em). Outside the layers, because Paragraphs Bundles sets
+ * this paragraph outside any layer. */
+.hx-sc-header-block-block-header-one .pb-content__full {
+  align-items: center;
+  min-block-size: 40px;
+}
+
+.hx-sc-header-block-block-header-one p {
+  font-weight: 600;
+}
+
+/* 18px icons (1.125rem): the paragraph's own icon size rule (#pb-icon-N, 1rem) sets the font size, so em does not work here. */
+.hx-sc-header-block-block-header-one .icon-wrapper,
+.hx-sc-header-block-block-header-one .pb-svg,
+.hx-sc-header-block-block-header-one .pb-svg svg {
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+}

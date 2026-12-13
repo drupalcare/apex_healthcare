@@ -1,6 +1,6 @@
 name: 'APEX Healthcare'
 type: theme
-description: 'Sub-theme of APEX Theme for healthcare providers.'
+description: 'Sub-theme of APEX Theme for healthcare providers. <a href="https://docs.flashwebcenter.com/apex-healthcare">Documentation</a>, <a href="https://healthcare.flashwebcenter.com">Live demo</a>'
 package: APEX
 base theme: apex_theme
 core_version_requirement: ^11.3 || ^12

@@ -12,6 +12,11 @@
  */
 
 @layer apex.subtheme {
+  /* The bar has a 1px line above and below, as in the mockup (.apex-nav-primary: border-block 1px solid var(--r-border)); 54px links + 2px = 56px. */
+  .apex-nav-primary {
+    border-block: var(--apex-border-thin) solid var(--r-border);
+  }
+
   /* The arrow right after its label (24px), as in the mockup. */
   .hx-sc-main-menu {
     --apex-menu-toggler-size: var(--apex-px24);
