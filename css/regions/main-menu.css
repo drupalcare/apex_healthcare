@@ -6,7 +6,9 @@
  * Source: the approved mockup, mockups/view/healthcare/v001/home.html (#mainmenu).
  * Verdicts (CSS-10): SUB; the variables are the ones apex_menu reads (CSS-94).
  * The links spread across the bar by the block setting menu__alignment
- * (space-between), written by mockup_frame.py.
+ * (space-between), written by mockup_frame.py. Menu padding, font size and the
+ * current-page weight are the variables and rule apex_menu reads
+ * (apex_menu/css/base/apex-menu-variables.css:46-47, :122, :202-205).
  */
 
 @layer apex.subtheme {
@@ -14,5 +16,23 @@
   .hx-sc-main-menu {
     --apex-menu-toggler-size: var(--apex-px24);
     --apex-menu-toggler-icon-size: var(--apex-px16);
+  }
+
+  /* Links with no padding, 17px (16px + 1px), 54px tall, as in the mockup (#mainmenu a). */
+  .hx-sc-main-menu {
+    --apex-menu-padding-block: 0;
+    --apex-menu-padding-inline: 0;
+    --apex-menu-font-size: calc(var(--apex-px16) + var(--apex-border-thin));
+  }
+
+  .hx-sc-main-menu .apex-menu__link {
+    min-block-size: calc(var(--apex-px48) + var(--apex-px6));
+  }
+
+  /* The current page is not bolder than the other links in the mockup. */
+  .hx-sc-main-menu ul.apex-menu__menubar li > a.is-active,
+  .hx-sc-main-menu ul.apex-menu__menubar li.is-active > a,
+  .hx-sc-main-menu ul.apex-menu__menubar li.is-active > button {
+    font-weight: var(--apex-font-normal);
   }
 }

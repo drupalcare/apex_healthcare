@@ -101,4 +101,19 @@
     border-radius: var(--apex-radius-full);
     font-weight: var(--apex-font-semibold);
   }
+
+  /* Quick tasks row: 16px links with no padding, 40px lines, 24px apart, as in the mockup (.tasks ul). */
+  .hx-sc-menu-block-nav-quick-tasks {
+    --apex-menu-padding-block: 0;
+    --apex-menu-padding-inline: 0;
+    --apex-menu-font-size: var(--apex-px16);
+  }
+
+  .hx-sc-menu-block-nav-quick-tasks .apex-menu__menubar {
+    gap: 0 var(--apex-px24);
+  }
+
+  .hx-sc-menu-block-nav-quick-tasks .apex-menu__link {
+    min-block-size: calc(var(--apex-px32) + var(--apex-px8));
+  }
 }

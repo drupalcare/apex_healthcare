@@ -12,14 +12,19 @@
  */
 
 @layer apex.subtheme {
-  /* Column headings: the APEX xl text size (25px at desktop) semibold in the body font (mockup 27px), no space above the lines, as in the mockup. */
+  /* Column headings: 27px (24px + 2px + 1px, no token) semibold in the body font, no space above the lines, as in the mockup. */
   :where(.hx-sc-menu-block-nav-patients, .hx-sc-menu-block-nav-about) h2 {
     margin: 0;
     font-family: inherit;
-    font-size: var(--apex-text-xl);
+    font-size: calc(var(--apex-px24) + var(--apex-px2) + var(--apex-border-thin));
     font-weight: var(--apex-font-semibold);
   }
   /* The footer menus: one link per line, 40px lines, the icon right before its words, as in the mockup. */
+  :where(.hx-sc-menu-block-nav-patients, .hx-sc-menu-block-nav-about) {
+    --apex-menu-padding-block: 0;
+    --apex-menu-padding-inline: 0;
+  }
+
   :where(.hx-sc-menu-block-nav-patients, .hx-sc-menu-block-nav-about) .apex-menu__menubar {
     flex-direction: column;
     align-items: flex-start;
