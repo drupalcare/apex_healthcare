@@ -1,0 +1,323 @@
+/* cspell:ignore vvjt */
+
+/**
+ * @file
+ * APEX Healthcare: the home page content sections, layout and type only (sections round 1).
+ *
+ * Source: mockups/view/healthcare/v001/home.html, its .band, .sec-head, .ways, .docs,
+ * .figs, #loc, .band--sheet, the swatch carousel, #cls and .vvjt rules and the
+ * @media blocks (min-width 62rem, 48rem and 36rem to 61.99rem).
+ * Colors are in css/scheme/apex_healthcare-scheme.css (CSS-87).
+ * Outside any cascade layer because Paragraphs Bundles' own CSS is outside any layer and
+ * resets links and buttons inside `.paragraphs-bundles` with `all: unset`
+ * (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99). Selectors name the hx-sc
+ * section class and PB classes at 0,2,0 or less; only the rules that must beat a pattern
+ * stylesheet written with four or five classes are stronger (CSS-88 exception for css/pb/).
+ * Type sizes use the --apex-text-* scale (apex_theme css/base/apex-tokens.css:41-48);
+ * fixed steps use --apex-px* (css/base/apex-variables.css:102-114). The mockup's
+ * clamp() band padding has no token and is kept.
+ * Verdicts (CSS-10): SUB. Not here (PB settings, content or scheme): hero height, the
+ * two-column pairs (gallery with quote, library with classes), band grounds that
+ * run past the content width, the heading font, content classes chip, unit and care--light.
+ */
+
+/* Section headings are 40px at 1440 and 28px at 390 (mockup h2, measured by the lead 2026-12-12). The theme's h2 size token resolves to 44px here, so the
+   variable is set on .apex-page (where :83-85 declares it, layer apex.tokens; outside any layer wins);
+   :166-167 reads it. */
+.hx-pg-home .apex-page {
+  --apex-h2-font-size: clamp(1.75rem, 1.471rem + 1.143vw, 2.5rem);
+}
+
+/* Section headings take the heading color: paragraphs_bundles css/paragraphs-bundles-custom.css:119-121
+   (0,2,0) makes them inherit the text color. 0,3,1 wins; dark bands set --r-heading to light ink. */
+.hx-pg-home .paragraphs-bundles .pb-ui-inner h2 {
+  color: var(--r-heading);
+}
+
+/* Section heading row: the h2 on the left, the "more" link on the right, 24px under it. */
+.paragraphs-bundles.hx-sc-prose-simple .pb-content__full.pb-content__full {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--apex-px4) var(--apex-px24);
+}
+
+.paragraphs-bundles.hx-sc-prose-simple .pb-content__full :is(h2, h2.pb-content__title) {
+  margin: 0;
+  font-size: var(--apex-h2-font-size);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+/* A heading starts a section: two band paddings of space above, 24px below. */
+.paragraphs-bundles.pb-sl.hx-sc-prose-simple:has(h2.pb-content__title) {
+  padding-block: clamp(80px, 10vw, 144px) var(--apex-px24);
+}
+
+/* The sample note under a section sits 24px below it. */
+.hx-sc-prose-simple:not(:has(h2)) {
+  margin-block-start: var(--apex-px24);
+}
+
+/* The tinted sections carry their own band padding. */
+.paragraphs-bundles.pb-sl.hx-sc-band-slideshow-tide.hx-sc-band-slideshow-tide:not(.pb-sl-none),
+.paragraphs-bundles.pb-sl.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote:not(.pb-sl-none),
+.paragraphs-bundles.pb-sl.hx-sc-band-card-two-columns-overlap.hx-sc-band-card-two-columns-overlap:not(.pb-sl-none) {
+  padding-block: clamp(40px, 5vw, 72px);
+}
+
+/* Hero: the kicker is 16px (mockup .pb-content__kicker); the button is a 46px pill. */
+.paragraphs-bundles.pb-hero.hx-sc-hero-mist.pb-pattern--hero-mist .pb-hero__text-inner .pb-content__kicker {
+  font-size: var(--apex-text-base);
+}
+
+.hx-sc-hero-mist .pb-hero__action .button {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 46px;
+  padding: var(--apex-px8) 22px;
+  text-decoration: none;
+  border-radius: 99px;
+  font-weight: 600;
+}
+
+/* Four ways to be seen: cards with a 6px top rule, picture on top, 20px corners. */
+.hx-sc-features-grid-layout .pb-grid__wrapper {
+  align-items: stretch;
+}
+
+.hx-sc-features-grid-layout .pb-image {
+  overflow: hidden;
+  block-size: 100%;
+  border-block-start: 6px solid;
+  border-radius: 20px;
+}
+
+.hx-sc-features-grid-layout .pb-image__inner {
+  block-size: 100%;
+  padding: 0 0 var(--apex-px24);
+}
+
+.hx-sc-features-grid-layout .pb-image__wrapper img {
+  inline-size: 100%;
+}
+
+.paragraphs-bundles.hx-sc-features-grid-layout .pb-grid__wrapper .pb-image__inner .pb-content__title {
+  margin: 20px var(--apex-px24) var(--apex-px8);
+  font-size: var(--apex-text-xl);
+  font-weight: 600;
+}
+
+.hx-sc-features-grid-layout .pb-image__desc {
+  padding-inline: var(--apex-px24);
+}
+
+.hx-sc-features-grid-layout .pb-image__desc a {
+  font-weight: 600;
+}
+
+.hx-it-content-home-cards-care-2-i1 .pb-image__desc p {
+  font-size: var(--apex-text-xl);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* Doctors: the portrait on top, the name under it, 6px top rule, 20px corners. */
+.hx-sc-features-grid-icon-cards .pb-icon__inner {
+  overflow: hidden;
+  block-size: 100%;
+  padding: 0 0 var(--apex-px24);
+  border-block-start: 6px solid;
+  border-radius: 20px;
+}
+
+.hx-sc-features-grid-icon-cards .pb-icon__header {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.hx-sc-features-grid-icon-cards .icon-wrapper {
+  order: -1;
+  margin: 0;
+}
+
+.hx-sc-features-grid-icon-cards .icon-wrapper img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  max-inline-size: none;
+  max-block-size: none;
+  aspect-ratio: 4 / 3;
+}
+
+.paragraphs-bundles.pb-sl-grid--icon-cards.hx-sc-features-grid-icon-cards .pb-icon__header .pb-content__title {
+  margin-block: var(--apex-px16) var(--apex-px4);
+  padding-inline: var(--apex-px24);
+  text-align: start;
+  font-size: var(--apex-text-xl);
+  font-weight: 600;
+}
+
+.hx-sc-features-grid-icon-cards .field--name-pb-content-body,
+.hx-sc-features-grid-icon-cards .field--name-pb-content-link {
+  padding-inline: var(--apex-px24);
+  text-align: start;
+}
+
+.hx-sc-features-grid-icon-cards .field--name-pb-content-link {
+  margin-block-start: var(--apex-px12);
+  font-weight: 600;
+}
+
+/* Figures: 4px rule on top, square corners, the number 52px. */
+.hx-sc-features-grid-figures .pb-simple__inner {
+  block-size: 100%;
+  padding: var(--apex-px24);
+  text-align: start;
+  border-block-start: 4px solid;
+  border-radius: 0;
+}
+
+/* The figure title reads --apex-text-4xl (pb-sl-grid--figures.css:14); the 52px figure is set there. */
+.hx-sc-features-grid-figures {
+  --apex-text-4xl: clamp(2.5rem, 2rem + 2vw, 3.25rem);
+}
+
+.paragraphs-bundles.hx-sc-features-grid-figures .pb-grid__wrapper .pb-content__title {
+  line-height: 1.1;
+}
+
+/* Find a location: the panel with a 6px top rule and 20px corners; the tab list 32% wide. */
+.hx-sc-tabs-text-side .pb-tabs__panels {
+  padding: clamp(20px, 3vw, 40px);
+  border-block-start: 6px solid;
+  border-radius: 20px;
+}
+
+.paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panels .pb-tabs__panel .pb-content__title {
+  font-size: var(--apex-text-2xl);
+  font-weight: 600;
+}
+
+.paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__tabset .pb-tabs__tablist .pb-tabs__tab {
+  gap: var(--apex-px12);
+  padding: var(--apex-px12) var(--apex-px16);
+  font-size: var(--apex-text-lg);
+}
+
+.hx-sc-tabs-text-side .field--name-pb-content-link {
+  margin-block-start: var(--apex-px16);
+  font-weight: 600;
+}
+
+.hx-sc-tabs-text-side .pb-tabs__panels img {
+  block-size: 100%;
+}
+
+@media (min-width: 62rem) {
+  .hx-sc-tabs-text-side .pb-tabs__tabset {
+    align-items: stretch;
+  }
+
+  .hx-sc-tabs-text-side .pb-tabs__tablist {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    inline-size: 32%;
+    block-size: auto;
+  }
+
+  .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__tabset .pb-tabs__tablist .pb-tabs__tab {
+    flex: 1;
+  }
+}
+
+/* The bill band: a sheet with the picture beside the words, 20px corners (no overlay). */
+.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet.pb-pattern--image-background-side-sheet {
+  display: block;
+  overflow: hidden;
+  min-block-size: 0;
+  border-radius: 20px;
+}
+
+.hx-sc-band-image-background-side-sheet .pb-svg--background {
+  position: static;
+  display: block;
+  block-size: auto;
+}
+
+.hx-sc-band-image-background-side-sheet .pb-svg--background img {
+  block-size: auto;
+  aspect-ratio: 5 / 3;
+}
+
+.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet.pb-pattern--image-background-side-sheet > .pb-ui-inner.pb-image-background__inner {
+  inline-size: auto;
+  margin: 0;
+}
+
+@media (min-width: 62rem) {
+  .paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet.pb-pattern--image-background-side-sheet {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+}
+
+/* What we treat: the swatch carousel's slide title is 20px. */
+.hx-sc-band-carousel-swatch.pb-carousel.pb-u-horizontal-carousel .pb-carousel__slide .pb-content__title {
+  font-size: var(--apex-text-lg);
+}
+
+.hx-sc-band-carousel-swatch.pb-carousel.pb-u-horizontal-carousel .pb-carousel__slide .pb-image__desc {
+  min-block-size: calc(3.3em + 8px);
+}
+
+/* Library tabs: 48px buttons, a padded panel with 20px corners. */
+.hx-sc-rows-vvjt-contents .vvjt-button.vvjt-button {
+  min-block-size: 48px;
+}
+
+.hx-sc-rows-vvjt-contents .tab-panes {
+  inline-size: 100%;
+  min-block-size: 272px;
+  padding: clamp(20px, 3vw, 36px);
+  border-radius: 20px;
+}
+
+/* Classes: the accordion buttons are 18px with 16px side padding. */
+.paragraphs-bundles.hx-sc-faq-accordion-timeline .pb-accordion__button.pb-ui-btn {
+  padding-inline: var(--apex-px16);
+  font-size: var(--apex-text-lg);
+}
+
+/* Visiting: the text card has 56px above and below at 992px and wider; no overlap. */
+.paragraphs-bundles.pb-card.hx-sc-band-card-two-columns-overlap.pb-pattern--card-two-columns-overlap > .pb-ui-inner > .pb-content__full.pb-content__full {
+  --pb-pattern-overlap: 0px;
+}
+
+@media (min-width: 62rem) {
+  .hx-sc-band-card-two-columns-overlap .pb-card-text-section > .pb-ui-inner {
+    padding-block: 56px;
+  }
+
+  .hx-sc-band-card-two-columns-overlap img {
+    inline-size: 100%;
+    aspect-ratio: 1.68;
+    object-fit: cover;
+    object-position: 50% 70%;
+  }
+}
+
+@media (min-width: 36rem) and (max-width: 61.99rem) {
+  /* The picture rows (four ways, doctors) are two columns at the tablet width. */
+  .hx-sc-features-grid-layout .pb-grid__wrapper,
+  .hx-sc-features-grid-icon-cards .pb-grid__wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--apex-px24);
+  }
+}

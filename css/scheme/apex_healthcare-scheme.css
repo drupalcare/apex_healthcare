@@ -1,3 +1,4 @@
+/* cspell:ignore vvjt */
 /**
  * @file
  * APEX Healthcare: color declarations of the theme's own CSS (website rule CSS-87).
@@ -30,4 +31,96 @@
 /* Footer brand name (css/regions/footer.css sets its size): the footer's heading color, as in the mockup. */
 .hx-sc-footer-logo .site-name-link {
   color: var(--r-heading);
+}
+
+/*
+ * Home page content sections (css/pb/sections.css sets their layout). The tinted
+ * sections use the mockup's tint band: the primary color at 11% over the light ink
+ * (mockup #e4ecf6), its link a darker teal (mockup #1d6566) and its rule the dark ink
+ * at 25% over the light ink (mockup #c9d3df).
+ */
+.hx-sc-band-slideshow-tide,
+.hx-sc-prose-simple-pull-quote,
+.hx-sc-band-card-two-columns-overlap {
+  --r-background: color-mix(in sRGB, var(--apex-scheme-primary) 11%, var(--apex-scheme-ink-light));
+  --r-link: color-mix(in sRGB, var(--apex-scheme-secondary) 80%, black);
+  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-dark) 25%, var(--apex-scheme-ink-light));
+  --pb-tx: var(--r-text);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+/* Cards (four ways, doctors): white, a rule in the teal (the emergency card in the accent). */
+.hx-sc-features-grid-layout .pb-image,
+.hx-sc-features-grid-icon-cards .pb-icon__inner {
+  border-color: var(--apex-scheme-secondary);
+  background-color: var(--apex-scheme-ink-light);
+}
+
+.hx-it-content-home-cards-care-2-i1.pb-image {
+  border-color: var(--apex-scheme-accent);
+  background-color: var(--r-background);
+}
+
+.hx-sc-features-grid-layout .pb-content__title,
+.hx-sc-features-grid-icon-cards .pb-content__title,
+.hx-sc-features-grid-figures .pb-content__title {
+  color: var(--r-heading);
+}
+
+.hx-sc-features-grid-figures .pb-simple__inner {
+  border-color: var(--r-heading);
+}
+
+.hx-sc-tabs-text-side .pb-tabs__panels,
+.hx-sc-rows-vvjt-contents .tab-panes {
+  background-color: color-mix(in sRGB, var(--r-heading) 7%, var(--r-background));
+}
+
+.hx-sc-tabs-text-side .pb-tabs__panels {
+  border-color: var(--apex-scheme-secondary);
+}
+
+/* Bill band: the sheet is white (mockup .band--sheet). */
+.hx-sc-band-image-background-side-sheet.pb-image-background {
+  background-color: var(--apex-scheme-ink-light);
+}
+
+/* Swatch carousel: the primary color for the stage and the caption bars, light ink on them. */
+.hx-sc-band-carousel-swatch.pb-carousel.pb-u-horizontal-carousel {
+  --pb-pattern-stage-bg: var(--apex-scheme-primary);
+}
+
+.hx-sc-band-carousel-swatch.pb-carousel.pb-u-horizontal-carousel .pb-carousel__slide .pb-image__desc,
+.hx-sc-band-carousel-swatch.pb-carousel.pb-u-horizontal-carousel .pb-carousel__slide .pb-content__title::before {
+  background-color: var(--apex-scheme-primary);
+}
+
+.hx-sc-band-carousel-swatch.pb-carousel.pb-u-horizontal-carousel .pb-carousel__slide .pb-content__title {
+  color: var(--apex-scheme-ink-light);
+}
+
+/* Library tabs: outlined buttons, the chosen one in the primary color. */
+.hx-sc-rows-vvjt-contents .vvjt-button.vvjt-button {
+  color: var(--r-heading);
+  border: 1px solid var(--r-border);
+  background-color: var(--r-form-background);
+}
+
+.hx-sc-rows-vvjt-contents .vvjt-button.vvjt-button[aria-selected="true"] {
+  color: var(--apex-scheme-ink-light);
+  border-color: var(--apex-scheme-primary);
+  background-color: var(--apex-scheme-primary);
+}
+
+/* Hero button: the region's button colors. */
+.hx-sc-hero-mist .pb-hero__action .button {
+  color: var(--r-button-text);
+  background-color: var(--r-button-background);
+}
+
+.hx-sc-hero-mist .pb-hero__action .button:hover {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
 }
