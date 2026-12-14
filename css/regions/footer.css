@@ -69,29 +69,29 @@
   }
 
   /* Footer logo: 56px high on a light tile with 8px around it and 12px corners, as in the mockup (tile color: css/scheme/apex_healthcare-scheme.css). */
-  .hx-sc-footer-logo .apex-branding__logo-svg {
+  .hx-sc-site-logo-footer .apex-branding__logo-svg {
     display: inline-flex;
     padding: var(--apex-px8);
     border-radius: var(--apex-px12);
   }
 
-  .hx-sc-footer-logo .apex-branding__logo-svg > :where(svg) {
+  .hx-sc-site-logo-footer .apex-branding__logo-svg > :where(svg) {
     inline-size: auto;
     block-size: calc(var(--apex-px48) + var(--apex-px8));
   }
 
   /* Footer brand: the logo and the site name in one row, the name 26px body font, 14px after the tile, the list right under it, as in the mockup (name color: the scheme file). */
-  .hx-sc-footer-logo {
+  .hx-sc-site-logo-footer {
     margin-block-end: 0;
   }
 
-  .hx-sc-footer-logo .apex-branding__wrapper {
+  .hx-sc-site-logo-footer .apex-branding__wrapper {
     display: flex;
     align-items: center;
     gap: var(--apex-px14);
   }
 
-  .hx-sc-footer-logo .site-name {
+  .hx-sc-site-logo-footer .site-name {
     margin: 0;
     font-family: var(--apex-font-global, inherit);
     font-size: var(--apex-text-xl);
@@ -99,7 +99,7 @@
     line-height: var(--apex-leading-display);
   }
 
-  .hx-sc-footer-logo .site-name-link {
+  .hx-sc-site-logo-footer .site-name-link {
     text-decoration: none;
   }
 
