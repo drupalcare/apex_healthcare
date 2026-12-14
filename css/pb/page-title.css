@@ -1,0 +1,42 @@
+/**
+ * @file
+ * APEX Healthcare: the page heading (h1) of inner pages built from Paragraphs Bundles sections, drawn as in the mockup.
+ *
+ * Source: the approved mockup, mockups/view/healthcare/v001: every page head is `clamp(2rem, 1.4rem + 2vw, 3rem)`
+ * (measured weight 700, 600 on the lede heads; `#ask h1` on appointment-request, `#detail h1` on event-detail,
+ * `#hero h1` on events-list, `#profile h1` on person-profile, `.pb-sl-text--lede h1` on contact), the caption hero on
+ * location-detail is `clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem)`, and the system pages use `.sys h1.sys__title`
+ * (2.1rem to 3.2rem, 1.1 line, the same on all 12 sites).
+ * Outside any cascade layer: apex_patterns sets these titles outside any layer (css/pb-sl-two-col.css up to 0,6,0,
+ * css/pb-sl-hero.css at 0,4,0), so a layered rule loses (measured on hx-healthcare.test 2026-12-13). Each selector
+ * names `.paragraphs-bundles` and the pattern's class (CSS-88 exception for css/pb/).
+ */
+
+/* Page heads built as two columns (appointment request, class detail, doctor profile). */
+.apex-main .paragraphs-bundles.pb-sl.pb-sl-two-col .paragraphs-bundles .pb-simple__inner :is(h1.pb-content__title.pb-content__title.pb-content__title, .field--name-pb-content-body h1) {
+  font-size: clamp(2rem, 1.4rem + 2vw, 3rem);
+  line-height: 1.15;
+}
+
+/* Page heads built as a centred hero (classes and events). */
+.apex-main .paragraphs-bundles.pb-sl-hero.hx-sc-hero-centered .pb-hero__text-inner h1.pb-content__title.pb-content__title {
+  font-size: clamp(2rem, 1.4rem + 2vw, 3rem);
+  line-height: 1.15;
+}
+
+/* Page heads built as a lede (contact, questions, news): the size is set in css/pb/sections.css; the weight is 600. */
+.paragraphs-bundles.pb-sl.hx-sc-intro-simple-lede h1.pb-content__title {
+  font-weight: 600;
+}
+
+/* Location head (Caption pattern). */
+.apex-main .paragraphs-bundles.pb-sl-hero.hx-sc-hero-caption .pb-hero__text-inner h1.pb-content__title.pb-content__title {
+  font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem);
+  line-height: 1.15;
+}
+
+/* The system pages (page not found, site map). */
+:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-page-not-found) .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro h1.pb-content__title {
+  font-size: clamp(2.1rem, 1.6rem + 2vw, 3.2rem);
+  line-height: 1.1;
+}
