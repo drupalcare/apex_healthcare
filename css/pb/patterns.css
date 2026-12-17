@@ -1,0 +1,284 @@
+/* cspell:ignore vvja vvjb vvjf vvjh vvjl vvjp vvjr vvjs vvjt */
+/**
+ * @file
+ * APEX Healthcare: how the approved mockups set the Paragraphs Bundles and VVJ patterns.
+ *
+ * Ported from the mockup pages' own style rules on 2026-12-15 (round 21): the mockup wrapper classes are left out, the
+ * mockup variables are written as values, fonts stay the site's font settings. Each rule was kept only when it brought
+ * the built pages nearer to their mockups at 1440 and 390 pixels. Colors are in css/scheme. Loaded before
+ * sections.css, which holds the site's own sections and wins where both speak.
+ */
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-tabs-folder {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-capsule {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-mist {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple-lead {
+    --apex-region-padding-inline: 0px;
+  }
+}
+
+@media (max-width: 61.99rem) {
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-image {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-link-directory {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-slideshow-tide {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-tabs-folder {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-callout-alert-standing {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-faq-accordion-timeline {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-intro {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple-lead {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-rows-views-changelog {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvjt-contents {
+    --apex-region-padding-inline: 0px;
+  }
+}
+
+.apex-page .apex-main .pb-hero .pb-content__kicker.pb-content__kicker,
+.apex-page .apex-main .pb-carousel .pb-image__desc.pb-image__desc {
+  font-size: 1rem;
+}
+
+.apex-page .apex-main .pb-carousel:is(.hx-sc-band-carousel-swatch, .hx-sc-band-carousel-swatch *) .pb-image__desc.pb-image__desc p {
+  font-size: 1rem;
+}
+
+.apex-page .apex-main .pb-hero .pb-hero__text-inner .pb-content__kicker.pb-content__kicker {
+  font-size: 1rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .pb-two-columns [data-col="left"] {
+    align-self: center;
+  }
+}
+
+.apex-page .apex-main .pb-sl-two-col--facing.paragraphs-bundles .field--name-pb-content-body li {
+  font-size: 1rem;
+}
+
+.apex-page .apex-main .pb-image-background:is(.hx-sc-band-image-background-side-sheet, .hx-sc-band-image-background-side-sheet *) .pb-svg--background {
+  position: static;
+  display: block;
+  height: auto;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .pb-image-background.pb-image-background:is(.hx-sc-band-image-background-side-sheet, .hx-sc-band-image-background-side-sheet *) {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+}
+
+.apex-page .apex-main .pb-image__desc:is(.hx-sc-features-grid-layout, .hx-sc-features-grid-layout *, .hx-sc-features-grid-media-cards, .hx-sc-features-grid-media-cards *) {
+  padding-inline: 24px;
+}
+
+.apex-page .apex-main .pb-icon__inner.pb-icon__inner:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *) {
+  overflow: hidden;
+  height: 100%;
+  padding: 0 0 24px;
+  border-top: 6px solid;
+  border-radius: 20px;
+}
+
+.apex-page .apex-main .pb-icon__header.pb-icon__header:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *) {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: stretch;
+  width: 100%;
+}
+
+.apex-page .apex-main .icon-wrapper:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *) .pb-svg.pb-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  font-size: 1rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .pb-two-columns.pb-two-columns:is(.hx-sc-tabs-text-side, .hx-sc-tabs-text-side *, .hx-sc-tabs-text-top, .hx-sc-tabs-text-top *) {
+    column-gap: 40px;
+  }
+}
+
+.apex-page .apex-main .vvj-pattern.vvjt.vvj-pattern--vvjt-contents {
+  --vvj-text-13: 1rem;
+  --vvj-text-15: 1rem;
+
+  max-width: none;
+  padding: 0;
+}
+
+.apex-page .apex-main .pb-pattern--simple-action-band.pb-pattern--simple-action-band:is(.hx-sc-prose-simple-action-band, .hx-sc-prose-simple-action-band *) > .pb-ui-inner {
+  border-radius: 20px;
+}
+
+.apex-page .apex-main .pb-grid__wrapper:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *) > .paragraph {
+  padding: 0;
+  border: 0;
+}
+
+.apex-page .apex-main .vvjt .vvjt-button.button.button.button.button.button {
+  border: 1px solid;
+}
+
+.apex-page .apex-main .pb-icon__header:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *) {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  height: auto;
+}
+
+.apex-page .apex-main .pb-icon__inner:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *) .pb-content__full {
+  display: block;
+}
+
+.apex-page .apex-main .pb-icon__header:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *) .pb-content__title {
+  display: block;
+  order: 0;
+  width: auto;
+  margin: 16px 0 4px;
+  text-align: start;
+  font-size: 1.5rem;
+  padding-inline: 24px;
+}
+
+@media (min-width: 36rem) and (max-width: 61.99rem) {
+  .apex-page .apex-main .pb-grid.pb-grid:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *, .hx-sc-features-grid-layout, .hx-sc-features-grid-layout *, .hx-sc-features-grid-media-cards, .hx-sc-features-grid-media-cards *) .pb-grid__wrapper.pb-grid__wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+}
+
+body:is(.hx-pg-contact-us, .hx-pg-listing-news, .hx-pg-listing-questions, .hx-pg-listing-stories) .apex-main .pb-sl-text--lede .field--name-pb-content-body.field--name-pb-content-body {
+  font-size: 1.25rem;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap) .apex-main .pb-sl-text:is(.hx-sc-intro-simple-intro, .hx-sc-intro-simple-intro *)::before {
+  content: none;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap) .apex-main .pb-sl-links--quick:is(.hx-sc-links-link-quick-links, .hx-sc-links-link-quick-links *) .pb-link-section {
+  display: flex;
+  flex-direction: column;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap) .apex-main .pb-sl-links--quick:is(.hx-sc-links-link-quick-links, .hx-sc-links-link-quick-links *) .field--name-pb-content-link-section-title {
+  order: 1;
+  padding-block-end: 0.75rem;
+  letter-spacing: normal;
+  text-transform: none;
+  font-size: 1.0625rem;
+}
+
+@media (min-width: 62rem) {
+  body.hx-pg-article-childbirth-class .apex-main .pb-ui-inner:is(.hx-sc-prose-simple-action-band, .hx-sc-prose-simple-action-band *) {
+    display: grid;
+    align-items: center;
+  }
+}
+
+body.hx-pg-home .apex-main .pb-icon__inner:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *),
+body.hx-pg-home .apex-main .pb-simple__inner:is(.hx-sc-features-grid-figures, .hx-sc-features-grid-figures *) {
+  height: 100%;
+  padding: 24px;
+  border-radius: 20px;
+}
+
+body.hx-pg-home .apex-main .pb-icon__inner:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *) {
+  border-top: 6px solid;
+}
+
+body.hx-pg-home .apex-main .pb-grid__wrapper:is(.hx-sc-features-grid-figures, .hx-sc-features-grid-figures *) .pb-content__title.pb-content__title {
+  font-size: 3.25rem;
+}
+
+body.hx-pg-home .apex-main .pb-simple__inner:is(.hx-sc-features-grid-figures, .hx-sc-features-grid-figures *) {
+  border-top: 4px solid;
+  border-radius: 0;
+}
+
+body.hx-pg-home .apex-main .pb-content__title.pb-content__title.pb-content__title:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *) {
+  justify-content: center;
+  width: 100%;
+  text-align: center;
+  font-size: 1.375rem;
+}
+
+@media (min-width: 48rem) and (max-width: 61.99rem) {
+  body.hx-pg-home .apex-main .paragraphs-bundles.pb-carousel.pb-pattern--carousel-swatch.pb-u-horizontal-carousel .pb-carousel__slides .pb-carousel__slide .pb-image__wrapper {
+    inset-block-end: 112px;
+  }
+}
+
+body.hx-pg-home .apex-main .pb-carousel.pb-pattern--carousel-swatch.pb-carousel.pb-u-horizontal-carousel .pb-carousel__slide .pb-content__title {
+  font-size: 1.25rem;
+}
+
+body:is(.hx-pg-home, .hx-pg-landing-patients) .apex-main .paragraphs-bundles.pb-slideshow.pb-pattern--slideshow-tide .pb-slideshow__stage.pb-slideshow__stage > :is(.pb-slideshow__nav, .pb-slideshow__arrows) button {
+  font-size: 1rem;
+}
+
+@media (min-width: 62rem) {
+  body.hx-pg-listing-health-library .apex-main .vvjt:is(.hx-sc-rows-vvjt-contents, .hx-sc-rows-vvjt-contents *) a {
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    border-radius: 12px;
+  }
+}
+
+body.hx-pg-page-quality .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-features-grid-figures, .hx-sc-features-grid-figures *) {
+  height: 100%;
+  padding: 24px;
+  border-top: 4px solid;
+  border-radius: 0;
+}
+
+body.hx-pg-page-quality .apex-main .pb-grid__wrapper:is(.hx-sc-features-grid-figures, .hx-sc-features-grid-figures *) .pb-content__title.pb-content__title {
+  font-size: 3.25rem;
+}
