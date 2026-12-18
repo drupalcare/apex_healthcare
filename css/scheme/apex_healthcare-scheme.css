@@ -741,3 +741,15 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
 }
 
 /* End of log in. */
+
+/* Round 38, pages by their mockups. Library index: the topic panel title takes the heading color. */
+body .apex-page .apex-main .hx-pg-listing-health-library .hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvjt .vvj-title {
+  color: var(--r-heading);
+}
+
+/* Round 38b, phone. Library index: topic links sit on the panel with no white box. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvjt.vvjt.vvjt .vvj-summary li a {
+    background-color: transparent;
+  }
+}
