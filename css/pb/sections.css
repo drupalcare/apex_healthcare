@@ -4221,3 +4221,48 @@ body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.hx-
     border-radius: 0;
   }
 }
+
+/* Round 39, phone. Library index: the side stories of the latest guides keep their summary lines. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row:not(:first-child) .views-field-apex-summary {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 5;
+  }
+}
+
+/* Round 39, phone. Library index: the guide rows take the mockup's spacing and title size. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .view-content {
+    gap: 19.5px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row {
+    padding-block: 19.5px;
+    row-gap: 6.5px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row:not(:first-child) .views-field-apex-featured-image {
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row .views-field-title {
+    font-size: 0.98rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette {
+    padding-block-end: 72px;
+  }
+}
+
+/* Round 39, phone. Library index: topic band tab buttons and bottom space take the mockup's sizes. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvjt.vvjt.vvjt .tab-buttons .vvjt-button.vvjt-button {
+    block-size: 46px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvj-tabs.vvj-tabs.vvj-tabs {
+    margin-block-end: 0;
+  }
+}
