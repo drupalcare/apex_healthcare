@@ -753,3 +753,10 @@ body .apex-page .apex-main .hx-pg-listing-health-library .hx-sc-rows-vvjt-conten
     background-color: transparent;
   }
 }
+
+/* Round 42b, location detail on phones: the hero caption card is white like the mockup. */
+@media (max-width: 47.9375rem) {
+  .hx-pg-page-location-detail.hx-pg-page-location-detail .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption .pb-hero__text-inner.pb-hero__text-inner {
+    background-color: #fff;
+  }
+}
