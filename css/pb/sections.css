@@ -4407,3 +4407,53 @@ body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.hx-
     padding-block-start: 81px;
   }
 }
+
+/* Round 50, pages by their mockups */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main article.hx-pg-page-person-profile.hx-pg-page-person-profile > .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+    padding-block: 72px;
+  }
+
+  body .apex-page .apex-main article.hx-pg-page-person-profile.hx-pg-page-person-profile > .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-simple__inner :is(p, li) {
+    max-inline-size: none;
+    margin-block: 14px 0;
+  }
+
+  body .apex-page .apex-main article.hx-pg-page-person-profile.hx-pg-page-person-profile > .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-simple__inner h1 + .field p:first-child {
+    margin-block-start: 0;
+  }
+
+  body .apex-page .apex-main article.hx-pg-page-person-profile.hx-pg-page-person-profile > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple dl > :is(dt, dd) {
+    font-size: 1.125rem;
+    padding-block: 18px;
+  }
+
+  body .apex-page .apex-main article.hx-pg-page-person-profile.hx-pg-page-person-profile > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple dl > dt {
+    padding-inline-end: 24px;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main article.hx-pg-page-person-profile.hx-pg-page-person-profile > .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-simple__inner :is(p, li) {
+    margin-block: 14px 0;
+  }
+
+  body .apex-page .apex-main article.hx-pg-page-person-profile.hx-pg-page-person-profile > .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-simple__inner h1 + .field p:first-child {
+    margin-block-start: 0;
+  }
+
+  body .apex-page .apex-main article.hx-pg-page-person-profile.hx-pg-page-person-profile > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple dl {
+    gap: 3px;
+    margin-inline-end: 0;
+  }
+
+  body .apex-page .apex-main article.hx-pg-page-person-profile.hx-pg-page-person-profile > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple dl > :is(dt, dd) {
+    font-size: 1.125rem;
+    line-height: 1.55;
+    padding-block: 0;
+  }
+
+  body .apex-page .apex-main article.hx-pg-page-person-profile.hx-pg-page-person-profile > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple dl > dd {
+    padding-block-end: 6px;
+  }
+}
