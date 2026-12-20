@@ -4528,3 +4528,16 @@ body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.hx-
     padding: 20px;
   }
 }
+
+/* Round 66, pages by their mockups */
+@media (max-width: 47.9375rem) {
+  /* Home "four ways" cards 2 to 4: card text spacing as in the mockup. */
+  .hx-pg-home .hx-sc-features-grid-layout .pb-grid__wrapper > .paragraphs-bundles:not(:first-child) .pb-image__desc p {
+    margin-block: 0;
+    line-height: 1.55;
+  }
+
+  .hx-pg-home .hx-sc-features-grid-layout .pb-grid__wrapper > .paragraphs-bundles:not(:first-child) .pb-image__desc p + p {
+    margin-block-start: 14px;
+  }
+}
