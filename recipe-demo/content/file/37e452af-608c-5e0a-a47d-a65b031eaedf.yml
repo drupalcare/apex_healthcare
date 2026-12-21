@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 37e452af-608c-5e0a-a47d-a65b031eaedf
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-place-medical-center-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-place-medical-center-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 17712
+  status:
+    -
+      value: true

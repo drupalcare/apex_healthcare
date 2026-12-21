@@ -1,0 +1,426 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d5e5a382-47ed-5385-81f6-4efe687b1610
+  bundle: apex_case_study
+  default_langcode: en
+  depends:
+    c45ba811-e72c-51af-8558-3d33123f4165: file
+    9b5f8c32-0937-5373-9f4c-bf98f0efb3fd: node
+    b3562644-5026-5fad-ad5c-cff3ddfdf0ef: node
+    adb3ba56-6837-5de2-989c-76f6d66d68a1: node
+    5a23ca89-170e-59f1-86e6-6b4c3e805ab8: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: "Lena Hartwell's story (Sample)"
+  created:
+    -
+      value: 1797226853
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-project-lena-hartwell
+  path:
+    -
+      alias: /stories/lena-hartwell
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'A patient and her daughter talk with a nurse beside a window'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: c45ba811-e72c-51af-8558-3d33123f4165
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d409462c-88ea-5223-941b-27f6f273df16
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h3>Sample</h3><p>The answer, written down</p><p>Lena and her mother talk with a nurse beside a window.</p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_healthcare:healthcare-patient-1b945c'
+          pb_content_title:
+            -
+              value: "Lena Hartwell's story"
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--caption hx-sc-hero-caption'
+          pb_display_hero:
+            -
+              value: pb__ds_bottom_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fdf7a4b3-8b54-580a-8a46-f3bca442779d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>My mother asks every question twice. The nurse answered it twice, and then she wrote it down for both of us.</p></blockquote><p>Lena Hartwell, daughter, 27</p>'
+              format: fw_basic
+          pb_content_title_tag:
+            -
+              value: div
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-pull-quote hx-sc-prose-simple-pull-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 15ba5112-9779-5283-90ee-f21a9899c682
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 01f02b7d-ce38-5939-8cb1-71e5d6d132c6
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3>The story</h3><p>A question worth asking twice</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-lena-hartwell-the-story-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7240924a-e02f-5cef-a7ff-0776c032e248
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-story-lena-9cf8fe'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-lena-hartwell-the-story-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ed89df07-3eda-596d-a648-08d9d1630d94
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<p>Lena goes to her mother's visits to listen. Her mother likes to ask a question twice, once to hear it and once to be sure she has it right.</p><p>At the first visit, Lena braced for a sigh. Instead the nurse sat down, answered the question and then answered it again, slower and in other words. Nobody looked at the clock.</p><p>Then the nurse did something Lena had not seen before. She wrote the answer down, in plain words, and handed it across the table. There was one copy for her mother and one for Lena.</p><p>The sheet lives in her mother's handbag now. At home, they read it together and add the next question at the bottom. Lena looks at the visit notes in MyAPEX the same evening, and her mother's list gets a little shorter each time.</p>"
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-lena-hartwell-the-story-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 96
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--broadsheet hx-sc-features-two-columns-broadsheet'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l4_l8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f67fa99d-6cb6-5418-952c-ab5299011429
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More stories</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All patient stories'
+              options: {  }
+              target_uuid: 9b5f8c32-0937-5373-9f4c-bf98f0efb3fd
+              uri: 'internal:/stories'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 64c71cc7-a3b2-54de-9511-45cb942c5f19
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--more hx-sc-links-link-more'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 667af2e9-baa8-5a06-a8b1-aa22c788e59f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Marisol: Tuesdays with her father in the Cancer Center garden (Sample)'
+                      options: {  }
+                      target_uuid: b3562644-5026-5fad-ad5c-cff3ddfdf0ef
+                      uri: 'internal:/stories/marisol'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-lena-hartwell-more-stories-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 49bff0ed-553a-5110-9104-f749f2e96028
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'How quiet nights began (Sample)'
+                      options: {  }
+                      target_uuid: adb3ba56-6837-5de2-989c-76f6d66d68a1
+                      uri: 'internal:/stories/quiet-hours'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-lena-hartwell-more-stories-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 922fb947-f52c-5206-b361-040ff28f9aff
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Caregiver Support Group and other classes'
+                      options: {  }
+                      target_uuid: 5a23ca89-170e-59f1-86e6-6b4c3e805ab8
+                      uri: 'internal:/classes-and-events'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-lena-hartwell-more-stories-2-i3
+  apex_summary:
+    -
+      value: 'The answer, written down'
+  field_meta_tags:
+    -
+      value: '{"description":"A sample story from an invented patient: a daughter on the nurse who answered her mother\u0027s question twice, then wrote the answer down for both."}'

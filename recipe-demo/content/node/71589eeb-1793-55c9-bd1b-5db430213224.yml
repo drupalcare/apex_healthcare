@@ -1,0 +1,728 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 71589eeb-1793-55c9-bd1b-5db430213224
+  bundle: apex_landing_page
+  default_langcode: en
+  depends:
+    74f3e3f5-3ecf-5665-ae19-228429286f46: node
+    5226e0c4-fc1d-5fc6-bbb1-50a3a1e8765e: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Medical records and the MyAPEX portal'
+  created:
+    -
+      value: 1797226853
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-medical-portal
+  path:
+    -
+      alias: /medical-records-and-patient-portal
+      langcode: en
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d6670c7a-6503-55e8-bc0e-b6663f501bae
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Your results, your visit notes and your video visits are in one place. Sign in to read them, and bring your questions to your next visit.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              uri: 'internal:/user/login'
+              title: 'Log in to MyAPEX'
+              options: {  }
+          pb_content_title:
+            -
+              value: 'Medical records and the MyAPEX portal'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-lead hx-sc-prose-simple-lead'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 43483c7b-6c23-5f79-8617-5fde54cb7b25
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_healthcare:healthcare-guide-results-a25fba'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2923e29e-4150-52b6-9c67-53553a8227a7
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>From sign-in to your notes</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bbff2245-93c4-54ed-80b6-36763cdd6751
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<ol><li>Sign in<p>Use your MyAPEX account, or create one in about 5 minutes.</p></li><li>Open your results<p>They appear in MyAPEX as soon as they are ready.</p></li><li>Read the note<p>Your doctor adds a note in plain words beside each result.</p></li><li>Bring your questions<p>Write them down and ask at your next visit, or call the front desk.</p></li></ol>'
+              format: fw_basic
+          pb_content_link:
+            -
+              uri: 'internal:/user/login'
+              title: 'Log in to MyAPEX'
+              options: {  }
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e3201218-c332-527e-9829-8f51402976ee
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 93bd0271-2855-5908-80ab-91f64bfc20a7
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-medical-portal-what-to-know-beside-a-contents-list-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ffb48f4a-d82b-58a0-b95f-3cc1180349c5
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#your-account'
+                              title: 'Your account'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-medical-portal-what-to-know-beside-a-contents-list-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 03fea113-7478-5b73-af1a-38aacd827ffe
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#test-results'
+                              title: 'Test results'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-medical-portal-what-to-know-beside-a-contents-list-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 36f80f1b-e433-54f8-8cf1-0a491f04cd00
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#visit-notes'
+                              title: 'Visit notes'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-medical-portal-what-to-know-beside-a-contents-list-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f34cc340-27c2-593a-b9fa-b498b787a456
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#after-a-video-visit'
+                              title: 'After a video visit'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-medical-portal-what-to-know-beside-a-contents-list-i1-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f74dc3c0-2505-583b-902a-9db2fa997dae
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#language-help'
+                              title: 'Language help'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-medical-portal-what-to-know-beside-a-contents-list-i1-i5
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4ffa4808-3e8e-55e0-91dc-3d4e22fa7b6c
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#need-a-hand'
+                              title: 'Need a hand'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-medical-portal-what-to-know-beside-a-contents-list-i1-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 87aa2b0a-111e-503e-86c0-c2ef70a105fb
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-devices-fbc011'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-medical-portal-what-to-know-beside-a-contents-list-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 17d123ce-ae44-522c-89fd-a6003b5f6072
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="your-account">Your account</h3><p>MyAPEX is where your records live. Use your MyAPEX account to sign in, or create one in about 5 minutes.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-medical-portal-what-to-know-beside-a-contents-list-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6fafc1f7-0c77-58dd-a132-e596f90a5af1
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="test-results">Test results</h3><p>Results appear as soon as they are ready, and your doctor adds a note in plain words. Read them with your questions beside you.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-medical-portal-what-to-know-beside-a-contents-list-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7b6086dc-446b-571d-94fe-a615eaa36fb4
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="visit-notes">Visit notes</h3><p>Notes from a video visit arrive in MyAPEX the same day. Your own doctor can read them too.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-medical-portal-what-to-know-beside-a-contents-list-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 01130611-395c-5e82-ad3e-9b02c7278f6e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="after-a-video-visit">After a video visit</h3><p>Prescriptions are sent to the pharmacy you choose. Messages about the visit are free for 7 days.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-medical-portal-what-to-know-beside-a-contents-list-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: db7b5cf5-a983-5c81-b7b5-4a03667aa6d9
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="language-help">Language help</h3><p>If you would like an interpreter, call 555-0180 before your visit. The help is free.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-medical-portal-what-to-know-beside-a-contents-list-i6-5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7187f9b0-3a89-5f9b-b329-1a872f03b820
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="need-a-hand">Need a hand</h3><p>Call the front desk at 555-0140 and say that you have a question about MyAPEX.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-medical-portal-what-to-know-beside-a-contents-list-i6-6
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3a567862-5b3a-5125-a16c-02fb91fd3be9
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Questions about records</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All patient questions'
+              options: {  }
+              target_uuid: 74f3e3f5-3ecf-5665-ae19-228429286f46
+              uri: 'internal:/patient-faqs'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ce26341b-f11b-5ad4-8c87-aa5e152f4f50
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_faq_questions
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvja-faq
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 89beb220-0b8c-5080-8379-4adcff833649
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Write to us, or call the front desk at 555-0140.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 5226e0c4-fc1d-5fc6-bbb1-50a3a1e8765e
+              uri: 'internal:/contact'
+          pb_content_title:
+            -
+              value: 'Stuck on MyAPEX?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  field_meta_tags:
+    -
+      value: '{"description":"Read your test results and visit notes online in MyAPEX. See how to sign in, where results appear and who to call if you need a hand."}'

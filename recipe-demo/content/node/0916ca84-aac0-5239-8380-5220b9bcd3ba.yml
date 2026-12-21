@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0916ca84-aac0-5239-8380-5220b9bcd3ba
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can someone stay with me overnight?'
+  created:
+    -
+      value: 1795968000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-can-someone-stay-with-me-overnight
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>One support person may stay overnight.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Can someone stay with me overnight?'

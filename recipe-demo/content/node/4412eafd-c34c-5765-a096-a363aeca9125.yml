@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4412eafd-c34c-5765-a096-a363aeca9125
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2f7ae094-a490-5d0b-bdb0-306c9a741817: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Is the video recorded?'
+  created:
+    -
+      value: 1796014800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-is-the-video-recorded
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 2f7ae094-a490-5d0b-bdb0-306c9a741817
+  fw_row_text:
+    -
+      value: '<p>No. Visits are never recorded, and your notes go only to MyAPEX.</p>'
+      format: fw_basic

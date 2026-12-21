@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e7cfcee9-1b81-5c91-8336-7d819bf0dc5c
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8655336d-647a-56c2-a64a-dc729cfbc9bb: node
+    6438ee71-07ef-5dc9-8c1f-5160c661e3a6: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Questions to ask about a new medicine'
+  created:
+    -
+      value: 1796047200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-questions-to-ask-about-a-new-medicine
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Two-minute read'
+  fw_row_link:
+    -
+      title: 'Read the guide'
+      options: {  }
+      target_uuid: 8655336d-647a-56c2-a64a-dc729cfbc9bb
+      uri: 'internal:/health-library'
+  fw_row_list:
+    -
+      entity: 6438ee71-07ef-5dc9-8c1f-5160c661e3a6
+  fw_row_tab:
+    -
+      value: 'New medicine'
+  fw_row_text:
+    -
+      value: '<p>Ask what it is for, how to take it, what it costs, and who to call if something feels wrong.</p>'
+      format: fw_basic

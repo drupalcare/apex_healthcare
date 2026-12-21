@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 8f9a3986-c12c-5a95-bfd8-cd0823fb9c7d
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-neurology-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-neurology-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14391
+  status:
+    -
+      value: true

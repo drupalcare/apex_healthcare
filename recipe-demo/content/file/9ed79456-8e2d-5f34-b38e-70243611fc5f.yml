@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 9ed79456-8e2d-5f34-b38e-70243611fc5f
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-heart-vascular-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-heart-vascular-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 16322
+  status:
+    -
+      value: true

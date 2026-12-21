@@ -1,0 +1,712 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f50568f8-e2a1-544b-b2e4-07a10f820ecd
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    a2dc9e36-63fb-5456-88a2-b71068d6d43f: taxonomy_term
+    a9db4f8b-2046-56a6-8c38-df84f5cefc34: file
+    8655336d-647a-56c2-a64a-dc729cfbc9bb: node
+    0cc4faea-86d5-5eff-b64c-01275024e9fb: node
+    932562b0-02e6-57f4-88c4-ff7e9f70901f: node
+    edc89e8f-6ccc-5432-865a-4e68c5282e5c: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Reading your test results in MyAPEX'
+  created:
+    -
+      value: 1796140800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-reading-myapex
+  path:
+    -
+      alias: /health-library/reading-your-test-results-in-myapex
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 1
+  apex_body:
+    -
+      value: '<p>Results appear in the portal as soon as they are ready. Your doctor adds a note in plain words.</p><h2>Five steps to your result</h2><p>Use your MyAPEX account on a phone, a tablet or a computer. You can create an account in about 5 minutes.</p><p>Results appear as soon as they are ready.</p><p>Your doctor adds a note in plain words beside the result. Read the note first, then the numbers.</p><p>Write down anything that is unclear and bring it to your next visit. Read the result with your questions beside you.</p><p>Call the front desk at 555-0140 if you cannot find a result, or the nurse advice line at 555-0111 at any hour.</p><h2>When to call</h2><p>Not sure what a result means for you? Ask a nurse on 555-0111. If this is a medical emergency, call 911.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: a2dc9e36-63fb-5456-88a2-b71068d6d43f
+  apex_featured_image:
+    -
+      alt: 'A laptop shows a line chart and a note from the doctor'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: a9db4f8b-2046-56a6-8c38-df84f5cefc34
+  apex_published_date:
+    -
+      value: '2026-11-02T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b3dde86e-a0d0-5a0e-854c-332c12fdcd12
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Results appear in the portal as soon as they are ready. Your doctor adds a note in plain words.</p><dl><dt>Reading time</dt><dd>Two minutes</dd><dt>Published</dt><dd>November 2, 2026</dd><dt>Topic</dt><dd>Results and records</dd></dl><p>The Health Library team</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Reading your test results in MyAPEX'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-lead hx-sc-prose-simple-lead'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: eba5fcd8-cbf1-5e63-a82b-d08ca586b21b
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_healthcare:healthcare-guide-results-a25fba'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 48b36a12-366c-5888-a1fe-7733838ccaed
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8a581abe-8295-5036-9ad0-391e58c68e12
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-reading-myapex-body-beside-contents-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f1034ba9-48e9-508b-b976-1b0f05e220b8
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#sign-in'
+                              title: 'Sign in'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-reading-myapex-body-beside-contents-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b69b2bcb-8c3f-5ce3-8701-6098b6dd503b
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#open-your-results'
+                              title: 'Open your results'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-reading-myapex-body-beside-contents-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2cdd9e6e-3336-584f-986f-7ba036278411
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#read-the-note'
+                              title: 'Read the note'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-reading-myapex-body-beside-contents-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ff22f737-e445-5098-aac2-cb66f1f78cdd
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#keep-your-questions'
+                              title: 'Keep your questions'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-reading-myapex-body-beside-contents-i1-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c96b0465-1184-5000-8bbd-bd4e921c7cc5
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#ask-for-a-hand'
+                              title: 'Ask for a hand'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-reading-myapex-body-beside-contents-i1-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0dea1c44-69df-568c-a3fe-11677dfc095c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-devices-fbc011'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-reading-myapex-body-beside-contents-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5d57dbf5-74cd-5216-a78f-15e2c468887c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="sign-in">Sign in</h3><p>Use your MyAPEX account on a phone, a tablet or a computer. You can create an account in about 5 minutes.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-reading-myapex-body-beside-contents-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 595c7561-6078-561a-a64f-c6a0ffb95953
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="open-your-results">Open your results</h3><p>Results appear as soon as they are ready.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-reading-myapex-body-beside-contents-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: efcda64e-2c2c-5b14-ad99-4bea8b6218f2
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="read-the-note">Read the note</h3><p>Your doctor adds a note in plain words beside the result. Read the note first, then the numbers.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-reading-myapex-body-beside-contents-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3f3697ce-4224-5899-bfd1-e18fcb236bed
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="keep-your-questions">Keep your questions</h3><p>Write down anything that is unclear and bring it to your next visit. Read the result with your questions beside you.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-reading-myapex-body-beside-contents-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 839922fe-a29c-52ba-a5ef-e93752bf541d
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="ask-for-a-hand">Ask for a hand</h3><p>Call the front desk at 555-0140 if you cannot find a result, or the nurse advice line at 555-0111 at any hour.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-reading-myapex-body-beside-contents-i7
+          pb_content_title:
+            -
+              value: 'Five steps to your result'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7a72d9f0-5a37-5b92-95ef-8027f81b981e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Not sure what a result means for you? Ask a nurse on 555-0111. If this is a medical emergency, call 911.</p><p>This sample guide is general information. It is not medical advice.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'When to call'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset-titled hx-sc-intro-simple-inset-titled'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 65d7e768-d516-5e0c-8f5a-50c851e62bbb
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More guides</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'The whole library'
+              options: {  }
+              target_uuid: 8655336d-647a-56c2-a64a-dc729cfbc9bb
+              uri: 'internal:/health-library'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 16d2cc10-eec0-5bab-95cc-eefa737aedeb
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--more hx-sc-links-link-more'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3f331947-8aac-52b9-9b4a-f090f7984d4b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Getting ready for a checkup'
+                      options: {  }
+                      target_uuid: 0cc4faea-86d5-5eff-b64c-01275024e9fb
+                      uri: 'internal:/health-library/getting-ready-for-a-checkup'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-reading-myapex-more-guides-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b3943950-08e8-5b6d-9a50-bfffde4e82da
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Questions to ask about a new medicine'
+                      options: {  }
+                      target_uuid: 932562b0-02e6-57f4-88c4-ff7e9f70901f
+                      uri: 'internal:/health-library/questions-to-ask-about-a-new-medicine'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-reading-myapex-more-guides-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7136d4b7-08bd-5355-917c-94a211c99c06
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Helping a parent choose a doctor'
+                      options: {  }
+                      target_uuid: edc89e8f-6ccc-5432-865a-4e68c5282e5c
+                      uri: 'internal:/health-library/helping-a-parent-choose-a-doctor'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-reading-myapex-more-guides-2-i3
+  apex_summary:
+    -
+      value: 'Results appear in the portal as soon as they are ready. Your doctor adds a note in plain words.'
+  field_meta_tags:
+    -
+      value: '{"description":"Find a test result in MyAPEX and read the note your doctor writes beside it. A two-minute guide with where to ask if something is unclear."}'

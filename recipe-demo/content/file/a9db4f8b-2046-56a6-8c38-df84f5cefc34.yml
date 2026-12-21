@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: a9db4f8b-2046-56a6-8c38-df84f5cefc34
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-guide-results-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-guide-results-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 11223
+  status:
+    -
+      value: true

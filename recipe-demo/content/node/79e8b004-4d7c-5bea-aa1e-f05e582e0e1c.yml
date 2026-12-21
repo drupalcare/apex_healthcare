@@ -1,0 +1,634 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 79e8b004-4d7c-5bea-aa1e-f05e582e0e1c
+  bundle: apex_location
+  default_langcode: en
+  depends:
+    582941e8-ba54-53bd-a596-f3eb196b8bd8: file
+    4c30641d-adf0-535f-aeed-dc3c40c320c1: node
+    13afcb57-fe8e-5450-8581-8fc2e0cea15c: node
+    a72ff0d5-62cc-5b6c-9947-42b3f1413f56: node
+    a8e33717-9d64-560e-9f5e-c4dc36956cd1: node
+    0848c15d-5aaf-5187-8017-901a9581615f: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Heart and Vascular Center'
+  created:
+    -
+      value: 1797226853
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-heart-and-center
+  path:
+    -
+      alias: /locations/heart-and-vascular-center
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'A heart center joined to its garage by a covered bridge'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 582941e8-ba54-53bd-a596-f3eb196b8bd8
+  apex_location_address_street:
+    -
+      value: '1220 Riverside Parkway, Kingsbridge'
+  apex_location_parking:
+    -
+      value: 'Garage, level 4, with a covered bridge to the center'
+  apex_location_phone:
+    -
+      value: 555-0140
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 15885361-c7df-5638-a819-ba55c608e0b0
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>1220 Riverside Parkway, Kingsbridge</p><p>Open 8am to 5pm, Monday to Friday</p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_healthcare:healthcare-place-heart-bac70b'
+          pb_content_title:
+            -
+              value: 'Heart and Vascular Center'
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--caption hx-sc-hero-caption'
+          pb_display_hero:
+            -
+              value: pb__ds_bottom_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 00fae89d-2d8a-56cf-af62-96d9becb5087
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Address</dt><dd>1220 Riverside Parkway, Kingsbridge</dd><dt>Hours</dt><dd>8am to 5pm, Monday to Friday</dd><dt>Parking</dt><dd>Garage, level 4, with a covered bridge to the center</dd><dt>By bus</dt><dd>Routes 4 and 11 stop at the front doors</dd><dt>Phone</dt><dd>555-0140, the front desk</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Plan your visit'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d3ff046a-c655-55d6-b0d7-594689a953b4
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_healthcare:healthcare-county-map-1e02cb'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 53722a2f-9a92-5962-a7a7-f787dcf45ecd
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 102a48b9-e7da-5895-b324-177228e7965e
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-heart-vascular-76dde2'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-heart-and-center-what-is-here-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 96dcf223-cdc7-56ce-8b49-0a2dabb7536f
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Cardiology appointments, tests and cardiac rehabilitation under one roof.</p><dl><dt>Rehabilitation</dt><dd>A supervised rehabilitation gym</dd><dt>Getting in</dt><dd>A covered bridge from garage level 4</dd><dt>On the same road</dt><dd>APEX Medical Center and the Cancer Center</dd></dl>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Heart and Vascular services'
+                      options: {  }
+                      target_uuid: 4c30641d-adf0-535f-aeed-dc3c40c320c1
+                      uri: 'internal:/services/heart-and-vascular'
+                  pb_content_title:
+                    -
+                      value: 'What is here'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-heart-and-center-what-is-here-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 17976d57-74b9-51f9-a2f5-2bcdb56c4e44
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Doctors at this center and nearby</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Search every provider'
+              options: {  }
+              target_uuid: 13afcb57-fe8e-5450-8581-8fc2e0cea15c
+              uri: 'internal:/find-a-doctor'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b4929944-ad0e-5cc0-b79b-173c68f3e6f8
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8471f14e-afba-5fe1-9611-357088247179
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Cardiology</p><p>Heart and Vascular Center. English and Spanish. Accepting new patients.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: a72ff0d5-62cc-5b6c-9947-42b3f1413f56
+                      uri: 'internal:/find-a-doctor/daniel-reyes'
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-reyes-8e2a7c'
+                  pb_content_title:
+                    -
+                      value: 'Daniel Reyes, MD'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-heart-and-center-doctors-at-this-place-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f50a89d6-e2ed-59bc-80b2-f36328c96292
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Internal Medicine</p><p>By video: Tuesdays and Thursdays, 1pm to 6pm. English and French.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 13afcb57-fe8e-5450-8581-8fc2e0cea15c
+                      uri: 'internal:/find-a-doctor'
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-boateng-058167'
+                  pb_content_title:
+                    -
+                      value: 'Kwame Boateng, MD'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-heart-and-center-doctors-at-this-place-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fa002a0b-cf49-589c-ac71-319c719b814f
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Family Medicine</p><p>Primary Care Kingsbridge Central. English and Twi. Accepting new patients.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: a8e33717-9d64-560e-9f5e-c4dc36956cd1
+                      uri: 'internal:/find-a-doctor/amara-osei'
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-osei-31d3ba'
+                  pb_content_title:
+                    -
+                      value: 'Amara Osei, MD'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-heart-and-center-doctors-at-this-place-2-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--icon-cards hx-sc-features-grid-icon-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 232f93f8-3d26-5215-b3f9-8b4fbb52875a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Tell us which service you need and which location suits you.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Request an appointment'
+              options: {  }
+              target_uuid: 0848c15d-5aaf-5187-8017-901a9581615f
+              uri: 'internal:/request-an-appointment'
+          pb_content_link_secondary:
+            -
+              title: 'Heart and Vascular services'
+              options: {  }
+              target_uuid: 4c30641d-adf0-535f-aeed-dc3c40c320c1
+              uri: 'internal:/services/heart-and-vascular'
+          pb_content_title:
+            -
+              value: 'Ready to book a visit?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'Cardiology appointments, tests and cardiac rehabilitation at 1220 Riverside Parkway, Kingsbridge, open 8am to 5pm, Monday to Friday.'
+  field_meta_tags:
+    -
+      value: '{"description":"Cardiology appointments, tests and cardiac rehabilitation at 1220 Riverside Parkway, Kingsbridge, open 8am to 5pm, Monday to Friday."}'

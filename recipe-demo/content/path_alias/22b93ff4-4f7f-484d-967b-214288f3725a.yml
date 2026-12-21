@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 22b93ff4-4f7f-484d-967b-214288f3725a
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/contact/submissions
+  alias:
+    -
+      value: /form/contact/submissions
+  status:
+    -
+      value: true

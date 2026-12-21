@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: a6e5ab8a-cae5-553b-bcc1-ec6a2a96ae18
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-doctor-adeyemi-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-doctor-adeyemi-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 19619
+  status:
+    -
+      value: true

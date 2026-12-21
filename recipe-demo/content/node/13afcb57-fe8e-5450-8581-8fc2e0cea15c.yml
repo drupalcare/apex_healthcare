@@ -1,0 +1,1202 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 13afcb57-fe8e-5450-8581-8fc2e0cea15c
+  bundle: apex_landing_page
+  default_langcode: en
+  depends:
+    b96e42f5-0b71-5dd0-8402-7f9a50f12298: node
+    edc89e8f-6ccc-5432-865a-4e68c5282e5c: node
+    5226e0c4-fc1d-5fc6-bbb1-50a3a1e8765e: node
+    0848c15d-5aaf-5187-8017-901a9581615f: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Find a Doctor'
+  created:
+    -
+      value: 1797226853
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-doctors
+  path:
+    -
+      alias: /find-a-doctor
+      langcode: en
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7c2e8db2-a75d-5744-967d-89b580f344b2
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Search by name or specialty, then book the doctor who fits.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: '340 providers, 128 taking new patients'
+          pb_content_link:
+            -
+              uri: 'internal:#search'
+              title: Search
+              options: {  }
+          pb_content_svg_hero:
+            -
+              value: 'apex_healthcare:healthcare-find-doctor-a6c30b'
+          pb_content_title:
+            -
+              value: 'Find a doctor'
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--left-panel hx-sc-hero-left-panel'
+          pb_display_hero:
+            -
+              value: pb__ds_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1465a56c-5f8e-5de6-8615-0459aa0a155b
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2 id="search">Search by name or specialty</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9b71591b-1ca6-5e4e-b7f6-825a125906f5
+          bundle: wg_search_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--search hx-sc-facts-widget-search'
+          wg_content_search_action:
+            -
+              uri: 'internal:/search'
+              title: null
+              options: {  }
+          wg_content_search_button:
+            -
+              value: Search
+          wg_content_search_keyword_label:
+            -
+              value: 'Search this site'
+          wg_content_search_keyword_param:
+            -
+              value: keys
+          wg_content_search_placeholder:
+            -
+              value: Pediatrics
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cad04122-b41b-50b7-8b5a-ea3808b459be
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Our doctors</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'How video visits work'
+              options: {  }
+              target_uuid: b96e42f5-0b71-5dd0-8402-7f9a50f12298
+              uri: 'internal:/virtual-care'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 904fc7ff-02aa-54fc-ae96-925c1548c79e
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cead1c8f-017e-584f-9664-7c35315ad024
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Family Medicine</strong></p><p>Primary Care Kingsbridge Central. English and Twi.</p><p>Accepting new patients</p><p><a href="/find-a-doctor/amara-osei">See Amara Osei</a></p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-osei-31d3ba'
+                  pb_content_title:
+                    -
+                      value: 'Amara Osei, MD'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-doctors-team-all-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e9ce713b-65a1-5ddc-9d94-071177518db8
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Cardiology</strong></p><p>Heart and Vascular Center. English and Spanish.</p><p>Accepting new patients</p><p><a href="/find-a-doctor/daniel-reyes">See Daniel Reyes</a></p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-reyes-8e2a7c'
+                  pb_content_title:
+                    -
+                      value: 'Daniel Reyes, MD'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-doctors-team-all-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f9fe22aa-798d-5567-a9ee-4faa9f4733cf
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Obstetrics and Gynecology</strong></p><p>APEX Medical Center. English and Yoruba.</p><p>Accepting new patients</p><p><a href="/find-a-doctor/ruth-adeyemi">See Ruth Adeyemi</a></p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-adeyemi-f9b913'
+                  pb_content_title:
+                    -
+                      value: 'Ruth Adeyemi, MD'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-doctors-team-all-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7693dcc0-16f4-5f21-8c99-5b18ba2e48fc
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Pediatrics</strong></p><p>Primary Care Eastfield. English and Igbo.</p><p>Accepting new patients</p><p><a href="/find-a-doctor/daniel-okonkwo">See Daniel Okonkwo</a></p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-okonkwo-efab7f'
+                  pb_content_title:
+                    -
+                      value: 'Daniel Okonkwo, MD'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-doctors-team-all-2-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a1a7750c-60ad-5b27-9a48-96d459ec9f65
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Internal Medicine</strong></p><p>By video: Tuesdays and Thursdays, 1pm to 6pm. English and French.</p><p>Video visits</p><p><a href="/virtual-care">Book a video visit</a></p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-boateng-058167'
+                  pb_content_title:
+                    -
+                      value: 'Kwame Boateng, MD'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-doctors-team-all-2-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 47fa357c-f933-53a2-bf86-9f307c34a100
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Pediatrics</strong></p><p>By video: weekdays, 3pm to 7pm, after school. English and Italian.</p><p>Video visits</p><p><a href="/virtual-care">Book a video visit</a></p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-marchetti-62f092'
+                  pb_content_title:
+                    -
+                      value: 'Sofia Marchetti, MD'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-doctors-team-all-2-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 67f24748-de88-54a3-af9c-5e9babbf1cb8
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Dermatology</strong></p><p>By video: Fridays, 9am to 3pm. English and Mandarin.</p><p>Video visits</p><p><a href="/virtual-care">Book a video visit</a></p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-lin-ec0d63'
+                  pb_content_title:
+                    -
+                      value: 'Grace Lin, MD'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-doctors-team-all-2-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 582a2d9e-bb1e-546c-9f16-996bb687c2cd
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Neurology</strong></p><p>By video: Wednesdays, 10am to 2pm. English and Hebrew.</p><p>Video visits</p><p><a href="/virtual-care">Book a video visit</a></p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-abrams-afa203'
+                  pb_content_title:
+                    -
+                      value: 'Ruth Abrams, MD'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-doctors-team-all-2-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3ce28aad-3954-5fa6-9646-5b408298bda5
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Behavioral Health</strong></p><p>By video: weekdays, 5pm to 9pm. English and Ewe.</p><p>Video visits</p><p><a href="/virtual-care">Book a video visit</a></p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-mensah-115875'
+                  pb_content_title:
+                    -
+                      value: 'Leah Mensah, PMHNP'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-doctors-team-all-2-i9
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--icon-cards hx-sc-features-grid-icon-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d598e364-b40a-5b7e-83e7-c3e6fc31edd7
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: aee164bc-4b94-5850-829c-21d547d0abb7
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-doctors-aside-choosing-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a6822d42-b9d1-55f6-9fd1-e3125f606fb7
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#tip-speak'
+                              title: 'Start with the language'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-doctors-aside-choosing-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 27887fa2-149b-5744-923b-21829c9d4f5c
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#tip-place'
+                              title: 'Pick a place you can reach'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-doctors-aside-choosing-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d43dabdf-3aca-5852-9a68-a4374b29c04d
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#tip-new'
+                              title: 'Look for new patients'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-doctors-aside-choosing-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8fbdc1e5-0a9a-577c-8b40-e0081a117faa
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#tip-talk'
+                              title: 'Talk it through'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-doctors-aside-choosing-i1-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b3d4de81-e740-5de1-be71-9d5253053ebe
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              title: 'Helping a parent choose'
+                              options: {  }
+                              target_uuid: edc89e8f-6ccc-5432-865a-4e68c5282e5c
+                              uri: 'internal:/health-library/helping-a-parent-choose-a-doctor'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-doctors-aside-choosing-i1-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3aa94aa4-9840-5890-abe4-8be089ffafd2
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-choose-doctor-9c904d'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-doctors-aside-choosing-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f5f87a01-e41f-5e9c-a908-3ba245326a3c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="tip-speak">Start with the language</h3><p>Every profile lists the languages a doctor speaks. If yours is missing, call 555-0180 for free language help.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-doctors-aside-choosing-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 644c1e7a-aaae-5fce-bd9a-051a01904108
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="tip-place">Pick a place you can reach</h3><p>Check the address and the bus route first. You are more likely to keep a visit that is easy to get to.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-doctors-aside-choosing-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5d704c18-56ea-59eb-be2a-f1af705ebdaf
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="tip-new">Look for new patients</h3><p>The label on each card tells you who is taking new patients today. Primary care sees most people within 48 hours.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-doctors-aside-choosing-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e7777543-6bf7-5e81-95bc-c9dc6b87a93d
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="tip-talk">Talk it through</h3><p>Not sure which doctor fits? Call the front desk on 555-0140 and tell us what the visit is for.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-doctors-aside-choosing-i6
+          pb_content_title:
+            -
+              value: 'Choosing a doctor'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 71ec7be3-368a-5653-a20f-1e23102c74ac
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Tell us what you need and we will suggest a doctor, or ask for an appointment now.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 5226e0c4-fc1d-5fc6-bbb1-50a3a1e8765e
+              uri: 'internal:/contact'
+          pb_content_link_secondary:
+            -
+              title: 'Request an appointment'
+              options: {  }
+              target_uuid: 0848c15d-5aaf-5187-8017-901a9581615f
+              uri: 'internal:/request-an-appointment'
+          pb_content_title:
+            -
+              value: 'Cannot find the right fit?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  field_meta_tags:
+    -
+      value: '{"description":"Search APEX Healthcare doctors by name or specialty, and see who is accepting new patients today."}'

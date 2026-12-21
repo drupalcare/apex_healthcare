@@ -1,0 +1,1004 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9a40ce36-ee8d-579b-993e-12a703c78e70
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    13afcb57-fe8e-5450-8581-8fc2e0cea15c: node
+    b96e42f5-0b71-5dd0-8402-7f9a50f12298: node
+    193bc05d-41fc-521f-b2a7-464ba574c57b: node
+    0848c15d-5aaf-5187-8017-901a9581615f: node
+    c04936a6-3a8b-5116-bc58-c6da3ee5f5c8: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Services and specialties'
+  created:
+    -
+      value: 1797226853
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-services
+  path:
+    -
+      alias: /services-and-specialties
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Heart, primary care, maternity, neurology, orthopedics and cancer care at APEX Healthcare, with three ways to find where to start."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: dd670447-48c9-5f80-b9ea-81b7caa25793
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Primary care, specialists and hospital care from one team. Choose a service, or ask us where to start.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'What we treat, and who to see'
+          pb_content_link:
+            -
+              title: 'Find a doctor'
+              options: {  }
+              target_uuid: 13afcb57-fe8e-5450-8581-8fc2e0cea15c
+              uri: 'internal:/find-a-doctor'
+          pb_content_svg_hero:
+            -
+              value: 'apex_healthcare:healthcare-care-team-bf6af0'
+          pb_content_title:
+            -
+              value: 'Services and specialties'
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1b15baba-b9cb-5a26-845f-0fd28e421b35
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>What we treat</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Virtual care'
+              options: {  }
+              target_uuid: b96e42f5-0b71-5dd0-8402-7f9a50f12298
+              uri: 'internal:/virtual-care'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 21857449-7459-5b59-b6b5-786c7afb1f7a
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 25410a28-1231-5acf-9855-2bb9681eb446
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A doctor who knows your history, close to home.</p><p><a href="/services/primary-care">See Primary Care</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-primary-care-58fe16'
+                  pb_content_title:
+                    -
+                      value: 'Primary Care'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-services-cards-services-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9d1680ec-e6cd-59a1-a372-c9b91f0ab699
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Clinic visits, tests and a supervised rehabilitation gym.</p><p><a href="/services/heart-and-vascular">See Heart and Vascular</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-service-heart-00e566'
+                  pb_content_title:
+                    -
+                      value: 'Heart and Vascular'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-services-cards-services-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9f3c1d74-c5ce-5775-bfb9-0eb5f68cde27
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>From the first appointment to the first week at home.</p><p><a href="/services/womens-health-and-maternity">See Women''s Health and Maternity</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-maternity-a4ce08'
+                  pb_content_title:
+                    -
+                      value: "Women's Health and Maternity"
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-services-cards-services-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fb3fb674-1d2a-54d8-8f1e-d332187d772f
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Specialists and therapists who plan recovery together.</p><p><a href="/services/neurology-and-stroke">See Neurology and Stroke</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-neurology-c40eab'
+                  pb_content_title:
+                    -
+                      value: 'Neurology and Stroke'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-services-cards-services-2-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1ae3a774-cd7b-5cee-9d65-b042ea322c04
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Hips, knees and backs, with therapy in the same building.</p><p><a href="/find-a-doctor">Find a doctor</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-orthopedics-34cbc9'
+                  pb_content_title:
+                    -
+                      value: 'Orthopedics and Spine'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-services-cards-services-2-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8c55975f-282e-5978-863f-1367be9eadc9
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Treatment, support and a family lounge on every floor.</p><p><a href="/locations/cancer-center">See the Cancer Center</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-cancer-care-826084'
+                  pb_content_title:
+                    -
+                      value: 'Cancer Care'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-services-cards-services-2-i6
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 46398076-29aa-5028-a03d-ccfb0b2bb83d
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cb4b1d91-5b23-5875-86e5-3c9186b773ab
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9ce57d2f-2a06-521b-9415-93399de76da2
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: dc425618-b463-5b14-a1c4-43d717446c2d
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Tell the nurse advice line what is happening and ask which service to see.</p><dl><dt>Nurse advice line</dt><dd><a href="tel:555-0111">555-0111</a></dd><dt>Good to have ready</dt><dd>A list of the medicines you take</dd><dt>Language help</dt><dd>Free on 555-0180</dd><dt>Emergency</dt><dd>Call 911</dd></dl>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'Compare the ways to be seen'
+                                      options: {  }
+                                      target_uuid: 193bc05d-41fc-521f-b2a7-464ba574c57b
+                                      uri: 'internal:/get-care-now'
+                                  pb_content_title:
+                                    -
+                                      value: 'Talk it through first'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-services-tabs-start-i1-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: b0c90271-e2e8-528f-be6f-93800471bab6
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_healthcare:healthcare-help-line-6856a5'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-services-tabs-start-i1-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-services-tabs-start-i1-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'Call a nurse'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d42906c4-1039-55b8-a5a3-a125d9efb51f
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c0d9a2a4-134e-5c04-89a6-e4432f6e09cd
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: acb524c9-f677-5325-903f-7723b27036f8
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Your own doctor can look at the whole picture and send you to the right specialist.</p><dl><dt>Best for</dt><dd>Anything that keeps coming back</dd><dt>Where</dt><dd>Kingsbridge and Eastfield</dd><dt>Open</dt><dd>8am to 6pm, Monday to Friday</dd><dt>No doctor yet?</dt><dd>Search by language and place</dd></dl>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'Find a doctor'
+                                      options: {  }
+                                      target_uuid: 13afcb57-fe8e-5450-8581-8fc2e0cea15c
+                                      uri: 'internal:/find-a-doctor'
+                                  pb_content_title:
+                                    -
+                                      value: 'Start with someone who knows you'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-services-tabs-start-i2-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: d8f3fe71-b850-5e21-8f58-b66042440ac2
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_healthcare:healthcare-own-doctor-50a819'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-services-tabs-start-i2-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-services-tabs-start-i2-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'Ask your own doctor'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8d460d68-0f15-5e02-8f9e-0681e26a3f45
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d8429605-365e-5548-991e-a8f458532766
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 4deee350-896d-59be-b07a-5127e655bb27
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>A first conversation from a phone, tablet or computer, before you travel anywhere.</p><dl><dt>Open</dt><dd>7am to 11pm, every day</dd><dt>Age</dt><dd>2 and over</dd><dt>Good for</dt><dd>Refills and follow-up questions</dd><dt>You need</dt><dd>A MyAPEX account</dd></dl>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'How a video visit works'
+                                      options: {  }
+                                      target_uuid: b96e42f5-0b71-5dd0-8402-7f9a50f12298
+                                      uri: 'internal:/virtual-care'
+                                  pb_content_title:
+                                    -
+                                      value: 'See a clinician from home'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-services-tabs-start-i3-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 1f36eb77-0ddd-5e2b-a7d3-bc16960963f6
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_healthcare:healthcare-video-visit-c78da1'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-services-tabs-start-i3-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-services-tabs-start-i3-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'Ask by video'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Not sure where to start?'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--tabs-folder hx-sc-band-tabs-folder'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2d851f6f-7b03-54f6-84da-406309b7577b
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Tell us which service you need and which location suits you.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Request an appointment'
+              options: {  }
+              target_uuid: 0848c15d-5aaf-5187-8017-901a9581615f
+              uri: 'internal:/request-an-appointment'
+          pb_content_link_secondary:
+            -
+              title: 'See all nine locations'
+              options: {  }
+              target_uuid: c04936a6-3a8b-5116-bc58-c6da3ee5f5c8
+              uri: 'internal:/locations-and-directions'
+          pb_content_title:
+            -
+              value: 'Ready to book a visit?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

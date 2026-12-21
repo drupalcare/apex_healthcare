@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 732c74e3-8a86-543c-b22b-c0728a5a7808
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    26fe2971-f334-5bc0-9423-ce6712c87e6b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Look after someone else'
+  created:
+    -
+      value: 1796122800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-look-after-someone-else
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'One guide'
+  fw_row_list:
+    -
+      entity: 26fe2971-f334-5bc0-9423-ce6712c87e6b
+  fw_row_tab:
+    -
+      value: 'Family and caregivers'
+  fw_row_text:
+    -
+      value: '<p>Help for choosing a doctor together, and a group for people who give care at home.</p><ul><li><a href="/health-library/helping-a-parent-choose-a-doctor">Helping a parent choose a doctor</a></li><li><a href="/classes-and-events/caregiver-support-group">Caregiver Support Group</a></li><li><a href="/patients-and-visitors">Visiting someone in hospital</a></li></ul>'
+      format: fw_basic

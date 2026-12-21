@@ -1,0 +1,422 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a72ff0d5-62cc-5b6c-9947-42b3f1413f56
+  bundle: apex_person
+  default_langcode: en
+  depends:
+    20d988ac-64cb-5252-9628-84c83b36eeb8: file
+    0848c15d-5aaf-5187-8017-901a9581615f: node
+    c04936a6-3a8b-5116-bc58-c6da3ee5f5c8: node
+    0cc4faea-86d5-5eff-b64c-01275024e9fb: node
+    13afcb57-fe8e-5450-8581-8fc2e0cea15c: node
+    a8e33717-9d64-560e-9f5e-c4dc36956cd1: node
+    2c07ca57-dfb9-5d3f-8c25-575784dd454f: node
+    f5ab9929-50c3-54fa-bf47-d97c58c1842b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Daniel Reyes, MD'
+  created:
+    -
+      value: 1797226853
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-daniel-reyes
+  path:
+    -
+      alias: /find-a-doctor/daniel-reyes
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Portrait of Daniel Reyes'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 20d988ac-64cb-5252-9628-84c83b36eeb8
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0a6ed2cc-2cdb-5d55-8e04-fd181c94d38d
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e789c707-96ff-5c38-9997-920fda81166d
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-reyes-8e2a7c'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-daniel-reyes-portrait-beside-name-and-bio-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 26bac83d-8404-522a-8abf-7928be312f7e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Cardiology</p><p>Dr. Reyes sees patients for heart care at the Heart and Vascular Center in Kingsbridge, where appointments, tests and cardiac rehabilitation are under one roof. He speaks English and Spanish.</p><p>Accepting new patients</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Request an appointment'
+                      options: {  }
+                      target_uuid: 0848c15d-5aaf-5187-8017-901a9581615f
+                      uri: 'internal:/request-an-appointment'
+                  pb_content_title:
+                    -
+                      value: 'Daniel Reyes, MD'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-daniel-reyes-portrait-beside-name-and-bio-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l4_l8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5778da97-6fcc-5740-9ade-afab19f2766b
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Specialty</dt><dd>Cardiology</dd><dt>Place</dt><dd>Heart and Vascular Center, 8am to 5pm, Monday to Friday</dd><dt>Languages</dt><dd>English and Spanish</dd><dt>New patients</dt><dd>Accepting new patients</dd></dl>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Locations and directions'
+              options: {  }
+              target_uuid: c04936a6-3a8b-5116-bc58-c6da3ee5f5c8
+              uri: 'internal:/locations-and-directions'
+          pb_content_title:
+            -
+              value: 'At a glance'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b58a65d4-6060-512c-8979-e259c38dea74
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Bring a list of the medicines you take and the questions you want answered. Arrive 10 minutes early. If you need an interpreter, call 555-0180 for free language help.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Getting ready for a checkup'
+              options: {  }
+              target_uuid: 0cc4faea-86d5-5eff-b64c-01275024e9fb
+              uri: 'internal:/health-library/getting-ready-for-a-checkup'
+          pb_content_title:
+            -
+              value: 'Your first visit'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset-titled hx-sc-intro-simple-inset-titled'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f5ad50a3-4bd4-5925-b709-16b7f300e530
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More doctors taking new patients</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Search every provider'
+              options: {  }
+              target_uuid: 13afcb57-fe8e-5450-8581-8fc2e0cea15c
+              uri: 'internal:/find-a-doctor'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9e86a33f-bf9f-55c3-955e-2bdbb86c5ee5
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--more hx-sc-links-link-more'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1763af86-b786-50e7-ba73-3a1f62e7c6bc
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Amara Osei, MD, Family Medicine'
+                      options: {  }
+                      target_uuid: a8e33717-9d64-560e-9f5e-c4dc36956cd1
+                      uri: 'internal:/find-a-doctor/amara-osei'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-daniel-reyes-other-doctors-at-this-place-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d9471ff2-17e6-54f1-a96d-faa7078625bc
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Ruth Adeyemi, MD, Obstetrics and Gynecology'
+                      options: {  }
+                      target_uuid: 2c07ca57-dfb9-5d3f-8c25-575784dd454f
+                      uri: 'internal:/find-a-doctor/ruth-adeyemi'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-daniel-reyes-other-doctors-at-this-place-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f05ab123-dd20-59de-b78a-274f9dc05001
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Daniel Okonkwo, MD, Pediatrics'
+                      options: {  }
+                      target_uuid: f5ab9929-50c3-54fa-bf47-d97c58c1842b
+                      uri: 'internal:/find-a-doctor/daniel-okonkwo'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-daniel-reyes-other-doctors-at-this-place-2-i3
+  apex_summary:
+    -
+      value: 'Daniel Reyes, MD, is a cardiologist at the Heart and Vascular Center in Kingsbridge. He speaks English and Spanish and is accepting new patients.'
+  field_meta_tags:
+    -
+      value: '{"description":"Daniel Reyes, MD, is a cardiologist at the Heart and Vascular Center in Kingsbridge. He speaks English and Spanish and is accepting new patients."}'

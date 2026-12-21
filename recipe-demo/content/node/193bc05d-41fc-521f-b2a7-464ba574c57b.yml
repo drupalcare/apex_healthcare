@@ -1,0 +1,1313 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 193bc05d-41fc-521f-b2a7-464ba574c57b
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    0848c15d-5aaf-5187-8017-901a9581615f: node
+    b96e42f5-0b71-5dd0-8402-7f9a50f12298: node
+    13afcb57-fe8e-5450-8581-8fc2e0cea15c: node
+    c04936a6-3a8b-5116-bc58-c6da3ee5f5c8: node
+    74f3e3f5-3ecf-5665-ae19-228429286f46: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Get Care Now'
+  created:
+    -
+      value: 1797226853
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-get-care
+  path:
+    -
+      alias: /get-care-now
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Compare urgent care, a video visit and your own doctor at APEX Healthcare: who each one suits, opening hours and what it costs."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0b9c77cf-4c1e-5b8b-a008-3d7208b0b7db
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Walk in, join by video or book your own doctor. Compare the hours and the cost below.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'Where to go, and when'
+          pb_content_link:
+            -
+              title: 'Request an appointment'
+              options: {  }
+              target_uuid: 0848c15d-5aaf-5187-8017-901a9581615f
+              uri: 'internal:/request-an-appointment'
+          pb_content_svg_hero:
+            -
+              value: 'apex_healthcare:healthcare-ways-626688'
+          pb_content_title:
+            -
+              value: 'Get Care Now'
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 60c04be8-309a-5688-85dd-69c32b516e1d
+          bundle: alert_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_alert_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d51203d6-cdfa-5c7b-9f0f-e767d0382ffc
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>If this is a medical emergency, call 911.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-get-care-callout-911-i1
+          pb_content_title:
+            -
+              value: 'Call 911'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_alert_close_persist:
+            -
+              value: none
+          pb_display_alert_countdown_sec:
+            -
+              value: 5
+          pb_display_alert_dismissal_type:
+            -
+              value: none
+          pb_display_alert_show_cdown_lbl:
+            -
+              value: true
+          pb_display_alert_show_state_lbl:
+            -
+              value: false
+          pb_display_alert_state:
+            -
+              value: warning
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-alert pb-sl-alert--standing hx-sc-callout-alert-standing'
+          pb_display_show_close_button:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 379e23e3-4337-5514-ae20-512ea4b35757
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 62f688dc-d050-5323-9034-930acc79e00c
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0afb6310-e331-5da7-b4a5-c6e46c237b19
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 91c3f6b4-5349-5446-9438-68a3742ad2df
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>For a problem that cannot wait for your own doctor. There are three clinics, and you do not need an appointment.</p><dl><dt>Open</dt><dd>8am to 8pm, every day</dd><dt>Cost</dt><dd>About a quarter of an emergency visit</dd><dt>On site</dt><dd>X-ray and lab tests at all three</dd><dt>Children</dt><dd>From three months old</dd></dl>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      uri: 'internal:#clinics'
+                                      title: 'See the three clinics'
+                                      options: {  }
+                                  pb_content_title:
+                                    -
+                                      value: 'Walk in today'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-get-care-tabs-ways-i1-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 3baafc4c-7ae0-58f3-aea5-8bceeeca1722
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_healthcare:healthcare-walk-in-0859d5'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-get-care-tabs-ways-i1-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-get-care-tabs-ways-i1-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'Urgent care'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1b7c9796-20e9-565b-a480-5dc056250d71
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 78c56f11-f86e-560b-abdd-a462a79da63c
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 1ca41559-41d5-5a11-91e1-2f800c48128f
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>For a refill, a follow-up question or a first conversation. Join from a phone, tablet or computer.</p><dl><dt>Open</dt><dd>7am to 11pm, every day</dd><dt>Cost</dt><dd>$49 without insurance</dd><dt>Usual wait</dt><dd>Under an hour</dd><dt>Age</dt><dd>2 and over</dd></dl>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'How a video visit works'
+                                      options: {  }
+                                      target_uuid: b96e42f5-0b71-5dd0-8402-7f9a50f12298
+                                      uri: 'internal:/virtual-care'
+                                  pb_content_title:
+                                    -
+                                      value: 'See a clinician from home'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-get-care-tabs-ways-i2-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: bb110ea0-bfd4-54ee-a5c9-58b32ebe47b3
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_healthcare:healthcare-video-visit-c78da1'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-get-care-tabs-ways-i2-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-get-care-tabs-ways-i2-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'Video visit'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d21b6633-bed8-5468-8b5d-cc34d186606f
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c3aa8df2-1ab3-5c4f-b648-2695acfee188
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: a0681f2e-cc7a-5acd-a5d2-a8a78be130b8
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>For checkups, vaccines, ongoing care and anything that keeps coming back. Your doctor knows your history.</p><dl><dt>Open</dt><dd>8am to 6pm, Monday to Friday</dd><dt>Cost</dt><dd>Your usual office copay</dd><dt>Usual wait</dt><dd>Most visits within 48 hours</dd><dt>Where</dt><dd>Our neighborhood offices</dd></dl>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'Find a doctor taking new patients'
+                                      options: {  }
+                                      target_uuid: 13afcb57-fe8e-5450-8581-8fc2e0cea15c
+                                      uri: 'internal:/find-a-doctor'
+                                  pb_content_title:
+                                    -
+                                      value: 'Book a visit'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-get-care-tabs-ways-i3-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: ce42dae9-d7a8-5d69-8cd4-80fac6fad2be
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_healthcare:healthcare-own-doctor-50a819'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-get-care-tabs-ways-i3-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-get-care-tabs-ways-i3-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'Your own doctor'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'For everything else, three choices'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--tabs-folder hx-sc-band-tabs-folder'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8501fe59-1b5e-58e9-825e-185501d23481
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2 id="clinics">Clinics and offices near you</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All nine locations, A to Z'
+              options: {  }
+              target_uuid: c04936a6-3a8b-5116-bc58-c6da3ee5f5c8
+              uri: 'internal:/locations-and-directions'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1ec9a91d-f81b-5373-90df-a732c7744b45
+          bundle: 3d_carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_3dcar_lheight:
+            -
+              value: '500'
+          pb_content_3dcar_sheight:
+            -
+              value: '450'
+          pb_content_3d_car_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c64f892c-ee4b-5166-bdc7-dc18b7441677
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>1210 Riverside Parkway, Kingsbridge. 8am to 8pm, every day.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: c04936a6-3a8b-5116-bc58-c6da3ee5f5c8
+                      uri: 'internal:/locations-and-directions'
+                  pb_content_image_link_title:
+                    -
+                      value: 'Get directions'
+                  pb_content_kicker:
+                    -
+                      value: 'Urgent care'
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_healthcare:healthcare-place-riverside-dee87c'
+                  pb_content_title:
+                    -
+                      value: 'Urgent Care Riverside'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-get-care-cards-clinics-2-i1
+                  pb_display_hero:
+                    -
+                      value: pb__ds_middle
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 12e3aaef-9102-5ded-bbc3-2be6e2f2e99b
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>45 Marketplace Drive, Eastfield. 8am to 8pm, every day.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: c04936a6-3a8b-5116-bc58-c6da3ee5f5c8
+                      uri: 'internal:/locations-and-directions'
+                  pb_content_image_link_title:
+                    -
+                      value: 'Get directions'
+                  pb_content_kicker:
+                    -
+                      value: 'Urgent care'
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_healthcare:healthcare-place-market-dceb00'
+                  pb_content_title:
+                    -
+                      value: 'Urgent Care Eastfield'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-get-care-cards-clinics-2-i2
+                  pb_display_hero:
+                    -
+                      value: pb__ds_middle
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 35797220-e94c-5d56-8a61-21678880c2a8
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>92 Foundry Road, Northgate. 8am to 8pm, every day.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: c04936a6-3a8b-5116-bc58-c6da3ee5f5c8
+                      uri: 'internal:/locations-and-directions'
+                  pb_content_image_link_title:
+                    -
+                      value: 'Get directions'
+                  pb_content_kicker:
+                    -
+                      value: 'Urgent care'
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_healthcare:healthcare-place-foundry-46635f'
+                  pb_content_title:
+                    -
+                      value: 'Urgent Care Northgate'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-get-care-cards-clinics-2-i3
+                  pb_display_hero:
+                    -
+                      value: pb__ds_middle
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6238bfc5-0559-5615-aca7-f056b164dd48
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>45 Marketplace Drive, Eastfield. 8am to 6pm, Monday to Friday.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: c04936a6-3a8b-5116-bc58-c6da3ee5f5c8
+                      uri: 'internal:/locations-and-directions'
+                  pb_content_image_link_title:
+                    -
+                      value: 'Get directions'
+                  pb_content_kicker:
+                    -
+                      value: 'Your own doctor'
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_healthcare:healthcare-place-neighborhood-fe6df1'
+                  pb_content_title:
+                    -
+                      value: 'Primary Care Eastfield'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-get-care-cards-clinics-2-i4
+                  pb_display_hero:
+                    -
+                      value: pb__ds_middle
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 396cbf2c-4d53-5d3c-ae79-f2dc2e5a302a
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Primary care in Kingsbridge. 8am to 6pm, Monday to Friday.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: c04936a6-3a8b-5116-bc58-c6da3ee5f5c8
+                      uri: 'internal:/locations-and-directions'
+                  pb_content_image_link_title:
+                    -
+                      value: 'Get directions'
+                  pb_content_kicker:
+                    -
+                      value: 'Your own doctor'
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_healthcare:healthcare-place-square-dab9a8'
+                  pb_content_title:
+                    -
+                      value: 'Kingsbridge Central'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-get-care-cards-clinics-2-i5
+                  pb_display_hero:
+                    -
+                      value: pb__ds_middle
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8f20d213-dd6f-58a0-9803-5f46267bbd38
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>1200 Riverside Parkway, Kingsbridge. Open 24 hours.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: c04936a6-3a8b-5116-bc58-c6da3ee5f5c8
+                      uri: 'internal:/locations-and-directions'
+                  pb_content_image_link_title:
+                    -
+                      value: 'Get directions'
+                  pb_content_kicker:
+                    -
+                      value: Hospital
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_healthcare:healthcare-place-medical-center-014caf'
+                  pb_content_title:
+                    -
+                      value: 'APEX Medical Center'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-get-care-cards-clinics-2-i6
+                  pb_display_hero:
+                    -
+                      value: pb__ds_middle
+          pb_display_3d_caro_breakpoints:
+            -
+              value: pb__768
+          pb_display_3d_car_style:
+            -
+              value: coverflow
+          pb_display_3d_play_stop:
+            -
+              value: 7000
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--3d-carousel-portfolio hx-sc-band-three-d-carousel-portfolio'
+          pb_display_width:
+            -
+              value: pb__pmw_100
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 06b687e5-2b40-5df9-a36f-334fb54a490c
+          bundle: image_background_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_main:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2683c3ca-b014-5baf-aafc-5bc4289eca83
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A wait that is right when the page loads is usually wrong by the time you park.</p><p>Urgent care is not first come, first served either. The person who needs help most goes first.</p><p>What we can tell you is where to go and when each clinic is open.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See opening hours'
+                      options: {  }
+                      target_uuid: c04936a6-3a8b-5116-bc58-c6da3ee5f5c8
+                      uri: 'internal:/locations-and-directions'
+                  pb_content_title:
+                    -
+                      value: 'Why we do not publish a wait time'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-get-care-callout-wait-i1
+          pb_display_background_attachment:
+            -
+              value: scroll
+          pb_display_bg_opacity:
+            -
+              value: 5
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--image-background-side-sheet hx-sc-band-image-background-side-sheet'
+          pb_display_image_alignment:
+            -
+              value: center_center
+          pb_display_image_breakpoint:
+            -
+              value: pb__992
+          pb_display_image_min_height:
+            -
+              value: 480
+          pb_display_image_repetition:
+            -
+              value: repeat
+          pb_display_image_sizing:
+            -
+              value: cover
+          pb_display_svg_background:
+            -
+              value: 'apex_healthcare:healthcare-waiting-room-6179a9'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d9dd8991-c55d-547a-ad18-c7d8033c63f9
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Common questions</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All patient questions'
+              options: {  }
+              target_uuid: 74f3e3f5-3ecf-5665-ae19-228429286f46
+              uri: 'internal:/patient-faqs'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ca2bd7b8-6e6b-535e-b756-b6e6f150460a
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_faq_care
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvja-faq
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1f8e1d38-056c-5262-b282-c725ef3c9d8c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Request a visit and hear back within one business day, or see a clinician by video today.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Request an appointment'
+              options: {  }
+              target_uuid: 0848c15d-5aaf-5187-8017-901a9581615f
+              uri: 'internal:/request-an-appointment'
+          pb_content_link_secondary:
+            -
+              title: 'Start a video visit'
+              options: {  }
+              target_uuid: b96e42f5-0b71-5dd0-8402-7f9a50f12298
+              uri: 'internal:/virtual-care'
+          pb_content_title:
+            -
+              value: 'When you know what you need'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

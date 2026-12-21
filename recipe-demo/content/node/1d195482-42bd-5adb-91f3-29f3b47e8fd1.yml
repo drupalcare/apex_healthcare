@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1d195482-42bd-5adb-91f3-29f3b47e8fd1
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What if I need a test?'
+  created:
+    -
+      value: 1796079600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-if-i-need-a-test
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>The clinician orders it, and you go to any APEX lab or imaging site.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'What if I need a test?'

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 4c266498-a8a9-5311-b143-828fa3f90c10
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-guide-medicine-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-guide-medicine-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 13803
+  status:
+    -
+      value: true

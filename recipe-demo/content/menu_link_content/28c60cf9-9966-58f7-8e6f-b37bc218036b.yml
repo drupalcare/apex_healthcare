@@ -1,0 +1,39 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 28c60cf9-9966-58f7-8e6f-b37bc218036b
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    9a40ce36-ee8d-579b-993e-12a703c78e70: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: Services
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: 9a40ce36-ee8d-579b-993e-12a703c78e70
+      uri: 'internal:/services-and-specialties'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 4
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true

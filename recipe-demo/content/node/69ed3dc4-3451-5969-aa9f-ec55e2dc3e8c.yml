@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 69ed3dc4-3451-5969-aa9f-ec55e2dc3e8c
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Where do visitors park?'
+  created:
+    -
+      value: 1795964400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-where-do-visitors-park
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Free in the garage, levels 2 and 3.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Where do visitors park?'

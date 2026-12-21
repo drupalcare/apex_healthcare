@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 0be0d6fd-1d97-47e1-bc2c-f139a2e7c235
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/fw_request_an_appointment
+  alias:
+    -
+      value: /form/fw-request-an-appointment
+  status:
+    -
+      value: true

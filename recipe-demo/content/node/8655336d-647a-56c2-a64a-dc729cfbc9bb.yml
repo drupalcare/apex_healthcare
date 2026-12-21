@@ -1,0 +1,241 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8655336d-647a-56c2-a64a-dc729cfbc9bb
+  bundle: pb_content
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Health Library'
+  created:
+    -
+      value: 1797226853
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-health-library
+  path:
+    -
+      alias: /health-library
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Short guides in plain words from APEX Healthcare: getting ready for a visit, new medicines, test results and helping family."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 78b2a57c-c518-5074-9170-b550a2959848
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Short guides in plain words: getting ready for a visit, asking about a medicine, reading a test result and looking after someone else.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'Two-minute reads'
+          pb_content_link:
+            -
+              uri: 'internal:#guides'
+              title: 'See the latest guides'
+              options: {  }
+          pb_content_svg_hero:
+            -
+              value: 'apex_healthcare:healthcare-library-3e4b12'
+          pb_content_title:
+            -
+              value: 'Health Library'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-masthead hx-sc-hero-masthead'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 423d2986-1fac-55a3-add3-ee30eae2e38b
+          bundle: wg_search_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--search hx-sc-facts-widget-search'
+          wg_content_search_action:
+            -
+              uri: 'internal:/search'
+              title: null
+              options: {  }
+          wg_content_search_button:
+            -
+              value: Search
+          wg_content_search_keyword_label:
+            -
+              value: 'Word or topic'
+          wg_content_search_keyword_param:
+            -
+              value: keys
+          wg_content_search_lede:
+            -
+              value: 'Try one word, such as “results”.'
+          wg_content_search_placeholder:
+            -
+              value: Checkup
+          wg_content_search_title:
+            -
+              value: 'Search this site'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bf711d8e-efca-50de-a333-6d0e8aa905f9
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2 id="guides">Latest guides</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 28021e88-d888-52ae-8c78-31bad40a7b6e
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_views:
+            -
+              target_id: fw_cards_guides
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--gazette hx-sc-rows-views-gazette'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b4cb6143-7179-5f6d-9b1c-ae444d8188f3
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Guides by topic'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_content_views:
+            -
+              target_id: fw_tabs_topics
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjt-contents
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

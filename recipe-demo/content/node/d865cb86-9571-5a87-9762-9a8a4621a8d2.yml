@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d865cb86-9571-5a87-9762-9a8a4621a8d2
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What if I have no camera?'
+  created:
+    -
+      value: 1796083200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-if-i-have-no-camera
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Call the front desk on 555-0140 and we will find another way to see you.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'What if I have no camera?'

@@ -1,0 +1,636 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 21812ce0-91f9-5c4f-b9fa-3025900f8d55
+  bundle: apex_location
+  default_langcode: en
+  depends:
+    98b2503f-0bd5-56b9-b673-a4730a6f4d1e: file
+    9a40ce36-ee8d-579b-993e-12a703c78e70: node
+    13afcb57-fe8e-5450-8581-8fc2e0cea15c: node
+    a8e33717-9d64-560e-9f5e-c4dc36956cd1: node
+    f5ab9929-50c3-54fa-bf47-d97c58c1842b: node
+    2c07ca57-dfb9-5d3f-8c25-575784dd454f: node
+    0848c15d-5aaf-5187-8017-901a9581615f: node
+    b96e42f5-0b71-5dd0-8402-7f9a50f12298: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Urgent Care Northgate'
+  created:
+    -
+      value: 1797226853
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-urgent-care-northgate
+  path:
+    -
+      alias: /locations/urgent-care-northgate
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'A clinic with an orange porch and a medical cross on its roof'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 98b2503f-0bd5-56b9-b673-a4730a6f4d1e
+  apex_location_address_street:
+    -
+      value: '92 Foundry Road, Northgate'
+  apex_location_parking:
+    -
+      value: 'Free garage, level 1 is for visitors'
+  apex_location_phone:
+    -
+      value: 555-0140
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ebb99482-b829-5f3b-b8da-6d14e57ce253
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>92 Foundry Road, Northgate</p><p>Open 8am to 8pm, every day</p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_healthcare:healthcare-place-northgate-c156be'
+          pb_content_title:
+            -
+              value: 'Urgent Care Northgate'
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--caption hx-sc-hero-caption'
+          pb_display_hero:
+            -
+              value: pb__ds_bottom_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 45f933ff-f896-5ade-a2ff-f7f2042575c3
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Address</dt><dd>92 Foundry Road, Northgate</dd><dt>Hours</dt><dd>8am to 8pm, every day</dd><dt>Parking</dt><dd>Free garage, level 1 is for visitors</dd><dt>By bus</dt><dd>Route 11, Foundry Road stop</dd><dt>Phone</dt><dd>555-0140, the front desk</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Plan your visit'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 005c2484-cfb6-5b90-b076-24500207c388
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_healthcare:healthcare-county-map-1e02cb'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5929dae1-afd0-5f33-b29a-961d85077dbb
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1d020b0b-5046-53e9-a591-1034d46c41c7
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-place-foundry-46635f'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-urgent-care-northgate-what-is-here-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dc32bf15-5a1b-540a-b669-141d415a64a4
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Walk in without an appointment, for a problem that cannot wait for your own doctor.</p><dl><dt>Children</dt><dd>From three months old</dd><dt>Next door</dt><dd>North Hospital, on the same entrance road</dd></dl>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'All services and specialties'
+                      options: {  }
+                      target_uuid: 9a40ce36-ee8d-579b-993e-12a703c78e70
+                      uri: 'internal:/services-and-specialties'
+                  pb_content_title:
+                    -
+                      value: 'What is here'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-urgent-care-northgate-what-is-here-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 298470a4-acfc-5d50-a53f-1bf0109e4616
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Doctors taking new patients</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Search every provider'
+              options: {  }
+              target_uuid: 13afcb57-fe8e-5450-8581-8fc2e0cea15c
+              uri: 'internal:/find-a-doctor'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 39d9b635-e835-568f-aa2e-0248328ebcc2
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d4625106-2ac9-5d07-9ca3-d0e8dc5cfa4b
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Family Medicine</p><p>Primary Care Kingsbridge Central. English and Twi. Accepting new patients.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: a8e33717-9d64-560e-9f5e-c4dc36956cd1
+                      uri: 'internal:/find-a-doctor/amara-osei'
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-osei-31d3ba'
+                  pb_content_title:
+                    -
+                      value: 'Amara Osei, MD'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-urgent-care-northgate-doctors-at-this-place-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f97b7869-025b-5300-a9a4-227309cfe445
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Pediatrics</p><p>Primary Care Eastfield. English and Igbo. Accepting new patients.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: f5ab9929-50c3-54fa-bf47-d97c58c1842b
+                      uri: 'internal:/find-a-doctor/daniel-okonkwo'
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-okonkwo-efab7f'
+                  pb_content_title:
+                    -
+                      value: 'Daniel Okonkwo, MD'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-urgent-care-northgate-doctors-at-this-place-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9b3eae6c-cc58-5106-8d6f-ac1cc3846536
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Obstetrics and Gynecology</p><p>APEX Medical Center. English and Yoruba. Accepting new patients.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 2c07ca57-dfb9-5d3f-8c25-575784dd454f
+                      uri: 'internal:/find-a-doctor/ruth-adeyemi'
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-adeyemi-f9b913'
+                  pb_content_title:
+                    -
+                      value: 'Ruth Adeyemi, MD'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-urgent-care-northgate-doctors-at-this-place-2-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--icon-cards hx-sc-features-grid-icon-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0df8304b-fffd-54ab-a1ba-4fbc94930e6d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Ask for a time with your own doctor, or see a clinician by video.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Request an appointment'
+              options: {  }
+              target_uuid: 0848c15d-5aaf-5187-8017-901a9581615f
+              uri: 'internal:/request-an-appointment'
+          pb_content_link_secondary:
+            -
+              title: 'How a video visit works'
+              options: {  }
+              target_uuid: b96e42f5-0b71-5dd0-8402-7f9a50f12298
+              uri: 'internal:/virtual-care'
+          pb_content_title:
+            -
+              value: 'Need a follow-up?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'Walk-in urgent care at 92 Foundry Road, Northgate, open 8am to 8pm every day, beside North Hospital. No appointment is needed.'
+  field_meta_tags:
+    -
+      value: '{"description":"Walk-in urgent care at 92 Foundry Road, Northgate, open 8am to 8pm every day, beside North Hospital. No appointment is needed."}'

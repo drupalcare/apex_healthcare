@@ -1,0 +1,652 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5a23ca89-170e-59f1-86e6-6b4c3e805ab8
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    ca691f3d-08fe-50ae-a651-cefb88f73c65: node
+    54f13fce-aaa8-5314-9179-277ab5e4fd08: node
+    87650467-de7f-5ba8-b258-3ca1698579e6: node
+    5226e0c4-fc1d-5fc6-bbb1-50a3a1e8765e: node
+    c04936a6-3a8b-5116-bc58-c6da3ee5f5c8: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Classes and groups'
+  created:
+    -
+      value: 1797226853
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-classes
+  path:
+    -
+      alias: /classes-and-events
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Classes and support groups at APEX Healthcare: childbirth, diabetes, caregiving, first aid, new parents and grief, with dates."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e6fb5a07-2bfc-5882-96a6-969da32296f5
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Learn something useful, or sit with people who understand. Most are free, and some meet online.</p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_healthcare:healthcare-class-room-b9114e'
+          pb_content_title:
+            -
+              value: 'Classes and groups'
+          pb_content_title_alignment:
+            -
+              value: center
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--centered hx-sc-hero-centered'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b9151f1f-aca1-57c6-b602-d4accc4f521d
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 44df6950-0a88-52aa-bf58-7b9b8826e310
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>January 2027</p><ol><li><strong>12</strong> Tuesday</li><li><strong>20</strong> Wednesday</li><li><strong>21</strong> Thursday</li></ol>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-classes-facts-dates-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f63ddf1c-24e2-5c77-b9a9-a77af5c29c38
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>February 2027</p><ol><li><strong>6</strong> Saturday</li><li><strong>16</strong> Tuesday</li><li><strong>25</strong> Thursday</li></ol>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-classes-facts-dates-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 411b75aa-ce47-50fb-b28f-0f8a2e627f12
+          bundle: accordion_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_accordion_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 30920f7f-2e68-57c7-b38a-fe960b2fa6ae
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 958662ff-5c7e-5bfe-b366-7deeff3b5671
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Four Tuesdays from January 12, 2027, 6pm, at APEX Medical Center. $40 for a couple.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'About Childbirth Preparation'
+                              options: {  }
+                              target_uuid: ca691f3d-08fe-50ae-a651-cefb88f73c65
+                              uri: 'internal:/classes-and-events/childbirth-preparation'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-classes-timeline-classes-i1-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'January 12: Childbirth Preparation'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 908dbb71-012b-5c63-8a06-6ac23e1316df
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4f755348-92fc-5760-b188-715cd15a8591
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Wednesday, January 20, 2027, 10am, at Primary Care Eastfield. Free.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'About Living Well with Diabetes'
+                              options: {  }
+                              target_uuid: 54f13fce-aaa8-5314-9179-277ab5e4fd08
+                              uri: 'internal:/classes-and-events/living-well-with-diabetes'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-classes-timeline-classes-i2-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'January 20: Living Well with Diabetes'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 547c3833-3da7-5cfa-bb58-f1f2756318d9
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e215fd7d-9a39-5f80-8984-3036e2687386
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Every other Thursday from January 21, 2027, 7pm, online. Free.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'About the Caregiver Support Group'
+                              options: {  }
+                              target_uuid: 87650467-de7f-5ba8-b258-3ca1698579e6
+                              uri: 'internal:/classes-and-events/caregiver-support-group'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-classes-timeline-classes-i3-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'January 21: Caregiver Support Group'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b8f0327a-3ceb-56da-aff3-4052c2e622fd
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 47fae21e-9558-57b7-b8ad-025c75a5e477
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Saturday, February 6, 2027, 9am, at North Hospital. $15, and children over 12 are welcome.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Ask about Family First Aid'
+                              options: {  }
+                              target_uuid: 5226e0c4-fc1d-5fc6-bbb1-50a3a1e8765e
+                              uri: 'internal:/contact'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-classes-timeline-classes-i4-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'February 6: Family First Aid'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d61804ab-421d-592b-aa04-1b72d0ed0ebd
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 37f8342b-60b8-5ce7-b2f7-bf5f1abcef91
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Tuesday, February 16, 2027, 10am, at Primary Care Eastfield. Free, babies welcome.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Ask about the New Parents Circle'
+                              options: {  }
+                              target_uuid: 5226e0c4-fc1d-5fc6-bbb1-50a3a1e8765e
+                              uri: 'internal:/contact'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-classes-timeline-classes-i5-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'February 16: New Parents Circle'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d47a122b-dbd2-5f1e-87f8-29d83cdcd321
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f1be6254-c30f-524f-9b0d-a76c3f9a8576
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Last Thursday of each month, from February 25, 2027, 6pm, online. Free.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Ask about the Grief Support Group'
+                              options: {  }
+                              target_uuid: 5226e0c4-fc1d-5fc6-bbb1-50a3a1e8765e
+                              uri: 'internal:/contact'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-classes-timeline-classes-i6-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'February 25: Grief Support Group'
+          pb_content_title:
+            -
+              value: 'What is coming up'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_accor_animated:
+            -
+              value: pb__animate_opacity
+          pb_display_accor_indicator:
+            -
+              value: true
+          pb_display_accor_open_first:
+            -
+              value: true
+          pb_display_accor_show_expand:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-accordion pb-sl-accordion--timeline hx-sc-faq-accordion-timeline'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 64e1cc14-516a-53a4-a710-013a1ac103ad
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Tell us which class you would like or what you would like to know.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 5226e0c4-fc1d-5fc6-bbb1-50a3a1e8765e
+              uri: 'internal:/contact'
+          pb_content_link_secondary:
+            -
+              title: 'Find the building'
+              options: {  }
+              target_uuid: c04936a6-3a8b-5116-bc58-c6da3ee5f5c8
+              uri: 'internal:/locations-and-directions'
+          pb_content_title:
+            -
+              value: 'Save a place, or ask first'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

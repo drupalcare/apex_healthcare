@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4eafbf3e-0c54-5ecd-b1b6-1b2925d1f269
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e6ce08dd-df69-5d8c-b8a8-99b9b01cff6b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What if I need an interpreter?'
+  created:
+    -
+      value: 1795939200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-if-i-need-an-interpreter
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: e6ce08dd-df69-5d8c-b8a8-99b9b01cff6b
+  fw_row_text:
+    -
+      value: '<p>Call 555-0180 before your visit. Language help is free.</p>'
+      format: fw_basic

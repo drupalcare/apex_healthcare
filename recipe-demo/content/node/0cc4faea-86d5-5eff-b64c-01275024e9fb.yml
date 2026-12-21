@@ -1,0 +1,712 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0cc4faea-86d5-5eff-b64c-01275024e9fb
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    8aab8f0e-4ecf-58ed-a477-520ea07f8659: taxonomy_term
+    da767380-1e24-56a3-b297-0d7b2750ddc2: file
+    8655336d-647a-56c2-a64a-dc729cfbc9bb: node
+    932562b0-02e6-57f4-88c4-ff7e9f70901f: node
+    f50568f8-e2a1-544b-b2e4-07a10f820ecd: node
+    edc89e8f-6ccc-5432-865a-4e68c5282e5c: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Getting ready for a checkup'
+  created:
+    -
+      value: 1796148000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-checkup
+  path:
+    -
+      alias: /health-library/getting-ready-for-a-checkup
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_body:
+    -
+      value: '<p>Write your questions down, bring a list of the medicines you take, and arrive 10 minutes early.</p><h2>Write your questions down</h2><p>The best question has a way of turning up in the parking garage, when the visit is over. Write yours down before you come, and put the one that matters most at the top.</p><h2>List your medicines</h2><p>Bring a list of the medicines you take. If you are not sure what belongs on it, ask a nurse on 555-0111 at any hour.</p><h2>Ask what else to bring</h2><p>Not sure what else to bring, or what the visit will cost? Call the front desk at 555-0140 before the day.</p><h2>Get here 10 minutes early</h2><p>Parking in the visitor garage is free. If you would like an interpreter, call 555-0180 before your visit. The help costs nothing.</p><h2>Look back afterwards</h2><p>Your results appear as soon as they are ready, and your doctor adds a note in plain words. Find both in MyAPEX. Read them with your questions beside you.</p><h2>When to call</h2><p>Not sure whether to wait for your visit? Ask a nurse on 555-0111. If this is a medical emergency, call 911.</p><p>This sample guide is general information. It is not medical advice.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 8aab8f0e-4ecf-58ed-a477-520ea07f8659
+  apex_featured_image:
+    -
+      alt: 'A patient and a doctor talk across a small table'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: da767380-1e24-56a3-b297-0d7b2750ddc2
+  apex_published_date:
+    -
+      value: '2026-11-30T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8e91c613-78cd-54c9-bf9d-80070e00fa38
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Write your questions down, bring a list of the medicines you take, and arrive 10 minutes early.</p><dl><dt>Reading time</dt><dd>Two minutes</dd><dt>Published</dt><dd>November 30, 2026</dd><dt>Topic</dt><dd>Before a visit</dd><dt>Written by</dt><dd>The Health Library team</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Getting ready for a checkup'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-lead hx-sc-prose-simple-lead'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f9a8a477-18d7-559d-897e-35ad022a7cb0
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_healthcare:healthcare-own-doctor-50a819'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: faa38e0a-4d0d-5519-bcfa-a450ba7da054
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 43ca2b2e-422a-522f-84ef-92c3ed09a215
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-checkup-prose-checkup-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3dc80471-56db-5920-bb4e-01ac935012f6
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#questions'
+                              title: 'Write your questions down'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-checkup-prose-checkup-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8fecb117-16ec-5018-92f8-cb92cae8edb5
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#medicines'
+                              title: 'List your medicines'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-checkup-prose-checkup-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6574b48e-b44b-5295-ad25-d3b5cc92eece
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#ask'
+                              title: 'Ask what else to bring'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-checkup-prose-checkup-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4033cdf1-cc06-5732-9203-239c4e7d7db5
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#arrive'
+                              title: 'Get here 10 minutes early'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-checkup-prose-checkup-i1-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 072460c4-d102-5887-b342-50a0c527b9c6
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#after'
+                              title: 'Look back afterwards'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-checkup-prose-checkup-i1-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: afd131fb-2979-5fc1-b156-e27f8147793c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-checkup-list-cc99d6'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-checkup-prose-checkup-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 29a15668-4698-5212-9e23-de24dbfd7450
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="questions">Write your questions down</h3><p>The best question has a way of turning up in the parking garage, when the visit is over. Write yours down before you come, and put the one that matters most at the top.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-checkup-prose-checkup-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 234c27b1-ad46-5838-ab78-8ffddfb6c5b3
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="medicines">List your medicines</h3><p>Bring a list of the medicines you take. If you are not sure what belongs on it, ask a nurse on 555-0111 at any hour.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-checkup-prose-checkup-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f2fd7e4f-b620-574c-b4f7-80fd49e294a0
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="ask">Ask what else to bring</h3><p>Not sure what else to bring, or what the visit will cost? Call the front desk at 555-0140 before the day.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-checkup-prose-checkup-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 48f69a74-fd0f-540c-bef4-a18e8e35f14c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="arrive">Get here 10 minutes early</h3><p>Parking in the visitor garage is free. If you would like an interpreter, call 555-0180 before your visit. The help costs nothing.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-checkup-prose-checkup-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 15ffa3b6-aa46-50f3-adb9-aa88b1b44446
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="after">Look back afterwards</h3><p>Your results appear as soon as they are ready, and your doctor adds a note in plain words. Find both in <a href="/medical-records-and-patient-portal">MyAPEX</a>. Read them with your questions beside you.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-checkup-prose-checkup-i7
+          pb_content_title:
+            -
+              value: 'Five things to do before you come'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f043996d-f085-59d5-9341-0e8431fc5786
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Not sure whether to wait for your visit? Ask a nurse on 555-0111. If this is a medical emergency, call 911.</p><p>This sample guide is general information. It is not medical advice.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'When to call'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset-titled hx-sc-intro-simple-inset-titled'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 34c9826a-2201-5c33-b19a-23bb4f1a845d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More guides</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'The whole library'
+              options: {  }
+              target_uuid: 8655336d-647a-56c2-a64a-dc729cfbc9bb
+              uri: 'internal:/health-library'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c1c83da5-40a0-56ef-8a4d-8d4ef219434f
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--more hx-sc-links-link-more'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d478509e-f691-50a9-afa8-9d1ce58889dc
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Questions to ask about a new medicine'
+                      options: {  }
+                      target_uuid: 932562b0-02e6-57f4-88c4-ff7e9f70901f
+                      uri: 'internal:/health-library/questions-to-ask-about-a-new-medicine'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-checkup-links-guides-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 871b8718-4f2e-5693-a0de-dbc6e8f86aff
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Reading your test results in MyAPEX'
+                      options: {  }
+                      target_uuid: f50568f8-e2a1-544b-b2e4-07a10f820ecd
+                      uri: 'internal:/health-library/reading-your-test-results-in-myapex'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-checkup-links-guides-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b1872048-3bf6-58fe-8aa6-c325dbcf7d13
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Helping a parent choose a doctor'
+                      options: {  }
+                      target_uuid: edc89e8f-6ccc-5432-865a-4e68c5282e5c
+                      uri: 'internal:/health-library/helping-a-parent-choose-a-doctor'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-checkup-links-guides-2-i3
+  apex_summary:
+    -
+      value: 'Write your questions down, bring a list of the medicines you take, and arrive 10 minutes early.'
+  field_meta_tags:
+    -
+      value: '{"description":"Write your questions down, list your medicines and arrive 10 minutes early. A two-minute guide to a checkup at APEX Healthcare."}'

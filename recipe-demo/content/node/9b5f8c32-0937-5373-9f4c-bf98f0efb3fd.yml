@@ -1,0 +1,236 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9b5f8c32-0937-5373-9f4c-bf98f0efb3fd
+  bundle: pb_content
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Patient stories'
+  created:
+    -
+      value: 1797226853
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-stories
+  path:
+    -
+      alias: /stories
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Sample stories from APEX Healthcare: a caregiver, a daughter and a night nurse on the small things that make a visit easier."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 22baea9a-2788-5444-97a3-dc94540fd803
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Three people on the small things that made a hard day easier: a question in the right language, an answer written down, a quieter corridor.</p><p><strong>Every story here is a sample.</strong> The people are invented, and nothing they say is medical advice.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Patient stories'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b4cfa039-944f-5278-8d19-01ef83bdeb1c
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f090614d-4d69-5268-b753-53317571c052
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Sample</p><p>“I bring my father every Tuesday. The first thing anybody asked me was which language he thinks in.”</p><p><a href="/stories/marisol">Read Marisol’s story</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-story-marisol-347999'
+                  pb_content_title:
+                    -
+                      value: 'Marisol, caregiver, 38'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-stories-cards-stories-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 362496fd-39a4-51ed-b298-24bf80e06d27
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Sample</p><p>“My mother asks every question twice. The nurse answered it twice, and then she wrote it down for both of us.”</p><p><a href="/stories/lena-hartwell">Read Lena’s story</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-story-lena-9cf8fe'
+                  pb_content_title:
+                    -
+                      value: 'Lena Hartwell, daughter, 27'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-stories-cards-stories-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a7ed8299-89c9-549f-8654-cf66c333189d
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Sample</p><p>“Patients told us the nights were loud. So we sat in an empty room at 3am and listened.”</p><p><a href="/stories/quiet-hours">Read how quiet nights began</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-story-nurse-9d3fe6'
+                  pb_content_title:
+                    -
+                      value: 'Joy, night nurse, 45'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-stories-cards-stories-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

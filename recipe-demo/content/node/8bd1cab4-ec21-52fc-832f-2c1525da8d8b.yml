@@ -1,0 +1,228 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8bd1cab4-ec21-52fc-832f-2c1525da8d8b
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    13afcb57-fe8e-5450-8581-8fc2e0cea15c: node
+    193bc05d-41fc-521f-b2a7-464ba574c57b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Page not found'
+  created:
+    -
+      value: 1797226853
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-error-page
+  path:
+    -
+      alias: /not-found
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"This page of APEX Healthcare cannot be found. Go on to one of the main pages, or use the search to find what you came for."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3a68c27a-d4de-50c0-85c3-71adfc4edbe4
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The address may have changed, or the page may have moved. Check the spelling in the address bar, or go on from one of these pages.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Page not found'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 09e3cf5a-57e1-5e2a-90a8-8dd2e6105b8d
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ef84f54f-dba2-51b3-8edd-dc6f57142d37
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'APEX Healthcare: find the right care today, a doctor taking new patients, nine locations, help with bills, classes and visiting hours.'
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/'
+                      title: Home
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c868d0b8-e173-53f7-ac44-8543fbee8e93
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Search APEX Healthcare doctors by name or specialty, and see who is accepting new patients today.'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Find a Doctor'
+                      options: {  }
+                      target_uuid: 13afcb57-fe8e-5450-8581-8fc2e0cea15c
+                      uri: 'internal:/find-a-doctor'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 16754b5e-61e5-51a7-a07c-5fe8b8a61cce
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Compare urgent care, a video visit and your own doctor at APEX Healthcare: who each one suits, opening hours and what it costs.'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Get Care Now'
+                      options: {  }
+                      target_uuid: 193bc05d-41fc-521f-b2a7-464ba574c57b
+                      uri: 'internal:/get-care-now'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9b9a672f-625d-52c6-91e6-2f330b8b7c2a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Type a word or two and see every page of the site that matches.'
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/search'
+                      title: Search
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i4
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

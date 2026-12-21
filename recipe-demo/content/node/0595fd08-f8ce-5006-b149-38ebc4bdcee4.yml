@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0595fd08-f8ce-5006-b149-38ebc4bdcee4
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Will you treat my child?'
+  created:
+    -
+      value: 1796101200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-will-you-treat-my-child
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Urgent care sees children from three months old, and video visits start at age 2 with a parent on the call.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Will you treat my child?'

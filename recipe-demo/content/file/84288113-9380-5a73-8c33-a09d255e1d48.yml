@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 84288113-9380-5a73-8c33-a09d255e1d48
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-choose-doctor-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-choose-doctor-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 16187
+  status:
+    -
+      value: true

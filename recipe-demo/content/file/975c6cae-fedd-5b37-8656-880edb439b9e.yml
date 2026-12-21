@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 975c6cae-fedd-5b37-8656-880edb439b9e
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-doctor-osei-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-doctor-osei-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 11528
+  status:
+    -
+      value: true

@@ -1,0 +1,31 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:011645dd-a025-501a-bac6-77ed2c0bd61e'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_healthcare
+third_party_settings:
+  apex_block:
+    block__classes: hx-sc-intro-block-above-search
+id: apex_healthcare_above_search
+theme: apex_healthcare
+region: content
+weight: -50
+provider: null
+plugin: 'block_content:011645dd-a025-501a-bac6-77ed2c0bd61e'
+settings:
+  id: 'block_content:011645dd-a025-501a-bac6-77ed2c0bd61e'
+  label: 'Above /search'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search

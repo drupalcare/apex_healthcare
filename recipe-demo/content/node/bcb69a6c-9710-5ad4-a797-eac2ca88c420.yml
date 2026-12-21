@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bcb69a6c-9710-5ad4-a797-eac2ca88c420
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    be51d7c0-0977-5bc6-affd-8954f4a34686: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Where do I park?'
+  created:
+    -
+      value: 1795993200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-where-do-i-park-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: be51d7c0-0977-5bc6-affd-8954f4a34686
+  fw_row_text:
+    -
+      value: '<p>On garage level 4. A covered bridge joins the garage to the center.</p>'
+      format: fw_basic

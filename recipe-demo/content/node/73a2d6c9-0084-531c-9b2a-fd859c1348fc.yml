@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 73a2d6c9-0084-531c-9b2a-fd859c1348fc
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What if I have no insurance?'
+  created:
+    -
+      value: 1796072400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-if-i-have-no-insurance
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>You can see the cost before you book, and you can apply for financial assistance with one form. A video visit is $49.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'What if I have no insurance?'

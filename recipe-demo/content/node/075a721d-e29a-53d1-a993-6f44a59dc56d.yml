@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 075a721d-e29a-53d1-a993-6f44a59dc56d
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Where do I park?'
+  created:
+    -
+      value: 1796094000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-where-do-i-park
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>At APEX Medical Center, park free on levels 2 and 3 of the garage. Each location page has its own parking notes.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Where do I park?'

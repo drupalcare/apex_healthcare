@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9f452c23-13d4-5133-9c77-d0874c7ebb00
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How do I ask for help with a bill?'
+  created:
+    -
+      value: 1796068800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-how-do-i-ask-for-help-with-a-bill
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Apply for financial assistance. It takes one form, and you can ask before you book.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'How do I ask for help with a bill?'

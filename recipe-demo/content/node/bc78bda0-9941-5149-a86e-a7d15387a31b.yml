@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bc78bda0-9941-5149-a86e-a7d15387a31b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    be51d7c0-0977-5bc6-affd-8954f4a34686: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'When is it open?'
+  created:
+    -
+      value: 1796000400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-when-is-it-open
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: be51d7c0-0977-5bc6-affd-8954f4a34686
+  fw_row_text:
+    -
+      value: '<p>From 8am to 5pm, Monday to Friday.</p>'
+      format: fw_basic

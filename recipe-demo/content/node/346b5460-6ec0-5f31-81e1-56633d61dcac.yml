@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 346b5460-6ec0-5f31-81e1-56633d61dcac
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8655336d-647a-56c2-a64a-dc729cfbc9bb: node
+    6438ee71-07ef-5dc9-8c1f-5160c661e3a6: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Helping a parent choose a doctor'
+  created:
+    -
+      value: 1796040000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-helping-a-parent-choose-a-doctor
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Two-minute read'
+  fw_row_link:
+    -
+      title: 'Read the guide'
+      options: {  }
+      target_uuid: 8655336d-647a-56c2-a64a-dc729cfbc9bb
+      uri: 'internal:/health-library'
+  fw_row_list:
+    -
+      entity: 6438ee71-07ef-5dc9-8c1f-5160c661e3a6
+  fw_row_tab:
+    -
+      value: 'Choosing a doctor'
+  fw_row_text:
+    -
+      value: '<p>Compare languages, locations and who is taking new patients, then call to talk it through.</p>'
+      format: fw_basic

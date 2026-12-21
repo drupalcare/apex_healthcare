@@ -1,0 +1,79 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - apex_block
+    - system
+  theme:
+    - apex_healthcare
+third_party_settings:
+  apex_block:
+    block__classes: hx-sc-page-title
+id: apex_healthcare_page_title
+theme: apex_healthcare
+region: title
+weight: -7
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: |-
+      <front>
+      /about-this-design
+      /about-us
+      /billing-and-payment
+      /careers
+      /classes-and-events
+      /classes-and-events/caregiver-support-group
+      /classes-and-events/childbirth-preparation
+      /classes-and-events/living-well-with-diabetes
+      /contact
+      /financial-assistance-and-price-transparency
+      /find-a-doctor
+      /find-a-doctor/amara-osei
+      /find-a-doctor/daniel-okonkwo
+      /find-a-doctor/daniel-reyes
+      /find-a-doctor/ruth-adeyemi
+      /get-care-now
+      /health-library
+      /health-library/getting-ready-for-a-checkup
+      /health-library/helping-a-parent-choose-a-doctor
+      /health-library/questions-to-ask-about-a-new-medicine
+      /health-library/reading-your-test-results-in-myapex
+      /locations-and-directions
+      /locations/apex-medical-center
+      /locations/cancer-center
+      /locations/heart-and-vascular-center
+      /locations/urgent-care-eastfield
+      /locations/urgent-care-northgate
+      /locations/urgent-care-riverside
+      /medical-records-and-patient-portal
+      /news
+      /news/new-visitor-check-in
+      /news/quiet-hours-at-night
+      /news/winter-visiting-and-masks
+      /not-found
+      /patient-faqs
+      /patients-and-visitors
+      /quality-and-patient-experience
+      /request-an-appointment
+      /search
+      /services-and-specialties
+      /services/heart-and-vascular
+      /services/neurology-and-stroke
+      /services/primary-care
+      /services/womens-health-and-maternity
+      /sitemap
+      /stories
+      /stories/lena-hartwell
+      /stories/marisol
+      /stories/quiet-hours
+      /user/login
+      /virtual-care

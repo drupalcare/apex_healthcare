@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 20d988ac-64cb-5252-9628-84c83b36eeb8
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-doctor-reyes-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-doctor-reyes-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 20079
+  status:
+    -
+      value: true

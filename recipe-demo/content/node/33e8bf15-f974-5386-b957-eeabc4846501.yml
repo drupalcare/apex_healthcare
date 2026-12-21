@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 33e8bf15-f974-5386-b957-eeabc4846501
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2f7ae094-a490-5d0b-bdb0-306c9a741817: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Do I have to be an APEX patient already?'
+  created:
+    -
+      value: 1796025600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-do-i-have-to-be-an-apex-patient-already-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 2f7ae094-a490-5d0b-bdb0-306c9a741817
+  fw_row_text:
+    -
+      value: '<p>No. Anyone in the state can use it.</p>'
+      format: fw_basic

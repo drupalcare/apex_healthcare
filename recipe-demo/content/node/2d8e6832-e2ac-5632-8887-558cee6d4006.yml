@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2d8e6832-e2ac-5632-8887-558cee6d4006
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Will you see my child?'
+  created:
+    -
+      value: 1795986000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-will-you-see-my-child
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Family doctors and pediatricians at our Eastfield office see all ages.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Will you see my child?'

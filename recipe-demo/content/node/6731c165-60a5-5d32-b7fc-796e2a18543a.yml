@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6731c165-60a5-5d32-b7fc-796e2a18543a
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can I bring my baby to a group?'
+  created:
+    -
+      value: 1795957200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-can-i-bring-my-baby-to-a-group
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Yes. New Parents Circle meets on February 16, 2027, at 10am at Primary Care Eastfield. It is free, and babies are welcome.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Can I bring my baby to a group?'

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: b75a7443-58af-591e-a312-11204e838d3e
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-story-garden-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-story-garden-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 21173
+  status:
+    -
+      value: true

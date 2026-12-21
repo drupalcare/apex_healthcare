@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ecdafeb7-4035-50e4-9a77-00277821fd14
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    be51d7c0-0977-5bc6-affd-8954f4a34686: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can I see the cost before I book?'
+  created:
+    -
+      value: 1795989600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-can-i-see-the-cost-before-i-book
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: be51d7c0-0977-5bc6-affd-8954f4a34686
+  fw_row_text:
+    -
+      value: '<p>Yes. We publish what things cost, and the estimate for your visit is sent before the day.</p>'
+      format: fw_basic

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 53509af1-a11e-5e89-862d-8328e23c54dd
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-news-night-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-news-night-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 24751
+  status:
+    -
+      value: true

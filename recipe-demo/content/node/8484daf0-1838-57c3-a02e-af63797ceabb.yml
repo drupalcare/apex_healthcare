@@ -1,0 +1,1765 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8484daf0-1838-57c3-a02e-af63797ceabb
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    193bc05d-41fc-521f-b2a7-464ba574c57b: node
+    b96e42f5-0b71-5dd0-8402-7f9a50f12298: node
+    0848c15d-5aaf-5187-8017-901a9581615f: node
+    13afcb57-fe8e-5450-8581-8fc2e0cea15c: node
+    a8e33717-9d64-560e-9f5e-c4dc36956cd1: node
+    a72ff0d5-62cc-5b6c-9947-42b3f1413f56: node
+    2c07ca57-dfb9-5d3f-8c25-575784dd454f: node
+    f5ab9929-50c3-54fa-bf47-d97c58c1842b: node
+    9a40ce36-ee8d-579b-993e-12a703c78e70: node
+    4c30641d-adf0-535f-aeed-dc3c40c320c1: node
+    d409efa6-bfd6-5bfe-90c8-ee7469be777e: node
+    5bce3188-5fee-59bc-bcab-301d5f655f4a: node
+    3b1ded51-80e3-5925-823b-370039926cc4: node
+    c04936a6-3a8b-5116-bc58-c6da3ee5f5c8: node
+    0402a440-d895-5cc7-a816-cdf981fb7f89: node
+    0b605df0-1bf1-501a-90a3-8d844238f1fa: node
+    21812ce0-91f9-5c4f-b9fa-3025900f8d55: node
+    deafa073-9805-5f6b-856b-cd6399626bc9: node
+    79e8b004-4d7c-5bea-aa1e-f05e582e0e1c: node
+    5d194063-77bc-58e6-a490-165a100767d9: node
+    aa71877e-5a42-544b-bf27-9bbc375caf67: node
+    71589eeb-1793-55c9-bd1b-5db430213224: node
+    6a3d2b08-da80-5f1a-9518-76da48d3ba6a: node
+    a4d8eeee-0fc7-5a91-aa75-77b251599644: node
+    74f3e3f5-3ecf-5665-ae19-228429286f46: node
+    8655336d-647a-56c2-a64a-dc729cfbc9bb: node
+    0cc4faea-86d5-5eff-b64c-01275024e9fb: node
+    932562b0-02e6-57f4-88c4-ff7e9f70901f: node
+    f50568f8-e2a1-544b-b2e4-07a10f820ecd: node
+    edc89e8f-6ccc-5432-865a-4e68c5282e5c: node
+    5a23ca89-170e-59f1-86e6-6b4c3e805ab8: node
+    ca691f3d-08fe-50ae-a651-cefb88f73c65: node
+    54f13fce-aaa8-5314-9179-277ab5e4fd08: node
+    87650467-de7f-5ba8-b258-3ca1698579e6: node
+    31f7cba9-4031-5a5e-a86a-b029a717fc85: node
+    87cf4ba9-62c7-5bf9-9cf8-aefdbbfb4d55: node
+    b29339b9-2aee-586f-950c-14baa7f642ed: node
+    e8350c2f-db5a-52bd-a2f4-1ab6fa1509c8: node
+    9b5f8c32-0937-5373-9f4c-bf98f0efb3fd: node
+    b3562644-5026-5fad-ad5c-cff3ddfdf0ef: node
+    d5e5a382-47ed-5385-81f6-4efe687b1610: node
+    adb3ba56-6837-5de2-989c-76f6d66d68a1: node
+    52e918fa-65eb-502f-89a3-148957d23ceb: node
+    7266d27f-5da0-501a-880e-b7706df10b0b: node
+    22463807-262f-5c3f-9dad-8f7725caef29: node
+    5226e0c4-fc1d-5fc6-bbb1-50a3a1e8765e: node
+    132efc64-be8d-55a4-8739-ac7622384448: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Site map'
+  created:
+    -
+      value: 1797226853
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-sitemap
+  path:
+    -
+      alias: /sitemap
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Every page of APEX Healthcare in one list, grouped by section, with a link to each page of the site."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 625f5874-0a34-5ca2-b46f-3f969deec6dc
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Every page of APEX Healthcare, by section.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Site map'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bd520c93-cddc-5959-a1aa-a7f70582d1e2
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Get care'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a160ffac-b19f-5c42-9f6e-cec91c8a1d71
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Get Care Now'
+                      options: {  }
+                      target_uuid: 193bc05d-41fc-521f-b2a7-464ba574c57b
+                      uri: 'internal:/get-care-now'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-get-care-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ddf88a2a-c085-59c3-9d7c-3d83c97c125c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Virtual Care'
+                      options: {  }
+                      target_uuid: b96e42f5-0b71-5dd0-8402-7f9a50f12298
+                      uri: 'internal:/virtual-care'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-get-care-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 54cdf079-e34d-5834-8a91-95d2541e049f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Request an appointment'
+                      options: {  }
+                      target_uuid: 0848c15d-5aaf-5187-8017-901a9581615f
+                      uri: 'internal:/request-an-appointment'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-get-care-i3
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6a89e6bc-5389-515c-a42f-0c8aeda92700
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Doctors
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 546bd415-d678-5506-bd58-e688c0dc93bf
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Find a Doctor'
+                      options: {  }
+                      target_uuid: 13afcb57-fe8e-5450-8581-8fc2e0cea15c
+                      uri: 'internal:/find-a-doctor'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-doctors-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9d60b53e-8ee7-59ca-b825-9b529c2cc819
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Amara Osei, MD'
+                      options: {  }
+                      target_uuid: a8e33717-9d64-560e-9f5e-c4dc36956cd1
+                      uri: 'internal:/find-a-doctor/amara-osei'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-doctors-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d8cb8289-b73a-5cbf-a921-4742fcf1d5ea
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Daniel Reyes, MD'
+                      options: {  }
+                      target_uuid: a72ff0d5-62cc-5b6c-9947-42b3f1413f56
+                      uri: 'internal:/find-a-doctor/daniel-reyes'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-doctors-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fe3d86d1-d71c-50a1-8175-5c2527a08284
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Ruth Adeyemi, MD'
+                      options: {  }
+                      target_uuid: 2c07ca57-dfb9-5d3f-8c25-575784dd454f
+                      uri: 'internal:/find-a-doctor/ruth-adeyemi'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-doctors-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 783de70e-b853-5d8f-a75e-b7d3d83bacf1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Daniel Okonkwo, MD'
+                      options: {  }
+                      target_uuid: f5ab9929-50c3-54fa-bf47-d97c58c1842b
+                      uri: 'internal:/find-a-doctor/daniel-okonkwo'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-doctors-i5
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 08d542ce-9407-512d-a0d5-7061116092fc
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Services
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: aed826e3-0e3d-5875-b4f0-f3bf5e644c4a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Services and specialties'
+                      options: {  }
+                      target_uuid: 9a40ce36-ee8d-579b-993e-12a703c78e70
+                      uri: 'internal:/services-and-specialties'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-services-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ddfd6e41-b66e-5b17-9ee4-32e6a443b871
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Heart and Vascular'
+                      options: {  }
+                      target_uuid: 4c30641d-adf0-535f-aeed-dc3c40c320c1
+                      uri: 'internal:/services/heart-and-vascular'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-services-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9dd024dd-97fc-52e3-8663-374c9154b294
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Primary Care'
+                      options: {  }
+                      target_uuid: d409efa6-bfd6-5bfe-90c8-ee7469be777e
+                      uri: 'internal:/services/primary-care'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-services-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bd079dd5-71e2-5c97-a8f8-609795a20d79
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: "Women's Health and Maternity"
+                      options: {  }
+                      target_uuid: 5bce3188-5fee-59bc-bcab-301d5f655f4a
+                      uri: 'internal:/services/womens-health-and-maternity'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-services-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b871e509-faaf-5a68-bd2f-41f5746da0a0
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Neurology and Stroke'
+                      options: {  }
+                      target_uuid: 3b1ded51-80e3-5925-823b-370039926cc4
+                      uri: 'internal:/services/neurology-and-stroke'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-services-i5
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2e4fd7fe-a4d9-5dc1-a1b4-7303d65491ce
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Locations
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8584ce12-9e55-5c15-aa9f-0b4fb5457cd1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Locations and directions'
+                      options: {  }
+                      target_uuid: c04936a6-3a8b-5116-bc58-c6da3ee5f5c8
+                      uri: 'internal:/locations-and-directions'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-locations-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 835e0920-4e39-56c2-8db6-7778d807c879
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Urgent Care Riverside'
+                      options: {  }
+                      target_uuid: 0402a440-d895-5cc7-a816-cdf981fb7f89
+                      uri: 'internal:/locations/urgent-care-riverside'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-locations-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f353d35c-128c-5991-be72-9850e9d63c34
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Urgent Care Eastfield'
+                      options: {  }
+                      target_uuid: 0b605df0-1bf1-501a-90a3-8d844238f1fa
+                      uri: 'internal:/locations/urgent-care-eastfield'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-locations-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 44e96ef2-9153-514d-9e32-41febc5a036b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Urgent Care Northgate'
+                      options: {  }
+                      target_uuid: 21812ce0-91f9-5c4f-b9fa-3025900f8d55
+                      uri: 'internal:/locations/urgent-care-northgate'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-locations-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ca5ff544-e622-5f14-a85f-ac1dd1eb724b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'APEX Medical Center'
+                      options: {  }
+                      target_uuid: deafa073-9805-5f6b-856b-cd6399626bc9
+                      uri: 'internal:/locations/apex-medical-center'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-locations-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d274d9dd-6287-5c79-aed1-0268a38da26e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Heart and Vascular Center'
+                      options: {  }
+                      target_uuid: 79e8b004-4d7c-5bea-aa1e-f05e582e0e1c
+                      uri: 'internal:/locations/heart-and-vascular-center'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-locations-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bccd2d3a-2d05-5b78-b7ed-0967d4326687
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Cancer Center'
+                      options: {  }
+                      target_uuid: 5d194063-77bc-58e6-a490-165a100767d9
+                      uri: 'internal:/locations/cancer-center'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-locations-i7
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 21ac51e7-2499-5c68-9be0-aaeda97bfb43
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Patients and visitors'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 41e4a372-3f78-5ac4-9e21-f6404a3b34c6
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Patients and visitors'
+                      options: {  }
+                      target_uuid: aa71877e-5a42-544b-bf27-9bbc375caf67
+                      uri: 'internal:/patients-and-visitors'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-patients-and-visitors-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6b1bbf36-0cc4-5b6c-8d31-2e097b9eb747
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Medical records and the MyAPEX portal'
+                      options: {  }
+                      target_uuid: 71589eeb-1793-55c9-bd1b-5db430213224
+                      uri: 'internal:/medical-records-and-patient-portal'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-patients-and-visitors-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d100e8e7-abe1-56d2-a1bb-2bcc3c20d697
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Billing and payment'
+                      options: {  }
+                      target_uuid: 6a3d2b08-da80-5f1a-9518-76da48d3ba6a
+                      uri: 'internal:/billing-and-payment'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-patients-and-visitors-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d60d3802-f613-5138-a7a8-fe7bca694e88
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Financial assistance and price transparency'
+                      options: {  }
+                      target_uuid: a4d8eeee-0fc7-5a91-aa75-77b251599644
+                      uri: 'internal:/financial-assistance-and-price-transparency'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-patients-and-visitors-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 653908eb-19ed-5e8a-9350-14b73088f81e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Patient questions'
+                      options: {  }
+                      target_uuid: 74f3e3f5-3ecf-5665-ae19-228429286f46
+                      uri: 'internal:/patient-faqs'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-patients-and-visitors-i5
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5b16090a-761e-5484-bd5f-27c17ed74240
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Health library'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 037d102e-1492-555a-a1ed-96f7c4484104
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Health Library'
+                      options: {  }
+                      target_uuid: 8655336d-647a-56c2-a64a-dc729cfbc9bb
+                      uri: 'internal:/health-library'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-health-library-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 549de951-15c1-566f-90e7-b11d6b76c5f6
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Getting ready for a checkup'
+                      options: {  }
+                      target_uuid: 0cc4faea-86d5-5eff-b64c-01275024e9fb
+                      uri: 'internal:/health-library/getting-ready-for-a-checkup'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-health-library-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9b5c3700-a6d5-51f4-8bda-4b66be83aaa8
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Questions to ask about a new medicine'
+                      options: {  }
+                      target_uuid: 932562b0-02e6-57f4-88c4-ff7e9f70901f
+                      uri: 'internal:/health-library/questions-to-ask-about-a-new-medicine'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-health-library-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1f8f6fdc-d6b1-5541-a942-74c5319d33f9
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Reading your test results in MyAPEX'
+                      options: {  }
+                      target_uuid: f50568f8-e2a1-544b-b2e4-07a10f820ecd
+                      uri: 'internal:/health-library/reading-your-test-results-in-myapex'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-health-library-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 79cba03d-47bc-5702-827c-2e31b961f145
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Helping a parent choose a doctor'
+                      options: {  }
+                      target_uuid: edc89e8f-6ccc-5432-865a-4e68c5282e5c
+                      uri: 'internal:/health-library/helping-a-parent-choose-a-doctor'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-health-library-i5
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 54181c97-d25f-58b3-8797-7bfe4375e64d
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Classes and groups'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: da8516d8-38f1-5797-bf98-56c2d71d7fd1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Classes and groups'
+                      options: {  }
+                      target_uuid: 5a23ca89-170e-59f1-86e6-6b4c3e805ab8
+                      uri: 'internal:/classes-and-events'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-classes-and-groups-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 467c5062-0f74-5f03-917a-cd1748027550
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Childbirth Preparation'
+                      options: {  }
+                      target_uuid: ca691f3d-08fe-50ae-a651-cefb88f73c65
+                      uri: 'internal:/classes-and-events/childbirth-preparation'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-classes-and-groups-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9e80c568-88fd-5204-882f-8622d64b84df
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Living Well with Diabetes'
+                      options: {  }
+                      target_uuid: 54f13fce-aaa8-5314-9179-277ab5e4fd08
+                      uri: 'internal:/classes-and-events/living-well-with-diabetes'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-classes-and-groups-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a7125461-bbad-5a36-8cc1-cac5331033b8
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Caregiver Support Group'
+                      options: {  }
+                      target_uuid: 87650467-de7f-5ba8-b258-3ca1698579e6
+                      uri: 'internal:/classes-and-events/caregiver-support-group'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-classes-and-groups-i4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3853a8b6-0ef8-5eaf-9c91-e4fb9a420989
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'News and stories'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a978d239-c12f-5c9d-a6dd-569de5e5e4fd
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: News
+                      options: {  }
+                      target_uuid: 31f7cba9-4031-5a5e-a86a-b029a717fc85
+                      uri: 'internal:/news'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-stories-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 33e52dfe-7771-5593-8aa6-7b197340ac9c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'A simpler visitor check-in'
+                      options: {  }
+                      target_uuid: 87cf4ba9-62c7-5bf9-9cf8-aefdbbfb4d55
+                      uri: 'internal:/news/new-visitor-check-in'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-stories-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b8ccbe35-1716-530e-873e-8b1b6b828b58
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Quiet hours at night'
+                      options: {  }
+                      target_uuid: b29339b9-2aee-586f-950c-14baa7f642ed
+                      uri: 'internal:/news/quiet-hours-at-night'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-stories-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d4d99384-9373-59f4-8f62-45cb2a4eb593
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Winter visiting and masks'
+                      options: {  }
+                      target_uuid: e8350c2f-db5a-52bd-a2f4-1ab6fa1509c8
+                      uri: 'internal:/news/winter-visiting-and-masks'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-stories-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6b6e75e2-508b-5c21-b009-52233092f07f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Patient stories'
+                      options: {  }
+                      target_uuid: 9b5f8c32-0937-5373-9f4c-bf98f0efb3fd
+                      uri: 'internal:/stories'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-stories-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 36e74ee3-fba3-57d9-9eac-96124eb0b2e1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: "Marisol's story (Sample)"
+                      options: {  }
+                      target_uuid: b3562644-5026-5fad-ad5c-cff3ddfdf0ef
+                      uri: 'internal:/stories/marisol'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-stories-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5a44f863-272c-59db-81bd-7993380a7702
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: "Lena Hartwell's story (Sample)"
+                      options: {  }
+                      target_uuid: d5e5a382-47ed-5385-81f6-4efe687b1610
+                      uri: 'internal:/stories/lena-hartwell'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-stories-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 61e742f5-e144-59ad-a546-664883068371
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'How quiet nights began (Sample)'
+                      options: {  }
+                      target_uuid: adb3ba56-6837-5de2-989c-76f6d66d68a1
+                      uri: 'internal:/stories/quiet-hours'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-stories-i8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e4ac6ffd-320e-5088-8de8-30dc722da94e
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'About us'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 19531943-7c16-5812-b767-3c43e2441311
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'About us'
+                      options: {  }
+                      target_uuid: 52e918fa-65eb-502f-89a3-148957d23ceb
+                      uri: 'internal:/about-us'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-us-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: db660d9f-0675-51e6-aaee-c900561a8b0c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Quality and patient experience'
+                      options: {  }
+                      target_uuid: 7266d27f-5da0-501a-880e-b7706df10b0b
+                      uri: 'internal:/quality-and-patient-experience'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-us-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2c94d4e1-b9ff-500a-913f-ec4c8dced21a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Careers
+                      options: {  }
+                      target_uuid: 22463807-262f-5c3f-9dad-8f7725caef29
+                      uri: 'internal:/careers'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-us-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0750b753-76ec-5eea-837c-de6002ccb493
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Contact us'
+                      options: {  }
+                      target_uuid: 5226e0c4-fc1d-5fc6-bbb1-50a3a1e8765e
+                      uri: 'internal:/contact'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-us-i4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 210f30b3-8442-52bc-bb26-c92972c9eecc
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'This site'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 68ab637f-85bc-5fe1-9273-834fa87a8333
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/'
+                      title: Home
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8c0b65a6-b07f-592f-9d78-14a073d39541
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'About this design'
+                      options: {  }
+                      target_uuid: 132efc64-be8d-55a4-8739-ac7622384448
+                      uri: 'internal:/about-this-design'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i2
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

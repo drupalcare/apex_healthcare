@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: eed513dc-3bbc-5e91-9f7e-d75e41ecb616
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'My bill does not match my estimate. What now?'
+  created:
+    -
+      value: 1796061600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-my-bill-does-not-match-my-estimate-what-now
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Call the front desk at 555-0140 and tell us about both.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'My bill does not match my estimate. What now?'

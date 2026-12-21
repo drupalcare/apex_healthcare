@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: da767380-1e24-56a3-b297-0d7b2750ddc2
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-own-doctor-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-own-doctor-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14402
+  status:
+    -
+      value: true

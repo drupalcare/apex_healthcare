@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0a34d78f-48a2-55d0-aa28-173206d4dd1d
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'When does Childbirth Preparation start?'
+  created:
+    -
+      value: 1795960800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-when-does-childbirth-preparation-start
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>On January 12, 2027, for four Tuesdays at 6pm. It costs $40 for a couple.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'When does Childbirth Preparation start?'

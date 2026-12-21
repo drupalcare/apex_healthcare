@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: b81a61aa-8ffc-5042-8be1-c14cc6686a65
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-devices-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-devices-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 35476
+  status:
+    -
+      value: true

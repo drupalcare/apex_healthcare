@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 14ef03ca-608c-56eb-9695-c823eacfe67d
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Do I need an account for a video visit?'
+  created:
+    -
+      value: 1795928400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-do-i-need-an-account-for-a-video-visit
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Yes. Use your MyAPEX account, or create one in about 5 minutes.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Do I need an account for a video visit?'

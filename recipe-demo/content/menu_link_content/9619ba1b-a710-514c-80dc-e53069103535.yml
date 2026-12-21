@@ -1,0 +1,41 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 9619ba1b-a710-514c-80dc-e53069103535
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    0848c15d-5aaf-5187-8017-901a9581615f: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Request an appointment'
+  menu_name:
+    -
+      value: fw-header-actions
+  link:
+    -
+      title: ''
+      options:
+        attributes:
+          class: hx-header-action--appointment
+      target_uuid: 0848c15d-5aaf-5187-8017-901a9581615f
+      uri: 'internal:/request-an-appointment'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 1
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true

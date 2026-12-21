@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b89e833a-4ada-52ce-bbf0-d07f16c31b18
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    be51d7c0-0977-5bc6-affd-8954f4a34686: taxonomy_term
+    e6ce08dd-df69-5d8c-b8a8-99b9b01cff6b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Who do I call with a question?'
+  created:
+    -
+      value: 1795932000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-who-do-i-call-with-a-question
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: be51d7c0-0977-5bc6-affd-8954f4a34686
+    -
+      entity: e6ce08dd-df69-5d8c-b8a8-99b9b01cff6b
+  fw_row_text:
+    -
+      value: '<p>Call the front desk at 555-0140. The nurse advice line, 555-0111, answers at any hour. For a medical emergency, call 911.</p>'
+      format: fw_basic

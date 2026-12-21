@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 920999ea-49fe-5bf6-a44d-5646580e89ac
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e6ce08dd-df69-5d8c-b8a8-99b9b01cff6b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can I see a neurologist by video?'
+  created:
+    -
+      value: 1795946400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-can-i-see-a-neurologist-by-video
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: e6ce08dd-df69-5d8c-b8a8-99b9b01cff6b
+  fw_row_text:
+    -
+      value: '<p>Yes. Ruth Abrams, MD, sees patients by video on Wednesdays, 10am to 2pm.</p>'
+      format: fw_basic

@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 29b37801-28e9-5246-93d8-afc62e64697e
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Where is maternity care?'
+  created:
+    -
+      value: 1795971600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-where-is-maternity-care
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>At APEX Medical Center, 1200 Riverside Parkway, Kingsbridge. The hospital is open 24 hours.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Where is maternity care?'

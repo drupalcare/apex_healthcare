@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: b174d5b4-44b8-5304-ae47-817a86a23187
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-class-room-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-class-room-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 9580
+  status:
+    -
+      value: true

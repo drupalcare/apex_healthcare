@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 89764da5-3ecb-5af1-938e-fd8bd690f8fe
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-doctor-okonkwo-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-doctor-okonkwo-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 26903
+  status:
+    -
+      value: true

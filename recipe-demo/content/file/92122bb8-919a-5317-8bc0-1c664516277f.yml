@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 92122bb8-919a-5317-8bc0-1c664516277f
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-place-cancer-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-place-cancer-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15229
+  status:
+    -
+      value: true

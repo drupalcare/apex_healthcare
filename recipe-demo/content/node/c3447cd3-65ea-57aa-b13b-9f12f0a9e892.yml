@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c3447cd3-65ea-57aa-b13b-9f12f0a9e892
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e6ce08dd-df69-5d8c-b8a8-99b9b01cff6b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Where do I find my results?'
+  created:
+    -
+      value: 1795935600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-where-do-i-find-my-results
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: e6ce08dd-df69-5d8c-b8a8-99b9b01cff6b
+  fw_row_text:
+    -
+      value: '<p>In MyAPEX, as soon as they are ready. Your doctor adds a note in plain words.</p>'
+      format: fw_basic

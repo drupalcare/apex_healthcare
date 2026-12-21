@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 396825b3-9f12-5379-89c6-6d79bc647577
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Where do I find my test results?'
+  created:
+    -
+      value: 1796065200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-where-do-i-find-my-test-results
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>In MyAPEX, as soon as they are ready. Your doctor adds a note in plain words.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Where do I find my test results?'

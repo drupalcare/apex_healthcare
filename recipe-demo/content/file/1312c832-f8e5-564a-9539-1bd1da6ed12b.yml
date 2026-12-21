@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 1312c832-f8e5-564a-9539-1bd1da6ed12b
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-kitchen-table-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-kitchen-table-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15027
+  status:
+    -
+      value: true

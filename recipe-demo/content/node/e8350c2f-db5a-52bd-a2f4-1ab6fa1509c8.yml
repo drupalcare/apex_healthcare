@@ -1,0 +1,344 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e8350c2f-db5a-52bd-a2f4-1ab6fa1509c8
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    ef3e2a98-d8aa-5bb9-989e-3f36eaf97ce3: taxonomy_term
+    067eaedb-0fd6-5c1f-8179-917114292f94: file
+    31f7cba9-4031-5a5e-a86a-b029a717fc85: node
+    87cf4ba9-62c7-5bf9-9cf8-aefdbbfb4d55: node
+    b29339b9-2aee-586f-950c-14baa7f642ed: node
+    aa71877e-5a42-544b-bf27-9bbc375caf67: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Winter visiting and masks'
+  created:
+    -
+      value: 1796115600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-winter-masks
+  path:
+    -
+      alias: /news/winter-visiting-and-masks
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>Respiratory virus season runs from December 1 to March 31. Masks are not required at the moment.</p><h2>Where we are today</h2><p>Masks are not required at the moment.</p><h2>If that changes</h2><p>We will say so on this page and at every entrance. Check here before you set out if you are not sure.</p><h2>Visiting hours</h2><p>Visiting is still 8am to 8pm, with two visitors at a time. One support person may still stay overnight. Parking in the visitor garage is free.</p><h2>Getting here</h2><p>Bus routes 4 and 11 stop at the front doors of APEX Medical Center. If English is not your first language, call 555-0180 before you come. Language help is free.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: ef3e2a98-d8aa-5bb9-989e-3f36eaf97ce3
+  apex_featured_image:
+    -
+      alt: 'Two visitors in winter coats outside the hospital doors in the snow'
+      title: ''
+      width: 1600
+      height: 1067
+      entity: 067eaedb-0fd6-5c1f-8179-917114292f94
+  apex_published_date:
+    -
+      value: '2026-12-01T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fe968429-2346-5e66-98f4-742a18473492
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Respiratory virus season runs from December 1 to March 31. Masks are not required at the moment.</p><dl><dt>Published</dt><dd>December 1, 2026</dd><dt>Where</dt><dd>Visiting</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Winter visiting and masks'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-lead hx-sc-prose-simple-lead'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9767cad9-1c0f-58d1-a185-0e997dc8b59d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Two visitors in winter coats at the hospital doors.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ba34a234-7796-5b36-b65a-22afcedeb79e
+          bundle: image_wide_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image_wide:
+            -
+              value: 'apex_healthcare:healthcare-news-winter-2f9058'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-image pb-sl-image--wide hx-sc-gallery-image-wide'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 92061359-5c8c-5f82-abb5-7a711ba4b53e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Masks are not required at the moment.</p><h3>If that changes</h3><p>We will say so on this page and at every entrance. Check here before you set out if you are not sure.</p><h3>Visiting hours</h3><p>Visiting is still 8am to 8pm, with two visitors at a time. One support person may still stay overnight. Parking in the visitor garage is free.</p><h3>Getting here</h3><p>Bus routes 4 and 11 stop at the front doors of APEX Medical Center. If English is not your first language, call 555-0180 before you come. Language help is free.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Where we are today'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 60dfa095-e93f-513f-9ee9-ddc053101392
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More news</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All news'
+              options: {  }
+              target_uuid: 31f7cba9-4031-5a5e-a86a-b029a717fc85
+              uri: 'internal:/news'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d46e5676-9b51-5329-997a-2b3468e98b91
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--more hx-sc-links-link-more'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 842c5c99-8bfc-5777-8215-8b4bceadec5e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'A simpler visitor check-in'
+                      options: {  }
+                      target_uuid: 87cf4ba9-62c7-5bf9-9cf8-aefdbbfb4d55
+                      uri: 'internal:/news/new-visitor-check-in'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-winter-masks-more-news-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d6a02ee2-6490-578a-9a07-99e6c0576516
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Quiet hours at night'
+                      options: {  }
+                      target_uuid: b29339b9-2aee-586f-950c-14baa7f642ed
+                      uri: 'internal:/news/quiet-hours-at-night'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-winter-masks-more-news-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5c867b07-ac5f-5a66-9af2-bf55cf8f1498
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Patients and visitors'
+                      options: {  }
+                      target_uuid: aa71877e-5a42-544b-bf27-9bbc375caf67
+                      uri: 'internal:/patients-and-visitors'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-winter-masks-more-news-2-i3
+  apex_summary:
+    -
+      value: 'Respiratory virus season runs to March 31. Masks are not required at the moment, and we will say so here if that changes.'
+  field_meta_tags:
+    -
+      value: '{"description":"Respiratory virus season runs from December 1 to March 31. Masks are not required at the moment, and visiting hours stay 8am to 8pm."}'

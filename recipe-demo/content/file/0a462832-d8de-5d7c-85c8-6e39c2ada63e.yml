@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 0a462832-d8de-5d7c-85c8-6e39c2ada63e
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-place-market-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-place-market-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 23386
+  status:
+    -
+      value: true

@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5be9e470-5c10-501e-95ac-d03d80724e63
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    26fe2971-f334-5bc0-9423-ce6712c87e6b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Come prepared'
+  created:
+    -
+      value: 1796133600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-come-prepared
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'One guide'
+  fw_row_list:
+    -
+      entity: 26fe2971-f334-5bc0-9423-ce6712c87e6b
+  fw_row_tab:
+    -
+      value: 'Before a visit'
+  fw_row_text:
+    -
+      value: '<p>What to write down, what to bring and how to get here, for a checkup or a longer stay.</p><ul><li><a href="/health-library/getting-ready-for-a-checkup">Getting ready for a checkup</a></li><li><a href="/patients-and-visitors">What to bring to a stay</a></li><li><a href="/locations-and-directions">Locations and directions</a></li></ul>'
+      format: fw_basic

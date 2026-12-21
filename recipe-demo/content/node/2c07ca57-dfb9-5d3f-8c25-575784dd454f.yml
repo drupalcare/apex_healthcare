@@ -1,0 +1,422 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2c07ca57-dfb9-5d3f-8c25-575784dd454f
+  bundle: apex_person
+  default_langcode: en
+  depends:
+    a6e5ab8a-cae5-553b-bcc1-ec6a2a96ae18: file
+    0848c15d-5aaf-5187-8017-901a9581615f: node
+    c04936a6-3a8b-5116-bc58-c6da3ee5f5c8: node
+    0cc4faea-86d5-5eff-b64c-01275024e9fb: node
+    13afcb57-fe8e-5450-8581-8fc2e0cea15c: node
+    a8e33717-9d64-560e-9f5e-c4dc36956cd1: node
+    a72ff0d5-62cc-5b6c-9947-42b3f1413f56: node
+    f5ab9929-50c3-54fa-bf47-d97c58c1842b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Ruth Adeyemi, MD'
+  created:
+    -
+      value: 1797226853
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-ruth-adeyemi
+  path:
+    -
+      alias: /find-a-doctor/ruth-adeyemi
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Portrait of Ruth Adeyemi'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: a6e5ab8a-cae5-553b-bcc1-ec6a2a96ae18
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d542dfff-961e-5402-ae83-2c9a899a5873
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 510a0a08-718a-5697-8f0b-0c1360736ee0
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-doctor-adeyemi-f9b913'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-ruth-adeyemi-portrait-beside-name-and-bio-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 33c3316a-98ba-54b9-8c22-f724c8769c58
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Obstetrics and Gynecology</p><p>Dr. Adeyemi sees patients at APEX Medical Center in Kingsbridge, the hospital where maternity care takes place. She speaks English and Yoruba.</p><p>Accepting new patients</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Request an appointment'
+                      options: {  }
+                      target_uuid: 0848c15d-5aaf-5187-8017-901a9581615f
+                      uri: 'internal:/request-an-appointment'
+                  pb_content_title:
+                    -
+                      value: 'Ruth Adeyemi, MD'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-ruth-adeyemi-portrait-beside-name-and-bio-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l4_l8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5e770701-d93d-5daa-8e58-6e311af3dc86
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Specialty</dt><dd>Obstetrics and Gynecology</dd><dt>Place</dt><dd>APEX Medical Center, open 24 hours</dd><dt>Languages</dt><dd>English and Yoruba</dd><dt>New patients</dt><dd>Accepting new patients</dd></dl>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Locations and directions'
+              options: {  }
+              target_uuid: c04936a6-3a8b-5116-bc58-c6da3ee5f5c8
+              uri: 'internal:/locations-and-directions'
+          pb_content_title:
+            -
+              value: 'At a glance'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: beb91191-c049-58ba-95c8-cc61c49a7c56
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Write your questions down and bring a list of the medicines you take. Parking in the visitor garage is free. If you need an interpreter, call 555-0180 before your visit.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Getting ready for a checkup'
+              options: {  }
+              target_uuid: 0cc4faea-86d5-5eff-b64c-01275024e9fb
+              uri: 'internal:/health-library/getting-ready-for-a-checkup'
+          pb_content_title:
+            -
+              value: 'Your first visit'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset-titled hx-sc-intro-simple-inset-titled'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5b9dd458-04ce-5834-8724-c49d68885ffd
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More doctors taking new patients</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Search every provider'
+              options: {  }
+              target_uuid: 13afcb57-fe8e-5450-8581-8fc2e0cea15c
+              uri: 'internal:/find-a-doctor'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5047a3db-85c7-5846-8008-bfc81da462e4
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--more hx-sc-links-link-more'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5830b04e-358a-5869-9dc4-54228e3a9771
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Amara Osei, MD, Family Medicine'
+                      options: {  }
+                      target_uuid: a8e33717-9d64-560e-9f5e-c4dc36956cd1
+                      uri: 'internal:/find-a-doctor/amara-osei'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-ruth-adeyemi-other-doctors-at-this-place-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 11ed703a-5cd9-53a5-a284-61d5b0885c89
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Daniel Reyes, MD, Cardiology'
+                      options: {  }
+                      target_uuid: a72ff0d5-62cc-5b6c-9947-42b3f1413f56
+                      uri: 'internal:/find-a-doctor/daniel-reyes'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-ruth-adeyemi-other-doctors-at-this-place-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1ed1ee0e-daa9-5373-8e70-bfc23c872f45
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Daniel Okonkwo, MD, Pediatrics'
+                      options: {  }
+                      target_uuid: f5ab9929-50c3-54fa-bf47-d97c58c1842b
+                      uri: 'internal:/find-a-doctor/daniel-okonkwo'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-ruth-adeyemi-other-doctors-at-this-place-2-i3
+  apex_summary:
+    -
+      value: 'Ruth Adeyemi, MD, is an obstetrician and gynecologist at APEX Medical Center in Kingsbridge. She speaks English and Yoruba and is accepting new patients.'
+  field_meta_tags:
+    -
+      value: '{"description":"Ruth Adeyemi, MD, is an obstetrician and gynecologist at APEX Medical Center in Kingsbridge. She speaks English and Yoruba and is accepting new patients."}'

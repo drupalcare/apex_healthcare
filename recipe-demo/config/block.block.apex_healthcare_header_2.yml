@@ -1,0 +1,28 @@
+langcode: en
+status: false
+dependencies:
+  content:
+    - 'block_content:pb_block:3da87d7b-5863-5be6-ad2c-c96fd892b192'
+  module:
+    - apex_block
+    - block_content
+  theme:
+    - apex_healthcare
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-header-block-block-header-two
+id: apex_healthcare_header_2
+theme: apex_healthcare
+region: header
+weight: 30
+provider: null
+plugin: 'block_content:3da87d7b-5863-5be6-ad2c-c96fd892b192'
+settings:
+  id: 'block_content:3da87d7b-5863-5be6-ad2c-c96fd892b192'
+  label: 'Start here'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

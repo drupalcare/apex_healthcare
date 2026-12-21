@@ -1,0 +1,325 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 87cf4ba9-62c7-5bf9-9cf8-aefdbbfb4d55
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    dd8c0018-2599-5590-8003-d652fccd84ee: taxonomy_term
+    51cc3f96-ad57-5379-b2c2-8fd882cf818a: file
+    31f7cba9-4031-5a5e-a86a-b029a717fc85: node
+    b29339b9-2aee-586f-950c-14baa7f642ed: node
+    e8350c2f-db5a-52bd-a2f4-1ab6fa1509c8: node
+    aa71877e-5a42-544b-bf27-9bbc375caf67: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'A simpler visitor check-in'
+  created:
+    -
+      value: 1796119200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-checkin
+  path:
+    -
+      alias: /news/new-visitor-check-in
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>One desk, one question and one badge: visiting someone at APEX Medical Center now starts in the same place for everybody.</p><h2>One stop instead of three</h2><p>Until this fall, a visit to APEX Medical Center could involve three sign-in sheets. There was one at the garage entrance, one by the elevators and another on the floor itself, usually with a pen that had wandered off. If you came back after lunch, you signed all three again.</p><p>Now there is one stop. Come in through the front doors and go to the main visitor desk. Tell the clerk the name of the person you are seeing. You get a paper badge with the floor on it, and directions to the right elevator.</p><h2>The badge lasts all day</h2><p>Step out for a coffee or move the car, and walk straight back in. The badge is good until visiting ends at 8pm. Tomorrow you get a new one.</p><h2>What stays the same</h2><p>Visiting hours are still 8am to 8pm, with two visitors at a time. One support person may still stay overnight. Parking on levels 2 and 3 of the garage is still free, and bus routes 4 and 11 still stop at the front doors.</p><h2>Where the idea came from</h2><p>It came from the clerks. They kept a tally of the questions people asked while they signed, and most were the same one: “Am I in the right place?” A desk that answers that first turned out to be the whole project.</p><p>If English is not your first language, call 555-0180 before you come. Language help is free.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: dd8c0018-2599-5590-8003-d652fccd84ee
+  apex_featured_image:
+    -
+      alt: 'A woman and a child check in with a clerk at a visitor desk'
+      title: ''
+      width: 1600
+      height: 640
+      entity: 51cc3f96-ad57-5379-b2c2-8fd882cf818a
+  apex_published_date:
+    -
+      value: '2026-12-02T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 96aced7a-1177-5db7-a7b8-74986aef3122
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>One desk, one question and one badge: visiting someone at APEX Medical Center now starts in the same place for everybody.</p><dl><dt>Published</dt><dd>December 2, 2026</dd><dt>Where</dt><dd>APEX Medical Center, main visitor desk</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'A simpler visitor check-in'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-lead hx-sc-prose-simple-lead'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a62e13db-f992-5f5a-8890-aa129b22e55d
+          bundle: image_wide_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image_wide:
+            -
+              value: 'apex_healthcare:healthcare-news-checkin-d28bc1'
+          pb_content_title:
+            -
+              value: 'Say who you are here to see, and the clerk prints your badge.'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_position:
+            -
+              value: above
+          pb_content_title_tag:
+            -
+              value: div
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-image pb-sl-image--wide hx-sc-gallery-image-wide'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6af59f14-06e6-5df5-a1d2-ca09122b5f1d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Until this fall, a visit to APEX Medical Center could involve three sign-in sheets. There was one at the garage entrance, one by the elevators and another on the floor itself, usually with a pen that had wandered off. If you came back after lunch, you signed all three again.</p><p>Now there is one stop. Come in through the front doors and go to the main visitor desk. Tell the clerk the name of the person you are seeing. You get a paper badge with the floor on it, and directions to the right elevator.</p><h3>The badge lasts all day</h3><p>Step out for a coffee or move the car, and walk straight back in. The badge is good until visiting ends at 8pm. Tomorrow you get a new one.</p><h3>What stays the same</h3><p>Visiting hours are still 8am to 8pm, with two visitors at a time. One support person may still stay overnight. Parking on levels 2 and 3 of the garage is still free, and bus routes 4 and 11 still stop at the front doors.</p><h3>Where the idea came from</h3><p>It came from the clerks. They kept a tally of the questions people asked while they signed, and most were the same one: “Am I in the right place?” A desk that answers that first turned out to be the whole project.</p><p>If English is not your first language, call 555-0180 before you come. Language help is free.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'One stop instead of three'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d80f76c0-5e03-5d34-beb0-e124a4683118
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More news</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All news'
+              options: {  }
+              target_uuid: 31f7cba9-4031-5a5e-a86a-b029a717fc85
+              uri: 'internal:/news'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ce1917a6-11b8-58b8-bb0d-80b30ed5408c
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--more hx-sc-links-link-more'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a3477c69-25b0-5bc7-8bc7-c027f8678445
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Quiet hours at night'
+                      options: {  }
+                      target_uuid: b29339b9-2aee-586f-950c-14baa7f642ed
+                      uri: 'internal:/news/quiet-hours-at-night'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-checkin-links-news-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 04665296-4737-5ec3-8e2c-6608553e4aa9
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Winter visiting and masks'
+                      options: {  }
+                      target_uuid: e8350c2f-db5a-52bd-a2f4-1ab6fa1509c8
+                      uri: 'internal:/news/winter-visiting-and-masks'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-checkin-links-news-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b521fc48-c5ed-5125-9c52-07b39e45ea93
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Plan your visit'
+                      options: {  }
+                      target_uuid: aa71877e-5a42-544b-bf27-9bbc375caf67
+                      uri: 'internal:/patients-and-visitors'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-checkin-links-news-2-i3
+  apex_summary:
+    -
+      value: 'One desk, one question and one badge at APEX Medical Center. The badge lasts until visiting ends for the day.'
+  field_meta_tags:
+    -
+      value: '{"description":"Visiting someone at APEX Medical Center now starts at one desk, with one badge that lasts the day. Hours and parking stay the same."}'

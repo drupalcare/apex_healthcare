@@ -1,0 +1,344 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b29339b9-2aee-586f-950c-14baa7f642ed
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    93c0b2ba-ee70-5d66-a30f-0745b7443f2e: taxonomy_term
+    53509af1-a11e-5e89-862d-8328e23c54dd: file
+    31f7cba9-4031-5a5e-a86a-b029a717fc85: node
+    87cf4ba9-62c7-5bf9-9cf8-aefdbbfb4d55: node
+    e8350c2f-db5a-52bd-a2f4-1ab6fa1509c8: node
+    7266d27f-5da0-501a-880e-b7706df10b0b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Quiet hours at night'
+  created:
+    -
+      value: 1796112000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-quiet-hours-night
+  path:
+    -
+      alias: /news/quiet-hours-at-night
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>Only 58 percent of patients said the nights were quiet, against our goal of 62. So overnight cleaning hours changed.</p><h2>What we measured</h2><p>Once a year we publish how your visits went. Quiet at night was the one result that missed its goal: 58 percent, against 62. These are sample figures from invented patient surveys, but we treated the miss as real.</p><h2>What people told us</h2><p>People said the nights were loud. A night nurse and a cleaner each kept a note of what they heard.</p><h2>What changed</h2><p>Overnight cleaning hours changed. The work still happens.</p><h2>What stays the same</h2><p>If something is keeping you awake, tell the nurse.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 93c0b2ba-ee70-5d66-a30f-0745b7443f2e
+  apex_featured_image:
+    -
+      alt: 'A nurse stands in a doorway as a patient sleeps under a window with a moon'
+      title: ''
+      width: 1600
+      height: 1067
+      entity: 53509af1-a11e-5e89-862d-8328e23c54dd
+  apex_published_date:
+    -
+      value: '2026-11-18T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ea0475ea-e101-525b-83ba-b3b24a91d57d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Only 58 percent of patients said the nights were quiet, against our goal of 62. So overnight cleaning hours changed.</p><dl><dt>Published</dt><dd>November 18, 2026</dd><dt>Where</dt><dd>Patient experience</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Quiet hours at night'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-lead hx-sc-prose-simple-lead'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5d186bf4-ab9f-5b8e-bc2a-a3f05050de76
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>A nurse checks a doorway as a patient sleeps.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e51905a5-c921-5461-94bd-562b6401c3b9
+          bundle: image_wide_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image_wide:
+            -
+              value: 'apex_healthcare:healthcare-news-night-352591'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-image pb-sl-image--wide hx-sc-gallery-image-wide'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b179d5d9-2f19-551b-bc89-0837129c3ee4
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Once a year we publish how your visits went. Quiet at night was the one result that missed its goal: 58 percent, against 62. These are sample figures from invented patient surveys, but we treated the miss as real.</p><h3>What people told us</h3><p>People said the nights were loud. A night nurse and a cleaner each kept a note of what they heard.</p><h3>What changed</h3><p>Overnight cleaning hours changed. The work still happens.</p><h3>What stays the same</h3><p>If something is keeping you awake, tell the nurse.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'What we measured'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e739c834-3e42-5336-ab3d-f8b7590bf5bc
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More news</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All news'
+              options: {  }
+              target_uuid: 31f7cba9-4031-5a5e-a86a-b029a717fc85
+              uri: 'internal:/news'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3ce01d98-3e41-5ec4-8bd6-7fdff21cb8bb
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--more hx-sc-links-link-more'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 36496d74-ee91-51ff-8a03-72995ef50506
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'A simpler visitor check-in'
+                      options: {  }
+                      target_uuid: 87cf4ba9-62c7-5bf9-9cf8-aefdbbfb4d55
+                      uri: 'internal:/news/new-visitor-check-in'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-quiet-hours-night-more-news-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6bbc30ad-51db-58bf-bce9-48a583ef847f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Winter visiting and masks'
+                      options: {  }
+                      target_uuid: e8350c2f-db5a-52bd-a2f4-1ab6fa1509c8
+                      uri: 'internal:/news/winter-visiting-and-masks'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-quiet-hours-night-more-news-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 59d79776-69c4-5714-a306-87722569f1fe
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Quality and patient experience'
+                      options: {  }
+                      target_uuid: 7266d27f-5da0-501a-880e-b7706df10b0b
+                      uri: 'internal:/quality-and-patient-experience'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-quiet-hours-night-more-news-2-i3
+  apex_summary:
+    -
+      value: 'Our quiet-at-night result missed its goal, so overnight cleaning hours changed. Here is what is different after dark.'
+  field_meta_tags:
+    -
+      value: '{"description":"Our quiet-at-night result missed its goal, so overnight cleaning hours changed. Here is what we measured and what is different after dark."}'

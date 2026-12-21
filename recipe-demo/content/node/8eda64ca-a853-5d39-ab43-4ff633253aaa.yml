@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8eda64ca-a853-5d39-ab43-4ff633253aaa
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e6ce08dd-df69-5d8c-b8a8-99b9b01cff6b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can I see the cost first?'
+  created:
+    -
+      value: 1795942800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-can-i-see-the-cost-first
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: e6ce08dd-df69-5d8c-b8a8-99b9b01cff6b
+  fw_row_text:
+    -
+      value: '<p>Yes. We publish what things cost, and the estimate for your visit is sent before the day.</p>'
+      format: fw_basic

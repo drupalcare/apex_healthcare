@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 3105d1c9-6d10-41ce-ba5b-31b5ab0b941e
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_request_an_appointment/submissions
+  alias:
+    -
+      value: /form/fw-request-an-appointment/submissions
+  status:
+    -
+      value: true

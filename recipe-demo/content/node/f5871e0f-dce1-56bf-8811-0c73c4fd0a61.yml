@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f5871e0f-dce1-56bf-8811-0c73c4fd0a61
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Do I need an appointment for urgent care?'
+  created:
+    -
+      value: 1796108400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-do-i-need-an-appointment-for-urgent-care
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>No. Walk in to any of the three clinics between 8am and 8pm, every day of the week.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Do I need an appointment for urgent care?'

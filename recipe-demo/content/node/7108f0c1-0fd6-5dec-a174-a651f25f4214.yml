@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7108f0c1-0fd6-5dec-a174-a651f25f4214
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    26fe2971-f334-5bc0-9423-ce6712c87e6b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Read your own record'
+  created:
+    -
+      value: 1796126400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-read-your-own-record
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'One guide'
+  fw_row_list:
+    -
+      entity: 26fe2971-f334-5bc0-9423-ce6712c87e6b
+  fw_row_tab:
+    -
+      value: 'Results and records'
+  fw_row_text:
+    -
+      value: '<p>How to find a test result in the portal and what the note beside it tells you.</p><ul><li><a href="/health-library/reading-your-test-results-in-myapex">Reading your test results in MyAPEX</a></li><li><a href="/medical-records-and-patient-portal">Medical records and the MyAPEX portal</a></li><li><a href="/patient-faqs">Patient questions</a></li></ul>'
+      format: fw_basic

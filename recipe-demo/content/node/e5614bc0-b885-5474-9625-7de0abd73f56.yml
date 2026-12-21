@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e5614bc0-b885-5474-9625-7de0abd73f56
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2f7ae094-a490-5d0b-bdb0-306c9a741817: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can I get a work or school note?'
+  created:
+    -
+      value: 1796011200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-can-i-get-a-work-or-school-note
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 2f7ae094-a490-5d0b-bdb0-306c9a741817
+  fw_row_text:
+    -
+      value: '<p>Yes, when the clinician agrees one is needed. It arrives in MyAPEX.</p>'
+      format: fw_basic

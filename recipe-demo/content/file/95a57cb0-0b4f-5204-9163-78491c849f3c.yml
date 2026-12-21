@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 95a57cb0-0b4f-5204-9163-78491c849f3c
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-riverside-wide-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-riverside-wide-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 8500
+  status:
+    -
+      value: true

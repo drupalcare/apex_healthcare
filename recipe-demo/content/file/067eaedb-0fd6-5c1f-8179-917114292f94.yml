@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 067eaedb-0fd6-5c1f-8179-917114292f94
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-news-winter-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-news-winter-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 13054
+  status:
+    -
+      value: true

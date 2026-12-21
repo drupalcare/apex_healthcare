@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: a8a7a4c6-e97e-5a9f-84fd-93f148ef1300
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    b96e42f5-0b71-5dd0-8402-7f9a50f12298: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Virtual Care'
+  menu_name:
+    -
+      value: footer
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M140-160q-24 0-42-18t-18-42v-520q0-24 18-42t42-18h520q24 0 42 18t18 42v215l160-160v410L720-435v215q0 24-18 42t-42 18H140Zm0-60h520v-520H140v520Zm0 0v-520 520Z"/></svg>'
+          position: before
+      target_uuid: b96e42f5-0b71-5dd0-8402-7f9a50f12298
+      uri: 'internal:/virtual-care'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 2
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true

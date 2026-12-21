@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1d9ab074-d0a6-5e33-b029-92b1d7eb8d79
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8655336d-647a-56c2-a64a-dc729cfbc9bb: node
+    6438ee71-07ef-5dc9-8c1f-5160c661e3a6: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Reading your test results in MyAPEX'
+  created:
+    -
+      value: 1796043600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-reading-your-test-results-in-myapex
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Two-minute read'
+  fw_row_link:
+    -
+      title: 'Read the guide'
+      options: {  }
+      target_uuid: 8655336d-647a-56c2-a64a-dc729cfbc9bb
+      uri: 'internal:/health-library'
+  fw_row_list:
+    -
+      entity: 6438ee71-07ef-5dc9-8c1f-5160c661e3a6
+  fw_row_tab:
+    -
+      value: 'Test results'
+  fw_row_text:
+    -
+      value: '<p>Results appear in the portal as soon as they are ready. Your doctor adds a note in plain words.</p>'
+      format: fw_basic

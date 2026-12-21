@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d34a7591-40d2-5b3b-a69b-b8df29c05584
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'When can I visit?'
+  created:
+    -
+      value: 1796097600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-when-can-i-visit
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>From 8am to 8pm, two visitors at a time. One support person may stay overnight.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'When can I visit?'

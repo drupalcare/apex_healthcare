@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 9a2ed7c4-6dfd-5a6d-9370-8a82a590136f
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-primary-care-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-primary-care-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 29025
+  status:
+    -
+      value: true

@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0b338196-5c5f-546a-b963-e1f5ba176859
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Who do I call with a question?'
+  created:
+    -
+      value: 1795953600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-who-do-i-call-with-a-question-2
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Call the front desk at 555-0140. The nurse advice line, 555-0111, answers at any hour.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Who do I call with a question?'

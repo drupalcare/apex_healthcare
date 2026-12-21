@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 316a2552-f8b1-5ca5-8e1c-772334a08728
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Is the nurse advice line really free?'
+  created:
+    -
+      value: 1796029200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-is-the-nurse-advice-line-really-free
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Yes. Call 555-0111 at any hour, whether or not you are our patient.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Is the nurse advice line really free?'

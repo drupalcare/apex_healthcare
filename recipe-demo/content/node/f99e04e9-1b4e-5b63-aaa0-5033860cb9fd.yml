@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f99e04e9-1b4e-5b63-aaa0-5033860cb9fd
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can urgent care do X-rays and lab tests?'
+  created:
+    -
+      value: 1796036400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-can-urgent-care-do-x-rays-and-lab-tests
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Yes, at all three clinics. Results appear in MyAPEX as soon as they are ready.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Can urgent care do X-rays and lab tests?'

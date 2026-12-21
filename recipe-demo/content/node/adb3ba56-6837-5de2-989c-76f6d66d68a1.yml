@@ -1,0 +1,426 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: adb3ba56-6837-5de2-989c-76f6d66d68a1
+  bundle: apex_case_study
+  default_langcode: en
+  depends:
+    303c99bf-f484-5e5b-8345-130529491351: file
+    9b5f8c32-0937-5373-9f4c-bf98f0efb3fd: node
+    b3562644-5026-5fad-ad5c-cff3ddfdf0ef: node
+    d5e5a382-47ed-5385-81f6-4efe687b1610: node
+    b29339b9-2aee-586f-950c-14baa7f642ed: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How quiet nights began (Sample)'
+  created:
+    -
+      value: 1797226853
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-project-quiet-hours
+  path:
+    -
+      alias: /stories/quiet-hours
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'A night nurse, a day nurse and a doctor meet at a desk as the sun comes up'
+      title: ''
+      width: 1600
+      height: 900
+      entity: 303c99bf-f484-5e5b-8345-130529491351
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8c020fc8-2b73-503b-8c41-68e63bada34f
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h3>Sample</h3><p>A night nurse listens at 3am</p><p>Joy hands over to the day team as the sun comes up.</p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_healthcare:healthcare-shift-change-71af88'
+          pb_content_title:
+            -
+              value: 'How quiet nights began'
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--caption hx-sc-hero-caption'
+          pb_display_hero:
+            -
+              value: pb__ds_bottom_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e937547a-091e-509a-b9e4-97e2211da86d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>Patients told us the nights were loud. So we sat in an empty room at 3am and listened.</p></blockquote><p>Joy, night nurse, 45</p>'
+              format: fw_basic
+          pb_content_title_tag:
+            -
+              value: div
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-pull-quote hx-sc-prose-simple-pull-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7560adf4-ee21-5861-b81f-67fd53daf04a
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5a729830-4976-5d94-9ce9-d432aba7926d
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3>The story</h3><p>What the empty room said</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-quiet-hours-the-story-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 332e560e-97c7-5875-b53d-bf43795c9009
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-story-nurse-9d3fe6'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-quiet-hours-the-story-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 78e177a9-9970-5b9c-971e-39cfa793909b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<p>The survey came back with one result that missed its goal. Quiet at night was 58 percent against 62. Joy had heard the same thing from patients for months, in softer words.</p><p>So one night she and a colleague took chairs into an empty room on the floor, switched off the lights and listened. They wrote down every sound with the time beside it.</p><p>The list was shorter than they feared and more ordinary than they expected: doors, carts, a cleaning round and the elevator. None of it was anyone's fault. It was just never put in one place.</p><p>The overnight cleaning hours changed. Joy keeps the list pinned in the staff room, with a new line at the bottom each time someone adds a sound. She says the best part is hearing patients ask for the nights to stay the way they are.</p>"
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-quiet-hours-the-story-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 96
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--broadsheet hx-sc-features-two-columns-broadsheet'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l4_l8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a15514cb-5a37-502e-919d-c1918e078687
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More stories</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All patient stories'
+              options: {  }
+              target_uuid: 9b5f8c32-0937-5373-9f4c-bf98f0efb3fd
+              uri: 'internal:/stories'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 24ed7968-02b5-556b-8c59-447ce8bdde87
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--more hx-sc-links-link-more'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3da508cd-6c05-5902-a4af-e0cd4f3c103e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Marisol: Tuesdays with her father in the Cancer Center garden (Sample)'
+                      options: {  }
+                      target_uuid: b3562644-5026-5fad-ad5c-cff3ddfdf0ef
+                      uri: 'internal:/stories/marisol'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-quiet-hours-more-stories-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 845a5aae-a008-5f4f-acff-969e023362f1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Lena Hartwell: the answer, written down (Sample)'
+                      options: {  }
+                      target_uuid: d5e5a382-47ed-5385-81f6-4efe687b1610
+                      uri: 'internal:/stories/lena-hartwell'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-quiet-hours-more-stories-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 42047c04-2f78-552f-ae15-dac3d02915b9
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Quiet hours at night'
+                      options: {  }
+                      target_uuid: b29339b9-2aee-586f-950c-14baa7f642ed
+                      uri: 'internal:/news/quiet-hours-at-night'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-quiet-hours-more-stories-2-i3
+  apex_summary:
+    -
+      value: 'A night nurse listens at 3am'
+  field_meta_tags:
+    -
+      value: '{"description":"A sample story from an invented night nurse: how a 3am listening session in an empty room led the hospital to rethink its overnight routine."}'

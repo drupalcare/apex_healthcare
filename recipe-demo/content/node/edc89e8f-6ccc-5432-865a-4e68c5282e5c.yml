@@ -1,0 +1,712 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: edc89e8f-6ccc-5432-865a-4e68c5282e5c
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    4a7b96ce-8b9d-500a-a25c-b0c2db66552d: taxonomy_term
+    84288113-9380-5a73-8c33-a09d255e1d48: file
+    8655336d-647a-56c2-a64a-dc729cfbc9bb: node
+    0cc4faea-86d5-5eff-b64c-01275024e9fb: node
+    932562b0-02e6-57f4-88c4-ff7e9f70901f: node
+    f50568f8-e2a1-544b-b2e4-07a10f820ecd: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Helping a parent choose a doctor'
+  created:
+    -
+      value: 1796137200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-helping-a-doctor
+  path:
+    -
+      alias: /health-library/helping-a-parent-choose-a-doctor
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 1
+  apex_body:
+    -
+      value: '<p>Compare languages, locations and who is taking new patients, then call to talk it through.</p><h2>Five things to look at together</h2><p>Every profile lists the languages a doctor speaks. If yours is missing, call 555-0180 for free language help.</p><p>Check the address and the bus route first. A visit that is easy to get to is easier to keep.</p><p>The label on each card tells you who is taking new patients today.</p><p>Not sure which doctor fits? Call the front desk on 555-0140 and tell us what the visit is for.</p><p>When you have chosen, request an appointment online. You hear back within one business day.</p><h2>When to call</h2><p>Not sure whether to wait for a visit? Ask a nurse on 555-0111. If this is a medical emergency, call 911.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 4a7b96ce-8b9d-500a-a25c-b0c2db66552d
+  apex_featured_image:
+    -
+      alt: 'Two people look at three doctor cards, one of them marked'
+      title: ''
+      width: 1600
+      height: 640
+      entity: 84288113-9380-5a73-8c33-a09d255e1d48
+  apex_published_date:
+    -
+      value: '2026-10-19T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d0fb2298-b4d5-5ccb-8929-810ec5ce3ec3
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Compare languages, locations and who is taking new patients, then call to talk it through.</p><dl><dt>Reading time</dt><dd>Two minutes</dd><dt>Published</dt><dd>October 19, 2026</dd><dt>Topic</dt><dd>Family and caregivers</dd></dl><p>The Health Library team</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Helping a parent choose a doctor'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-lead hx-sc-prose-simple-lead'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ab9b676c-1cc9-556e-b533-41668284f7f8
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_healthcare:healthcare-choose-doctor-9c904d'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bb3d6620-1822-5606-858a-0d83a91f1599
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f7804b6f-cc68-51d3-b18e-afc6b0516698
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-helping-a-doctor-body-beside-contents-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: bf46680d-ed35-5613-a05d-b7dfa33fc068
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#start-with-the-language'
+                              title: 'Start with the language'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-helping-a-doctor-body-beside-contents-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b95bbaf9-1712-5fb9-b12b-aa6337e62f29
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#pick-a-place'
+                              title: 'Pick a place'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-helping-a-doctor-body-beside-contents-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cd8ca052-d3b9-5fe2-ad9f-7857bf5b3303
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#look-for-new-patients'
+                              title: 'Look for new patients'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-helping-a-doctor-body-beside-contents-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: bca670fc-134b-50f0-a793-53b5b7e5f574
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#talk-it-through'
+                              title: 'Talk it through'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-helping-a-doctor-body-beside-contents-i1-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: bcd9c752-cec1-52c6-b4f2-8f2d40e68a2d
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#book-together'
+                              title: 'Book together'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-helping-a-doctor-body-beside-contents-i1-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9e53d16a-5670-595f-bd70-2354d4a2ada7
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_healthcare:healthcare-find-doctor-a6c30b'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-helping-a-doctor-body-beside-contents-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 40957e14-736d-5e0e-952b-d2ea7331fb71
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="start-with-the-language">Start with the language</h3><p>Every profile lists the languages a doctor speaks. If yours is missing, call 555-0180 for free language help.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-helping-a-doctor-body-beside-contents-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6498026f-fbaa-55ae-9583-63aa1d96cd75
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="pick-a-place">Pick a place</h3><p>Check the address and the bus route first. A visit that is easy to get to is easier to keep.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-helping-a-doctor-body-beside-contents-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7eabc1ad-acbd-563a-830c-f0f49a57112d
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="look-for-new-patients">Look for new patients</h3><p>The label on each card tells you who is taking new patients today.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-helping-a-doctor-body-beside-contents-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fb8e9440-9d17-556a-9cd7-041a4d49d915
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="talk-it-through">Talk it through</h3><p>Not sure which doctor fits? Call the front desk on 555-0140 and tell us what the visit is for.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-helping-a-doctor-body-beside-contents-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 80c04de2-8f13-54ee-90c8-b415daba6c5e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3 id="book-together">Book together</h3><p>When you have chosen, request an appointment online. You hear back within one business day.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-helping-a-doctor-body-beside-contents-i7
+          pb_content_title:
+            -
+              value: 'Five things to look at together'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f8d369ba-4ffd-5260-b033-0c35eda921dc
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Not sure whether to wait for a visit? Ask a nurse on 555-0111. If this is a medical emergency, call 911.</p><p>This sample guide is general information. It is not medical advice.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'When to call'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset-titled hx-sc-intro-simple-inset-titled'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ab2594e9-de49-522d-a280-41dd5bf7a403
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More guides</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'The whole library'
+              options: {  }
+              target_uuid: 8655336d-647a-56c2-a64a-dc729cfbc9bb
+              uri: 'internal:/health-library'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8e376e9f-bd02-57c6-8893-7a7e5ce15993
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--more hx-sc-links-link-more'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0eb4adf6-0ee8-55f1-9b28-c283118d68a9
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Getting ready for a checkup'
+                      options: {  }
+                      target_uuid: 0cc4faea-86d5-5eff-b64c-01275024e9fb
+                      uri: 'internal:/health-library/getting-ready-for-a-checkup'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-helping-a-doctor-more-guides-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 70328209-1f41-5dd4-b574-74121afd0d3b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Questions to ask about a new medicine'
+                      options: {  }
+                      target_uuid: 932562b0-02e6-57f4-88c4-ff7e9f70901f
+                      uri: 'internal:/health-library/questions-to-ask-about-a-new-medicine'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-helping-a-doctor-more-guides-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d0ce65a0-e450-54bf-846c-5f3127a859f0
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Reading your test results in MyAPEX'
+                      options: {  }
+                      target_uuid: f50568f8-e2a1-544b-b2e4-07a10f820ecd
+                      uri: 'internal:/health-library/reading-your-test-results-in-myapex'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-helping-a-doctor-more-guides-2-i3
+  apex_summary:
+    -
+      value: 'Compare languages, locations and who is taking new patients, then call to talk it through.'
+  field_meta_tags:
+    -
+      value: '{"description":"Compare languages, locations and who is taking new patients, then call to talk it through. A two-minute guide for family and caregivers."}'

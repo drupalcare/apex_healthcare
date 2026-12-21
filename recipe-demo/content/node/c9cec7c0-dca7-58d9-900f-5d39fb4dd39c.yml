@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c9cec7c0-dca7-58d9-900f-5d39fb4dd39c
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2f7ae094-a490-5d0b-bdb0-306c9a741817: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What if I have no camera?'
+  created:
+    -
+      value: 1796007600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-if-i-have-no-camera-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 2f7ae094-a490-5d0b-bdb0-306c9a741817
+  fw_row_text:
+    -
+      value: '<p>Call the front desk on 555-0140 and we will find another way to see you.</p>'
+      format: fw_basic

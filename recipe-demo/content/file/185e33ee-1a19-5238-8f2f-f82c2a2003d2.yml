@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 185e33ee-1a19-5238-8f2f-f82c2a2003d2
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: healthcare-childbirth-class-art.png
+  uri:
+    -
+      value: 'public://hatchout/healthcare-childbirth-class-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 30061
+  status:
+    -
+      value: true
