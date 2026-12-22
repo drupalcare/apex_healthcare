@@ -216,7 +216,7 @@ body:is(.hx-pg-error-page, .hx-pg-page-sitemap) .apex-main .pb-sl-links--quick:i
 }
 
 @media (min-width: 62rem) {
-  body.hx-pg-article-childbirth-class .apex-main .pb-ui-inner:is(.hx-sc-prose-simple-action-band, .hx-sc-prose-simple-action-band *) {
+  body:is(.hx-pg-article-childbirth-class, .hx-pg-page-caregiver-group, .hx-pg-page-living-well-diabetes) .apex-main .pb-ui-inner:is(.hx-sc-prose-simple-action-band, .hx-sc-prose-simple-action-band *) {
     display: grid;
     align-items: center;
   }

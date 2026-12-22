@@ -24,6 +24,11 @@
   background-color: var(--r-button-background-hover);
 }
 
+/* The label span takes APEX's menu text color (var(--r-menu-text)); it follows the button's own color instead. */
+.hx-sc-menu-block-header-actions .hx-header-action--appointment .apex-menu__url-title {
+  color: inherit;
+}
+
 /* The footer logo tile: the region's form background, as the mockup's tile. */
 .hx-sc-site-logo-footer .apex-branding__logo-svg {
   background-color: var(--r-form-background);
@@ -304,37 +309,37 @@ body.hx-pg-page-quality .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-
 
 /* Band grounds of the inner pages (round 19), generated from the mockups by lead_tones.py: the colors each band draws,
    as the region's own roles on that section; the ground runs to both screen edges. */
-.apex-page .hx-pg-about-us .hx-sc-prose-simple:nth-child(2),
-.apex-page .hx-pg-about-us .hx-sc-tabs-text-top,
-.apex-page .hx-pg-about-us .hx-sc-links-link-quick-links,
-.apex-page .hx-pg-article-checkup .hx-sc-features-two-columns-sticky-aside,
+.apex-page :is(.hx-pg-about-us, .hx-pg-page-about-this-design) .hx-sc-prose-simple:nth-child(2),
+.apex-page :is(.hx-pg-about-us, .hx-pg-page-about-this-design) .hx-sc-tabs-text-top,
+.apex-page :is(.hx-pg-about-us, .hx-pg-page-about-this-design) .hx-sc-links-link-quick-links,
+.apex-page :is(.hx-pg-article-checkup, .hx-pg-article-helping-a-doctor, .hx-pg-article-questions-medicine, .hx-pg-article-reading-myapex) .hx-sc-features-two-columns-sticky-aside,
 .apex-page .hx-pg-page-careers .hx-sc-tabs-text-top,
 .apex-page .hx-pg-listing-doctors .hx-sc-prose-simple:nth-child(2),
 .apex-page .hx-pg-listing-doctors .hx-sc-features-two-columns-sticky-aside,
-.apex-page .hx-pg-article-childbirth-class .hx-sc-features-two-columns-media-row,
+.apex-page :is(.hx-pg-article-childbirth-class, .hx-pg-page-caregiver-group, .hx-pg-page-living-well-diabetes) .hx-sc-features-two-columns-media-row,
 .apex-page .hx-pg-listing-questions .hx-sc-rows-vvja-faq:nth-child(2),
 .apex-page .hx-pg-listing-questions .hx-sc-rows-vvja-faq:nth-child(3),
 .apex-page .hx-pg-listing-questions .hx-sc-rows-vvja-faq:nth-child(4),
 .apex-page .hx-pg-listing-questions .hx-sc-rows-vvja-faq:nth-child(5),
-.apex-page .hx-pg-guide-billing .hx-sc-prose-simple:nth-child(3),
-.apex-page .hx-pg-guide-billing .hx-sc-prose-simple:nth-child(4),
+.apex-page :is(.hx-pg-guide-billing, .hx-pg-page-medical-portal, .hx-pg-page-transparency) .hx-sc-prose-simple:nth-child(3),
+.apex-page :is(.hx-pg-guide-billing, .hx-pg-page-medical-portal, .hx-pg-page-transparency) .hx-sc-prose-simple:nth-child(4),
 .apex-page .hx-pg-home .hx-sc-band-two-columns:nth-child(16),
 .apex-page .hx-pg-landing-get-care .hx-sc-prose-simple:nth-child(4),
 .apex-page .hx-pg-landing-get-care .hx-sc-band-three-d-carousel-portfolio,
 .apex-page .hx-pg-listing-health-library .hx-sc-facts-widget-search,
-.apex-page .hx-pg-page-location-detail .hx-sc-features-two-columns-media-row,
+.apex-page :is(.hx-pg-page-location-detail, .hx-pg-page-apex-medical-center, .hx-pg-page-cancer-center, .hx-pg-page-heart-and-center, .hx-pg-page-urgent-care-eastfield, .hx-pg-page-urgent-care-northgate) .hx-sc-features-two-columns-media-row,
 .apex-page .hx-pg-landing-locations .hx-sc-tabs-text-top,
 .apex-page .hx-pg-listing-news .hx-sc-rows-views-changelog,
 .apex-page .hx-pg-landing-patients .hx-sc-tabs-text-top,
-.apex-page .hx-pg-page-person-profile .hx-sc-prose-simple:nth-child(2),
-.apex-page .hx-pg-page-person-profile .hx-sc-intro-simple-inset-titled,
-.apex-page .hx-pg-page-person-profile .hx-sc-prose-simple:nth-child(4),
-.apex-page .hx-pg-page-person-profile .hx-sc-links-link-more,
+.apex-page :is(.hx-pg-page-person-profile, .hx-pg-page-daniel-okonkwo, .hx-pg-page-daniel-reyes, .hx-pg-page-ruth-adeyemi) .hx-sc-prose-simple:nth-child(2),
+.apex-page :is(.hx-pg-page-person-profile, .hx-pg-page-daniel-okonkwo, .hx-pg-page-daniel-reyes, .hx-pg-page-ruth-adeyemi) .hx-sc-intro-simple-inset-titled,
+.apex-page :is(.hx-pg-page-person-profile, .hx-pg-page-daniel-okonkwo, .hx-pg-page-daniel-reyes, .hx-pg-page-ruth-adeyemi) .hx-sc-prose-simple:nth-child(4),
+.apex-page :is(.hx-pg-page-person-profile, .hx-pg-page-daniel-okonkwo, .hx-pg-page-daniel-reyes, .hx-pg-page-ruth-adeyemi) .hx-sc-links-link-more,
 .apex-page .hx-pg-page-quality .hx-sc-prose-simple:nth-child(5),
 .apex-page .hx-pg-page-quality .hx-sc-tabs-text-top,
 .apex-page .hx-pg-service-virtual-care .hx-sc-band-accordion-stage,
 .apex-page .hx-pg-service-virtual-care .hx-sc-tabs-text-top,
-.apex-page .hx-pg-article-story .hx-sc-features-two-columns-broadsheet {
+.apex-page :is(.hx-pg-article-story, .hx-pg-project-lena-hartwell, .hx-pg-project-quiet-hours) .hx-sc-features-two-columns-broadsheet {
   --r-background: var(--apex-scheme-ink-light);
   --r-text: var(--apex-scheme-ink-dark);
   --r-heading: var(--apex-scheme-primary);
@@ -353,16 +358,16 @@ body.hx-pg-page-quality .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-
   clip-path: inset(0 -100vmax);
 }
 
-.apex-page .hx-pg-article-checkup .hx-sc-intro-simple-inset-titled,
-.apex-page .hx-pg-article-checkup .hx-sc-prose-simple,
-.apex-page .hx-pg-article-checkup .hx-sc-links-link-more,
+.apex-page :is(.hx-pg-article-checkup, .hx-pg-article-helping-a-doctor, .hx-pg-article-questions-medicine, .hx-pg-article-reading-myapex) .hx-sc-intro-simple-inset-titled,
+.apex-page :is(.hx-pg-article-checkup, .hx-pg-article-helping-a-doctor, .hx-pg-article-questions-medicine, .hx-pg-article-reading-myapex) .hx-sc-prose-simple,
+.apex-page :is(.hx-pg-article-checkup, .hx-pg-article-helping-a-doctor, .hx-pg-article-questions-medicine, .hx-pg-article-reading-myapex) .hx-sc-links-link-more,
 .apex-page .hx-pg-page-careers .hx-sc-prose-simple,
 .apex-page .hx-pg-page-careers .hx-sc-band-link-directory,
 .apex-page .hx-pg-contact-us .hx-sc-intro-simple-lede,
-.apex-page .hx-pg-article-childbirth-class .hx-sc-prose-simple,
-.apex-page .hx-pg-article-childbirth-class .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-article-childbirth-class, .hx-pg-page-caregiver-group, .hx-pg-page-living-well-diabetes) .hx-sc-prose-simple,
+.apex-page :is(.hx-pg-article-childbirth-class, .hx-pg-page-caregiver-group, .hx-pg-page-living-well-diabetes) .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-listing-questions .hx-sc-intro-simple-lede,
-.apex-page .hx-pg-guide-billing .hx-sc-features-two-columns-sticky-aside,
+.apex-page :is(.hx-pg-guide-billing, .hx-pg-page-medical-portal, .hx-pg-page-transparency) .hx-sc-features-two-columns-sticky-aside,
 .apex-page .hx-pg-home .hx-sc-band-two-columns:nth-child(15),
 .apex-page .hx-pg-landing-get-care .hx-sc-band-tabs-folder,
 .apex-page .hx-pg-landing-get-care .hx-sc-prose-simple-action-band,
@@ -394,9 +399,9 @@ body.hx-pg-page-quality .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-
   clip-path: inset(0 -100vmax);
 }
 
-.apex-page .hx-pg-about-us .hx-sc-prose-simple:nth-child(4),
-.apex-page .hx-pg-about-us .hx-sc-features-grid-figures,
-.apex-page .hx-pg-about-us .hx-sc-prose-simple:nth-child(6),
+.apex-page :is(.hx-pg-about-us, .hx-pg-page-about-this-design) .hx-sc-prose-simple:nth-child(4),
+.apex-page :is(.hx-pg-about-us, .hx-pg-page-about-this-design) .hx-sc-features-grid-figures,
+.apex-page :is(.hx-pg-about-us, .hx-pg-page-about-this-design) .hx-sc-prose-simple:nth-child(6),
 .apex-page .hx-pg-listing-classes .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-listing-questions .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-home .hx-sc-band-image-background-side-sheet,
@@ -475,16 +480,16 @@ body.hx-pg-page-quality .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-
 }
 
 /* Round 26, inner pages by their mockups */
-.apex-page .apex-main article.hx-pg-page-person-profile .pb-col-right .field--name-pb-content-body p:last-child {
+.apex-page .apex-main article:is(.hx-pg-page-person-profile, .hx-pg-page-daniel-okonkwo, .hx-pg-page-daniel-reyes, .hx-pg-page-ruth-adeyemi) .pb-col-right .field--name-pb-content-body p:last-child {
   background-color: color-mix(in sRGB, var(--r-link) 14%, transparent);
 }
 
-.apex-page .apex-main article.hx-pg-page-person-profile .pb-col-right .field--name-pb-content-link a {
+.apex-page .apex-main article:is(.hx-pg-page-person-profile, .hx-pg-page-daniel-okonkwo, .hx-pg-page-daniel-reyes, .hx-pg-page-ruth-adeyemi) .pb-col-right .field--name-pb-content-link a {
   color: var(--r-button-text);
   background-color: var(--r-button-background);
 }
 
-.apex-page .apex-main article.hx-pg-page-person-profile .pb-col-right .field--name-pb-content-link a:is(:hover, :focus-visible) {
+.apex-page .apex-main article:is(.hx-pg-page-person-profile, .hx-pg-page-daniel-okonkwo, .hx-pg-page-daniel-reyes, .hx-pg-page-ruth-adeyemi) .pb-col-right .field--name-pb-content-link a:is(:hover, :focus-visible) {
   color: var(--r-button-text-hover);
   background-color: var(--r-button-background-hover);
 }
@@ -582,7 +587,7 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
   background: none;
 }
 
-body .apex-page .apex-main :is(.hx-pg-listing-doctors, .hx-pg-page-location-detail) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .field--name-pb-content-body p:nth-last-of-type(2),
+body .apex-page .apex-main :is(.hx-pg-listing-doctors, .hx-pg-page-location-detail, .hx-pg-page-apex-medical-center, .hx-pg-page-cancer-center, .hx-pg-page-heart-and-center, .hx-pg-page-urgent-care-eastfield, .hx-pg-page-urgent-care-northgate) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .field--name-pb-content-body p:nth-last-of-type(2),
 body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .field--name-pb-content-body p:nth-last-of-type(2),
 body .apex-page .apex-main :is(.hx-pg-landing-locations, .hx-pg-listing-stories) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc p:first-of-type {
   background-color: #dde7e8;
@@ -604,8 +609,8 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
   color: inherit;
 }
 
-body .apex-page .apex-main .hx-pg-article-story .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
-body .apex-page .apex-main .hx-pg-article-story .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote > .pb-ui-inner {
+body .apex-page .apex-main :is(.hx-pg-article-story, .hx-pg-project-lena-hartwell, .hx-pg-project-quiet-hours) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
+body .apex-page .apex-main :is(.hx-pg-article-story, .hx-pg-project-lena-hartwell, .hx-pg-project-quiet-hours) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote > .pb-ui-inner {
   background-color: transparent;
   box-shadow: none;
 }
@@ -623,15 +628,15 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
   -webkit-text-stroke: 0;
 }
 
-body .apex-page .apex-main .hx-pg-guide-billing .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(ol) ol > li {
+body .apex-page .apex-main :is(.hx-pg-guide-billing, .hx-pg-page-medical-portal, .hx-pg-page-transparency) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(ol) ol > li {
   color: var(--r-heading);
 }
 
-body .apex-page .apex-main .hx-pg-guide-billing .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(ol) ol > li > p {
+body .apex-page .apex-main :is(.hx-pg-guide-billing, .hx-pg-page-medical-portal, .hx-pg-page-transparency) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(ol) ol > li > p {
   color: var(--r-text);
 }
 
-body .apex-page .apex-main .hx-pg-guide-billing .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(ol) ol > li::before {
+body .apex-page .apex-main :is(.hx-pg-guide-billing, .hx-pg-page-medical-portal, .hx-pg-page-transparency) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(ol) ol > li::before {
   color: #fff;
   background-color: var(--apex-scheme-primary);
 }
@@ -642,8 +647,8 @@ body .apex-page .apex-main .hx-pg-listing-questions .paragraphs-bundles.paragrap
 }
 
 /* The parts at the right must not paint over the part at their left. */
-body .apex-page .apex-main .hx-pg-article-checkup .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
-body .apex-page .apex-main .hx-pg-article-checkup .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-more.hx-sc-links-link-more.hx-sc-links-link-more {
+body .apex-page .apex-main :is(.hx-pg-article-checkup, .hx-pg-article-helping-a-doctor, .hx-pg-article-questions-medicine, .hx-pg-article-reading-myapex) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+body .apex-page .apex-main :is(.hx-pg-article-checkup, .hx-pg-article-helping-a-doctor, .hx-pg-article-questions-medicine, .hx-pg-article-reading-myapex) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-more.hx-sc-links-link-more.hx-sc-links-link-more {
   clip-path: inset(0 -100vmax 0 0);
 }
 
@@ -756,7 +761,7 @@ body .apex-page .apex-main .hx-pg-listing-health-library .hx-sc-rows-vvjt-conten
 
 /* Round 42b, location detail on phones: the hero caption card is white like the mockup. */
 @media (max-width: 47.9375rem) {
-  .hx-pg-page-location-detail.hx-pg-page-location-detail .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption .pb-hero__text-inner.pb-hero__text-inner {
+  :is(.hx-pg-page-location-detail, .hx-pg-page-apex-medical-center, .hx-pg-page-cancer-center, .hx-pg-page-heart-and-center, .hx-pg-page-urgent-care-eastfield, .hx-pg-page-urgent-care-northgate):is(.hx-pg-page-location-detail, .hx-pg-page-apex-medical-center, .hx-pg-page-cancer-center, .hx-pg-page-heart-and-center, .hx-pg-page-urgent-care-eastfield, .hx-pg-page-urgent-care-northgate) .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption .pb-hero__text-inner.pb-hero__text-inner {
     background-color: #fff;
   }
 }
