@@ -312,6 +312,13 @@
   }
 }
 
+/* Four cards in a three-column grid leave one alone on the last row, so four cards run four across. */
+@media (min-width: 62rem) {
+  .hx-sc-features-grid-icon-cards .pb-grid__wrapper.col-3:has(> :nth-child(4):last-child) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
 /* Footer address and phone lines: outside the layers, as Paragraphs Bundles styles them there. */
 .hx-sc-footer-block > .paragraph {
   margin: 0;
@@ -944,7 +951,7 @@
 }
 
 @media (max-width: 61.99rem) {
-  main {
+  body:not(.path-admin) .apex-page main.apex-main__slot--content {
     --apex-text-base: 1.125rem;
 
     font-size: var(--apex-text-base);
@@ -1226,6 +1233,45 @@
 
   .hx-sc-rows-vvja-faq + .hx-sc-band-image.hx-sc-band-image .pb-image__wrapper,
   .hx-sc-rows-vvja-faq + .hx-sc-band-image.hx-sc-band-image .pb-image__wrapper :is(svg, img) {
+    aspect-ratio: 1;
+  }
+}
+
+/* The picture comes first in the content, so the grid (dense) puts it in the right column beside the questions. */
+.hx-sc-band-image.hx-sc-band-image:has(+ .hx-sc-rows-vvja-faq) .pb-image__wrapper,
+.hx-sc-band-image.hx-sc-band-image:has(+ .hx-sc-rows-vvja-faq) .pb-image__wrapper :is(svg, img) {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+@media (min-width: 62rem) {
+  .node.node:has(> .hx-sc-band-image + .hx-sc-rows-vvja-faq) {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    grid-auto-flow: dense;
+    column-gap: 4rem;
+  }
+
+  .node.node:has(> .hx-sc-band-image + .hx-sc-rows-vvja-faq) > * {
+    grid-column: 1 / -1;
+    min-inline-size: 0;
+  }
+
+  .node.node > .hx-sc-band-image:has(+ .hx-sc-rows-vvja-faq) {
+    grid-column: 2;
+    align-self: center;
+  }
+
+  .node.node:has(> .hx-sc-band-image + .hx-sc-rows-vvja-faq) > .hx-sc-rows-vvja-faq {
+    grid-column: 1;
+    align-self: center;
+  }
+
+  .hx-sc-band-image.hx-sc-band-image:has(+ .hx-sc-rows-vvja-faq) .pb-image__wrapper,
+  .hx-sc-band-image.hx-sc-band-image:has(+ .hx-sc-rows-vvja-faq) .pb-image__wrapper :is(svg, img) {
     aspect-ratio: 1;
   }
 }
@@ -3269,7 +3315,7 @@ body .apex-page .apex-main :is(.hx-pg-guide-billing, .hx-pg-page-medical-portal,
 /* Patient questions: the four lists share one white ground. */
 body .apex-page .apex-main .hx-pg-listing-questions.node__content,
 body .apex-page .apex-main .hx-pg-listing-questions .node__content {
-  background-color: #fff;
+  background-color: var(--apex-scheme-ink-light);
 }
 
 /* Checkup guide: room inside the colored parts. */
@@ -4414,4 +4460,103 @@ body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.hx-
   .hx-pg-home .hx-sc-features-grid-layout .pb-grid__wrapper > .paragraphs-bundles:not(:first-child) .pb-image__desc p + p {
     margin-block-start: 14px;
   }
+}
+
+/* Full-width bands bleed sideways through a clip, not a layout wrapper. */
+.apex-page :is(.hx-pg-about-us, .hx-pg-page-about-this-design) .hx-sc-prose-simple:nth-child(2),
+.apex-page :is(.hx-pg-about-us, .hx-pg-page-about-this-design) .hx-sc-tabs-text-top,
+.apex-page :is(.hx-pg-about-us, .hx-pg-page-about-this-design) .hx-sc-links-link-quick-links,
+.apex-page :is(.hx-pg-article-checkup, .hx-pg-article-helping-a-doctor, .hx-pg-article-questions-medicine, .hx-pg-article-reading-myapex) .hx-sc-features-two-columns-sticky-aside,
+.apex-page .hx-pg-page-careers .hx-sc-tabs-text-top,
+.apex-page .hx-pg-listing-doctors .hx-sc-prose-simple:nth-child(2),
+.apex-page .hx-pg-listing-doctors .hx-sc-features-two-columns-sticky-aside,
+.apex-page :is(.hx-pg-article-childbirth-class, .hx-pg-page-caregiver-group, .hx-pg-page-living-well-diabetes) .hx-sc-features-two-columns-media-row,
+.apex-page .hx-pg-listing-questions .hx-sc-rows-vvja-faq:nth-child(2),
+.apex-page .hx-pg-listing-questions .hx-sc-rows-vvja-faq:nth-child(3),
+.apex-page .hx-pg-listing-questions .hx-sc-rows-vvja-faq:nth-child(4),
+.apex-page .hx-pg-listing-questions .hx-sc-rows-vvja-faq:nth-child(5),
+.apex-page :is(.hx-pg-guide-billing, .hx-pg-page-medical-portal, .hx-pg-page-transparency) .hx-sc-prose-simple:nth-child(3),
+.apex-page :is(.hx-pg-guide-billing, .hx-pg-page-medical-portal, .hx-pg-page-transparency) .hx-sc-prose-simple:nth-child(4),
+.apex-page .hx-pg-home .hx-sc-band-two-columns:nth-child(16),
+.apex-page .hx-pg-landing-get-care .hx-sc-prose-simple:nth-child(4),
+.apex-page .hx-pg-landing-get-care .hx-sc-band-three-d-carousel-portfolio,
+.apex-page .hx-pg-listing-health-library .hx-sc-facts-widget-search,
+.apex-page :is(.hx-pg-page-location-detail, .hx-pg-page-apex-medical-center, .hx-pg-page-cancer-center, .hx-pg-page-heart-and-center, .hx-pg-page-urgent-care-eastfield, .hx-pg-page-urgent-care-northgate) .hx-sc-features-two-columns-media-row,
+.apex-page .hx-pg-landing-locations .hx-sc-tabs-text-top,
+.apex-page .hx-pg-listing-news .hx-sc-rows-views-changelog,
+.apex-page .hx-pg-landing-patients .hx-sc-tabs-text-top,
+.apex-page :is(.hx-pg-page-person-profile, .hx-pg-page-daniel-okonkwo, .hx-pg-page-daniel-reyes, .hx-pg-page-ruth-adeyemi) .hx-sc-prose-simple:nth-child(2),
+.apex-page :is(.hx-pg-page-person-profile, .hx-pg-page-daniel-okonkwo, .hx-pg-page-daniel-reyes, .hx-pg-page-ruth-adeyemi) .hx-sc-intro-simple-inset-titled,
+.apex-page :is(.hx-pg-page-person-profile, .hx-pg-page-daniel-okonkwo, .hx-pg-page-daniel-reyes, .hx-pg-page-ruth-adeyemi) .hx-sc-prose-simple:nth-child(4),
+.apex-page :is(.hx-pg-page-person-profile, .hx-pg-page-daniel-okonkwo, .hx-pg-page-daniel-reyes, .hx-pg-page-ruth-adeyemi) .hx-sc-links-link-more,
+.apex-page .hx-pg-page-quality .hx-sc-prose-simple:nth-child(5),
+.apex-page .hx-pg-page-quality .hx-sc-tabs-text-top,
+.apex-page .hx-pg-service-virtual-care .hx-sc-band-accordion-stage,
+.apex-page .hx-pg-service-virtual-care .hx-sc-tabs-text-top,
+.apex-page :is(.hx-pg-article-story, .hx-pg-project-lena-hartwell, .hx-pg-project-quiet-hours) .hx-sc-features-two-columns-broadsheet {
+  clip-path: inset(0 -100vmax);
+}
+
+.apex-page :is(.hx-pg-article-checkup, .hx-pg-article-helping-a-doctor, .hx-pg-article-questions-medicine, .hx-pg-article-reading-myapex) .hx-sc-intro-simple-inset-titled,
+.apex-page :is(.hx-pg-article-checkup, .hx-pg-article-helping-a-doctor, .hx-pg-article-questions-medicine, .hx-pg-article-reading-myapex) .hx-sc-prose-simple,
+.apex-page :is(.hx-pg-article-checkup, .hx-pg-article-helping-a-doctor, .hx-pg-article-questions-medicine, .hx-pg-article-reading-myapex) .hx-sc-links-link-more,
+.apex-page .hx-pg-page-careers .hx-sc-prose-simple,
+.apex-page .hx-pg-page-careers .hx-sc-band-link-directory,
+.apex-page .hx-pg-contact-us .hx-sc-intro-simple-lede,
+.apex-page :is(.hx-pg-article-childbirth-class, .hx-pg-page-caregiver-group, .hx-pg-page-living-well-diabetes) .hx-sc-prose-simple,
+.apex-page :is(.hx-pg-article-childbirth-class, .hx-pg-page-caregiver-group, .hx-pg-page-living-well-diabetes) .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-listing-questions .hx-sc-intro-simple-lede,
+.apex-page :is(.hx-pg-guide-billing, .hx-pg-page-medical-portal, .hx-pg-page-transparency) .hx-sc-features-two-columns-sticky-aside,
+.apex-page .hx-pg-home .hx-sc-band-two-columns:nth-child(15),
+.apex-page .hx-pg-landing-get-care .hx-sc-band-tabs-folder,
+.apex-page .hx-pg-landing-get-care .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-listing-health-library .hx-sc-rows-vvjt-contents,
+.apex-page .hx-pg-article-checkin .hx-sc-intro-simple-essay,
+.apex-page .hx-pg-listing-news .hx-sc-intro-simple-lede,
+.apex-page .hx-pg-landing-patients .hx-sc-features-grid-tasks,
+.apex-page .hx-pg-page-quality .hx-sc-prose-simple:nth-child(3),
+.apex-page .hx-pg-service-virtual-care .hx-sc-features-two-columns-facing,
+.apex-page .hx-pg-service-virtual-care .hx-sc-prose-simple:nth-child(8),
+.apex-page .hx-pg-service-virtual-care .hx-sc-rows-vvja-faq,
+.apex-page .hx-pg-landing-services .hx-sc-band-tabs-folder,
+.apex-page .hx-pg-listing-stories .hx-sc-intro-simple-lede {
+  clip-path: inset(0 -100vmax);
+}
+
+.apex-page :is(.hx-pg-about-us, .hx-pg-page-about-this-design) .hx-sc-prose-simple:nth-child(4),
+.apex-page :is(.hx-pg-about-us, .hx-pg-page-about-this-design) .hx-sc-features-grid-figures,
+.apex-page :is(.hx-pg-about-us, .hx-pg-page-about-this-design) .hx-sc-prose-simple:nth-child(6),
+.apex-page .hx-pg-listing-classes .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-listing-questions .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-home .hx-sc-band-image-background-side-sheet,
+.apex-page .hx-pg-home .hx-sc-band-carousel-swatch,
+.apex-page .hx-pg-landing-get-care .hx-sc-band-image-background-side-sheet,
+.apex-page .hx-pg-landing-patients .hx-sc-band-slideshow-tide,
+.apex-page .hx-pg-landing-services .hx-sc-prose-simple-action-band {
+  clip-path: inset(0 -100vmax);
+}
+
+body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+body .apex-page .apex-main .hx-pg-landing-locations .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-top),
+body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-image-wide.hx-sc-gallery-image-wide.hx-sc-gallery-image-wide {
+  clip-path: inset(0 -100vmax);
+}
+
+body .apex-page .apex-main .hx-pg-page-quality .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars {
+  clip-path: inset(0 -100vmax);
+}
+
+body .apex-page .apex-main .hx-pg-listing-questions .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq {
+  clip-path: none;
+}
+
+/* The parts at the right must not paint over the part at their left. */
+body .apex-page .apex-main :is(.hx-pg-article-checkup, .hx-pg-article-helping-a-doctor, .hx-pg-article-questions-medicine, .hx-pg-article-reading-myapex) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+body .apex-page .apex-main :is(.hx-pg-article-checkup, .hx-pg-article-helping-a-doctor, .hx-pg-article-questions-medicine, .hx-pg-article-reading-myapex) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-more.hx-sc-links-link-more.hx-sc-links-link-more {
+  clip-path: inset(0 -100vmax 0 0);
+}
+
+body .apex-page .apex-main .hx-pg-listing-doctors .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-facts-widget-search),
+body .apex-page .apex-main .hx-pg-listing-doctors .hx-sc-facts-widget-search.hx-sc-facts-widget-search {
+  clip-path: inset(0 -100vmax);
 }

@@ -332,7 +332,6 @@ body.hx-pg-page-quality .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page :is(.hx-pg-article-checkup, .hx-pg-article-helping-a-doctor, .hx-pg-article-questions-medicine, .hx-pg-article-reading-myapex) .hx-sc-intro-simple-inset-titled,
@@ -373,7 +372,6 @@ body.hx-pg-page-quality .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page :is(.hx-pg-about-us, .hx-pg-page-about-this-design) .hx-sc-prose-simple:nth-child(4),
@@ -401,7 +399,6 @@ body.hx-pg-page-quality .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 /* Titles on the primary ground take the light ink, not the heading role. */
@@ -523,7 +520,6 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
 
   background-color: #fff;
   box-shadow: 0 0 0 100vmax #fff;
-  clip-path: inset(0 -100vmax);
 }
 
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .hero-bundle-inner {
@@ -535,7 +531,6 @@ body .apex-page .apex-main .hx-pg-page-quality .paragraphs-bundles.paragraphs-bu
 
   background-color: #e4ecf6;
   box-shadow: 0 0 0 100vmax #e4ecf6;
-  clip-path: inset(0 -100vmax);
 }
 
 body .apex-page .apex-main .hx-pg-page-quality .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures.hx-sc-features-grid-figures .pb-grid__wrapper > :nth-child(3) > .pb-simple__inner.pb-simple__inner {
@@ -615,13 +610,6 @@ body .apex-page .apex-main :is(.hx-pg-guide-billing, .hx-pg-page-medical-portal,
 
 body .apex-page .apex-main .hx-pg-listing-questions .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq {
   box-shadow: none;
-  clip-path: none;
-}
-
-/* The parts at the right must not paint over the part at their left. */
-body .apex-page .apex-main :is(.hx-pg-article-checkup, .hx-pg-article-helping-a-doctor, .hx-pg-article-questions-medicine, .hx-pg-article-reading-myapex) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
-body .apex-page .apex-main :is(.hx-pg-article-checkup, .hx-pg-article-helping-a-doctor, .hx-pg-article-questions-medicine, .hx-pg-article-reading-myapex) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-more.hx-sc-links-link-more.hx-sc-links-link-more {
-  clip-path: inset(0 -100vmax 0 0);
 }
 
 body .apex-page .apex-main .hx-pg-landing-get-care .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio {
@@ -669,7 +657,6 @@ body .apex-page .apex-main .hx-pg-listing-doctors .hx-sc-facts-widget-search.hx-
 
   background-color: #fff;
   box-shadow: 0 0 0 100vmax #fff;
-  clip-path: inset(0 -100vmax);
 }
 
 body.hx-pg-home .apex-page .apex-main .vvj-pattern--vvjt-contents.vvjt.vvjt .tab-panes.tab-panes {
