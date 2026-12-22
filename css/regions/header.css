@@ -1,29 +1,17 @@
 /* cspell:ignore brandrow useraccountmenu */
 /**
  * @file
- * APEX Healthcare: the header region (logo and site name), layout and type only.
- *
- * Source: the approved mockup, mockups/view/healthcare/v001/home.html (.brandrow).
- * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
- * Verdicts (CSS-10): SUB, Healthcare's own look; APEX has no setting for the logo
- * size or the branding gap. The fonts and the site name size are APEX settings,
- * written by mockup-to-spec.py. The mockup's emergency line and quick tasks row sit
- * above the logo; APEX's header presets (default, default-center, default-stacked)
- * only center the logo, so the three rows are laid out here as a grid. Search and
- * the appointment request are a two-link menu (fw-header-actions); APEX does not
- * style a button inside a nav, so their shapes are here and their colors in
- * css/scheme/apex_healthcare-scheme.css.
+ * APEX Healthcare: the header region, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* The header text stays 18px on a phone, as in the mockup (body: 1.125rem at every width); APEX's fluid base would make it 15px. */
   .apex-header {
     --apex-text-base: 1.125rem;
 
     font-size: 1.125rem;
   }
 
-  /* Logo 56px high, as in the mockup. */
+  /* Logo. */
   .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
     inline-size: auto;
     block-size: calc(var(--apex-px48) + var(--apex-px8));
@@ -38,7 +26,7 @@
     margin: 0;
   }
 
-  /* Three rows, as in the mockup: the emergency line; the quick tasks and account links on the right; the logo on the left with search, the appointment button and the menu button on the right. */
+  /* Three rows. */
   .apex-header__inner:has(> .hx-sc-header-block-block-header-one) {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto auto;
@@ -47,7 +35,6 @@
     padding-block: 0 calc(var(--apex-px24) - var(--apex-px2));
   }
 
-  /* The logo row sits 14px under the quick tasks, as in the mockup (.brandrow: padding-block 14px). */
   .apex-header__inner > :where(.hx-sc-site-logo, .hx-sc-menu-block-header-actions, .apex-header__utilities) {
     margin-block-start: var(--apex-px14);
   }
@@ -87,13 +74,13 @@
     grid-column: 3;
   }
 
-  /* Search and the appointment button side by side, 12px apart, as in the mockup. */
+  /* Search and the appointment button side by side. */
   .hx-sc-menu-block-header-actions .apex-menu__menubar {
     align-items: center;
     gap: var(--apex-px12);
   }
 
-  /* Search: a 46px round icon button with a 1px ring. */
+  /* Search: a round icon button. */
   .hx-sc-menu-block-header-actions .hx-header-action--search {
     justify-content: center;
     box-sizing: border-box;
@@ -104,7 +91,7 @@
     border-radius: 50%;
   }
 
-  /* Request an appointment: a 46px pill button, 22px side padding, as in the mockup (the link is a button, not a menu item). */
+  /* Request an appointment: a pill button. */
   .hx-sc-menu-block-header-actions .hx-header-action--appointment {
     align-items: center;
     box-sizing: border-box;
@@ -115,7 +102,7 @@
     font-weight: var(--apex-font-semibold);
   }
 
-  /* Quick tasks row: 16px links with no padding, 40px lines, 24px apart, as in the mockup (.tasks ul). */
+  /* Quick tasks row. */
   .hx-sc-menu-block-nav-quick-tasks {
     --apex-menu-padding-block: 0;
     --apex-menu-padding-inline: 0;
@@ -130,7 +117,6 @@
     min-block-size: calc(var(--apex-px32) + var(--apex-px8));
   }
 
-  /* Phone: the logo and name on one row, search and the appointment button on their own row under them, from the left; quick tasks from the left (mockup, max-width 47.99rem). */
   @media (max-width: 47.99rem) {
     .apex-header__inner > :where(.hx-sc-site-logo) {
       grid-column: 1 / -1;
@@ -157,7 +143,7 @@
   }
 }
 
-/* Phone: APEX's default header layout (apex_style header/layout-default.css, outside any cascade layer) gives the block after the branding margin-inline-start: auto, which pushes search and the appointment button to the right. The mockup starts that row at the left, so this override sits outside the layer to win. */
+/* Phone: outside the layer so it beats the APEX margin-inline-start: auto that pushes search and the button right. */
 @media (max-width: 47.99rem) {
   .apex-header__inner.apex-header--layout-default > section.block-system-branding-block + nav.hx-sc-menu-block-header-actions {
     margin-inline-start: 0;

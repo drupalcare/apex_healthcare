@@ -1,21 +1,14 @@
 /* cspell:ignore Colors colors unlayered */
 /**
  * @file
- * APEX Healthcare: the demo notice in the highlight region (an alert holding an accordion).
- *
- * Colors: only the highlight region's own --r-* variables (website rule CSS-98).
- * The scheme sets them from the approved mockup (scheme-regions.yml, build step B3).
- * In css/pb/ because it overrides Paragraphs Bundles' own unlayered styles
- * (website rule CSS-88); every selector names a Paragraphs Bundles class.
+ * APEX Healthcare: the demo notice in the highlight region.
  */
 
-/* The region's background runs edge to edge. */
 .apex-highlight:has(.pb-alert) {
   color: var(--r-text);
   background-color: var(--r-background);
 }
 
-/* Paragraphs Bundles colors its inner text with --pb-tx; nested bundles inherit it. */
 .apex-highlight .paragraphs-bundles {
   --pb-tx: var(--r-text);
 }
@@ -27,12 +20,11 @@
   background-color: var(--r-background);
 }
 
-/* No space above or below the 38px row (Paragraphs Bundles pads the alert box 6px). */
 .apex-highlight .paragraphs-bundles.pb-alert > .pb-ui-inner {
   padding-block: 0;
 }
 
-/* The mockup draws the notice without the alert's state icon. */
+/* The notice has no state icon. */
 .apex-highlight .paragraphs-bundles.pb-alert[data-alert-state] > .pb-ui-inner > .pb-alert--top > .pb-alert__state-icon {
   display: none;
 }
@@ -47,12 +39,11 @@
   block-size: 38px;
 }
 
-/* The notice row is 38px high, as in the mockup (.demo-note summary: height 38px); the heading adds no space. The "Info:" label is already visually hidden in the markup. */
 .apex-highlight .pb-accordion__heading {
   margin: 0;
 }
 
-/* Hover and focus change nothing but the text. */
+/* Hover and focus change only the text. */
 .apex-highlight .paragraphs-bundles.pb-accordion .pb-accordion__button:hover,
 .apex-highlight .paragraphs-bundles.pb-accordion .pb-accordion__button:focus {
   color: var(--r-heading);

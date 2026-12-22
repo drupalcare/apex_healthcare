@@ -1,11 +1,9 @@
 /**
  * @file
- * APEX Healthcare: the breadcrumb row on inner pages, layout and type only (colors: the region roles, set in the scheme file).
- * Values from the mockup's own breadcrumb rules (hatchout_eggs/mockups/sites/h/healthcare/_work, every inner page).
+ * APEX Healthcare: the breadcrumb row on inner pages, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* 16px text and 40px link rows, on the region's own ground, as in the mockup. */
   .apex-breadcrumb {
     color: var(--r-text);
     background: var(--r-background);
@@ -21,7 +19,6 @@
     min-block-size: calc(var(--apex-px32) + var(--apex-px8));
   }
 
-  /* The row is as tall as its links: no padding above or below, as in the mockup. */
   .apex-breadcrumb > .apex-container__inner {
     padding-block: 0;
   }

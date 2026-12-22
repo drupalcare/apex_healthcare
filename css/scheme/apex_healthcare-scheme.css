@@ -1,19 +1,15 @@
 /* cspell:ignore vvjt */
 /**
  * @file
- * APEX Healthcare: color declarations of the theme's own CSS (website rule CSS-87).
- *
- * The scheme's own variables are read here, except the home page section roles
- * below, which carry the mockup's own hex values as the existing --r-* roles
- * (owner order 2026-12-13). Attached last, as the apex_healthcare/scheme library.
+ * APEX Healthcare: color declarations of the theme's own CSS.
  */
 
-/* Header search: a ring in the heading color, as in the mockup. */
+/* Header search. */
 .hx-sc-menu-block-header-actions .hx-header-action--search {
   border-color: var(--r-heading);
 }
 
-/* Request an appointment: the region's button colors. */
+/* Request an appointment. */
 .hx-sc-menu-block-header-actions .hx-header-action--appointment {
   color: var(--r-button-text);
   background-color: var(--r-button-background);
@@ -24,29 +20,20 @@
   background-color: var(--r-button-background-hover);
 }
 
-/* The label span takes APEX's menu text color (var(--r-menu-text)); it follows the button's own color instead. */
 .hx-sc-menu-block-header-actions .hx-header-action--appointment .apex-menu__url-title {
   color: inherit;
 }
 
-/* The footer logo tile: the region's form background, as the mockup's tile. */
 .hx-sc-site-logo-footer .apex-branding__logo-svg {
   background-color: var(--r-form-background);
 }
 
-/* Footer brand name (css/regions/footer.css sets its size): the footer's heading color, as in the mockup. */
+/* Footer brand name. */
 .hx-sc-site-logo-footer .site-name-link {
   color: var(--r-heading);
 }
 
-/*
- * Home page content sections (css/pb/sections.css sets their layout). The mockup's
- * own roles (home.html, .apex-main and .band--tint/.band--white), set as the
- * region roles on the home page only: page ground #f9f9f9, link #1d6566, rule
- * #c9d3df, form ground #ffffff. The tinted bands (slideshow, pull quote, visiting
- * card, the emergency card) use the tint #e4ecf6; the white bands (tabs, figures,
- * library, classes, each with its heading paragraph) use #ffffff.
- */
+/* Home page content sections. */
 .hx-pg-home .apex-main {
   --r-background: #f9f9f9;
   --r-link: #1d6566;
@@ -85,7 +72,7 @@
   background-color: var(--r-background);
 }
 
-/* The one figure that missed its goal: the mockup's .fig--worse (#f9e3d7). */
+/* The one figure that missed its goal. */
 .hx-it-content-home-stats-visits-2-i3 .pb-simple__inner {
   --r-background: #f9e3d7;
 
@@ -93,7 +80,7 @@
   background-color: var(--r-background);
 }
 
-/* Cards (four ways, doctors): white, a rule in the teal (the emergency card in the accent). */
+/* Cards. */
 .hx-sc-features-grid-layout .pb-image,
 .hx-sc-features-grid-icon-cards .pb-icon__inner {
   border-color: var(--apex-scheme-secondary);
@@ -126,12 +113,11 @@
   border-color: var(--apex-scheme-secondary);
 }
 
-/* Bill band: the sheet is white (mockup .band--sheet). */
+/* Bill band. */
 .hx-sc-band-image-background-side-sheet.pb-image-background {
   background-color: var(--apex-scheme-ink-light);
 }
 
-/* Swatch carousel: the primary color for the stage and the caption bars, light ink on them. */
 .hx-sc-band-carousel-swatch.pb-carousel.pb-u-horizontal-carousel {
   --pb-pattern-stage-bg: var(--apex-scheme-primary);
 }
@@ -145,7 +131,7 @@
   color: var(--apex-scheme-ink-light);
 }
 
-/* Library tabs: outlined buttons, the chosen one in the primary color. */
+/* Library tabs. */
 .hx-sc-rows-vvjt-contents .vvjt-button.vvjt-button {
   color: var(--r-heading);
   border: 1px solid var(--r-border);
@@ -158,7 +144,7 @@
   background-color: var(--apex-scheme-primary);
 }
 
-/* Hero button: the region's button colors. */
+/* Hero button. */
 .hx-sc-hero-mist .pb-hero__action .button {
   color: var(--r-button-text);
   background-color: var(--r-button-background);
@@ -169,9 +155,7 @@
   background-color: var(--r-button-background-hover);
 }
 
-/* Shared look (round 19): VVJ accordion and tab controls. apex_form's apex-form-pb-button-revert.css gives every .button
-   inside a Paragraphs Bundles paragraph the theme's button surface (0,4,0, outside the layers), which also painted these
-   controls solid. Each rule below restores what the pattern's own stylesheet sets. */
+/* Beats the apex_form button revert, which paints VVJ accordion and tab controls solid. */
 .apex-page .paragraphs-bundles .vvj-pattern .vvja-button.vvja-button {
   color: var(--r-heading);
   background-color: transparent;
@@ -201,22 +185,18 @@
   }
 }
 
-/* A heading's own field wrapper takes the heading's color; the bridge file gives a section's text color to every div. */
 .apex-page .paragraphs-bundles.paragraphs-bundles :is(h1, h2, h3, h4) :where(.apex-field, .field, .field__item) {
   color: inherit;
 }
 
-/* Section headings take the heading role, as in the mockups; Paragraphs Bundles sets them to the text color. */
 .apex-page .apex-main .paragraphs-bundles .pb-ui-inner :where(h2, h3, h4) {
   color: var(--r-heading);
 }
 
-/* Flip card figures take the pattern's own color for its dark ground, not the page's text color. */
 .apex-page .vvj-pattern.vvj-pattern.vvjf.vvj-pattern--vvjf-figures :is(.flipbox-front, .flipbox-back, .vvj-count) {
   color: var(--vvj-stage-color);
 }
 
-/* Pattern colors of the inner pages (round 21), ported from the mockups by lead_port2.py. */
 .apex-page .apex-main .pb-icon__inner:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *),
 .apex-page .apex-main .pb-simple__inner:is(.hx-sc-features-grid-figures, .hx-sc-features-grid-figures *) {
   color: var(--r-text);
@@ -305,10 +285,7 @@ body.hx-pg-home .apex-main .pb-carousel.pb-pattern--carousel-swatch.pb-carousel.
 body.hx-pg-page-quality .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-features-grid-figures, .hx-sc-features-grid-figures *) {
   border-top-color: var(--r-heading);
 }
-/* End of the ported pattern colors. */
 
-/* Band grounds of the inner pages (round 19), generated from the mockups by lead_tones.py: the colors each band draws,
-   as the region's own roles on that section; the ground runs to both screen edges. */
 .apex-page :is(.hx-pg-about-us, .hx-pg-page-about-this-design) .hx-sc-prose-simple:nth-child(2),
 .apex-page :is(.hx-pg-about-us, .hx-pg-page-about-this-design) .hx-sc-tabs-text-top,
 .apex-page :is(.hx-pg-about-us, .hx-pg-page-about-this-design) .hx-sc-links-link-quick-links,
@@ -427,9 +404,7 @@ body.hx-pg-page-quality .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-
   clip-path: inset(0 -100vmax);
 }
 
-/* End of the generated band grounds. */
-
-/* Titles on the primary ground (closing band, picture slides) take the light ink, not the heading role. */
+/* Titles on the primary ground take the light ink, not the heading role. */
 .apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple-action-band .pb-ui-inner .pb-content__title,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-swatch .pb-carousel__slide .pb-ui-inner .pb-content__title,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band .pb-content__title > .field--name-pb-content-title,
@@ -437,7 +412,6 @@ body.hx-pg-page-quality .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-
   color: var(--apex-scheme-ink-light);
 }
 
-/* Home, the Emergency card: the primary ground, light words, the accent line on top (mockup home.html). */
 .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-grid-layout .pb-grid__wrapper > .paragraph:first-child,
 .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-grid-layout .pb-grid__wrapper > .paragraph:first-child .pb-ui-inner {
   --r-text: var(--apex-scheme-ink-light);
@@ -452,7 +426,7 @@ body.hx-pg-page-quality .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-
   color: var(--apex-scheme-ink-light);
 }
 
-/* Home, the billing band: its link is the filled button. */
+/* Home: billing band link. */
 .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-band-image-background-side-sheet .field--name-pb-content-link a {
   color: var(--r-button-text);
   background-color: var(--r-button-background);
@@ -463,13 +437,12 @@ body.hx-pg-page-quality .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-
   background-color: var(--r-button-background-hover);
 }
 
-/* Footer icons follow the footer text color. */
 .apex-page .apex-footer .pb-icon .pb-svg svg,
 .apex-page [class*="footer"] .pb-icon .pb-svg svg {
   color: var(--r-text);
 }
 
-/* Careers: the team picture stands on the roles band ground. */
+/* Careers: team picture. */
 .hx-pg-page-careers .apex-page .apex-main .node__content > .hx-sc-band-image {
   background-color: #e4ecf6;
 }
@@ -479,7 +452,6 @@ body.hx-pg-page-quality .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-
   background-color: #f9e7df;
 }
 
-/* Round 26, inner pages by their mockups */
 .apex-page .apex-main article:is(.hx-pg-page-person-profile, .hx-pg-page-daniel-okonkwo, .hx-pg-page-daniel-reyes, .hx-pg-page-ruth-adeyemi) .pb-col-right .field--name-pb-content-body p:last-child {
   background-color: color-mix(in sRGB, var(--r-link) 14%, transparent);
 }
@@ -525,7 +497,7 @@ body.hx-pg-page-quality .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-
   background: none;
 }
 
-/* Icons stand bare on the card, as the mockups draw them; layout in css/pb/sections.css. */
+/* Icons stand bare on the card. */
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-tasks.hx-sc-features-grid-tasks.hx-sc-features-grid-tasks .pb-icon__header .icon-wrapper {
   --apex-icon-ground: transparent;
 
@@ -537,7 +509,7 @@ body.hx-pg-page-quality .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-
   color: #1d6566;
 }
 
-/* Inner pages, round 33: grounds and colors of the mockups. */
+/* Inner pages. */
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero .pb-hero__action .pb-hero__button.pb-hero__button:not(:hover, :focus-visible),
 body .apex-page .apex-main .hx-pg-landing-get-care .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet .field--name-pb-content-link > a:not(:hover, :focus-visible) {
   color: var(--r-button-text);
@@ -708,7 +680,7 @@ body .apex-page .apex-main .hx-pg-listing-questions .paragraphs-bundles.paragrap
   background-color: #f9f9f9;
 }
 
-/* Log in, round 32: the panel wears the heading color, its words the page ground. */
+/* Log in. */
 body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content.apex-region--content {
   border-color: var(--r-border);
 }
@@ -745,21 +717,19 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
   color: var(--r-link);
 }
 
-/* End of log in. */
-
-/* Round 38, pages by their mockups. Library index: the topic panel title takes the heading color. */
+/* Library index: topic panel title. */
 body .apex-page .apex-main .hx-pg-listing-health-library .hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvjt .vvj-title {
   color: var(--r-heading);
 }
 
-/* Round 38b, phone. Library index: topic links sit on the panel with no white box. */
+/* Library index: topic links. */
 @media (max-width: 47.9375rem) {
   body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvjt.vvjt.vvjt .vvj-summary li a {
     background-color: transparent;
   }
 }
 
-/* Round 42b, location detail on phones: the hero caption card is white like the mockup. */
+/* The hero caption card is white. */
 @media (max-width: 47.9375rem) {
   :is(.hx-pg-page-location-detail, .hx-pg-page-apex-medical-center, .hx-pg-page-cancer-center, .hx-pg-page-heart-and-center, .hx-pg-page-urgent-care-eastfield, .hx-pg-page-urgent-care-northgate):is(.hx-pg-page-location-detail, .hx-pg-page-apex-medical-center, .hx-pg-page-cancer-center, .hx-pg-page-heart-and-center, .hx-pg-page-urgent-care-eastfield, .hx-pg-page-urgent-care-northgate) .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption .pb-hero__text-inner.pb-hero__text-inner {
     background-color: #fff;

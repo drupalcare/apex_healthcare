@@ -1,33 +1,23 @@
 /* cspell:ignore copybar */
 /**
  * @file
- * APEX Healthcare: the footer columns (headings, menus, social links), layout and type only.
- *
- * Source: the approved mockup, mockups/view/healthcare/v001/home.html.
- * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
- * Verdicts (CSS-10): SUB, Healthcare's own look; APEX has no setting for the footer
- * heading style or a menu shown as a column. The column widths are the APEX setting
- * layout__footer_3col, written by mockup-to-spec.py. Contact lines drawn with icons
- * are Paragraphs Bundles icons whose size is a field, never CSS (the icon list
- * in Paragraphs Bundles replaces them).
+ * APEX Healthcare: the footer columns, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* Footer, footer menu and copyright text stay 18px on a phone, as in the mockup (body: 1.125rem at every width); APEX's fluid base would make it 15px. */
   :where(.apex-footer, .apex-nav-footer, .apex-copyright, .apex-nav-primary) {
     --apex-text-base: 1.125rem;
 
     font-size: 1.125rem;
   }
 
-  /* Column headings: 27px (24px + 2px + 1px, no token) semibold in the body font, no space above the lines, as in the mockup. */
   :where(.hx-sc-menu-block-nav-patients, .hx-sc-menu-block-nav-about) h2 {
     margin: 0;
     font-family: inherit;
     font-size: calc(var(--apex-px24) + var(--apex-px2) + var(--apex-border-thin));
     font-weight: var(--apex-font-semibold);
   }
-  /* The footer menus: one link per line, 40px lines, the icon right before its words, as in the mockup. */
+
   :where(.hx-sc-menu-block-nav-patients, .hx-sc-menu-block-nav-about) {
     --apex-menu-padding-block: 0;
     --apex-menu-padding-inline: 0;
@@ -44,7 +34,6 @@
     text-decoration-line: underline;
   }
 
-  /* Social links: small icons beside their names, side by side from the left, as in the mockup. */
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: 0 calc(var(--apex-px24) + var(--apex-px4));
@@ -68,7 +57,6 @@
     text-decoration-line: underline;
   }
 
-  /* Footer logo: 56px high on a light tile with 8px around it and 12px corners, as in the mockup (tile color: css/scheme/apex_healthcare-scheme.css). */
   .hx-sc-site-logo-footer .apex-branding__logo-svg {
     display: inline-flex;
     padding: var(--apex-px8);
@@ -80,7 +68,6 @@
     block-size: calc(var(--apex-px48) + var(--apex-px8));
   }
 
-  /* Footer brand: the logo and the site name in one row, the name 26px body font, 14px after the tile, the list right under it, as in the mockup (name color: the scheme file). */
   .hx-sc-site-logo-footer {
     margin-block-end: 0;
   }
@@ -103,7 +90,6 @@
     text-decoration: none;
   }
 
-  /* The footer block: 48px above and 24px below the columns, 32px between them, no extra slot padding, as in the mockup (.foot: gap 32px; padding-block 48px 24px). */
   .apex-footer .apex-footer__inner {
     column-gap: var(--apex-px32);
     padding-block: var(--apex-px48) var(--apex-px24);
@@ -113,7 +99,7 @@
     padding-block: 0;
   }
 
-  /* The copyright row: 16px text (the link inherits it) and 14px above and below, as in the mockup (.copybar: padding-block 14px; font-size 1rem). */
+  /* The copyright row. */
   .apex-copyright .apex-container__inner {
     padding-block: var(--apex-px14);
   }
@@ -126,7 +112,6 @@
     font-size: inherit;
   }
 
-  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it (mockup .copybar: flex-wrap, space-between, gap 8px 32px). */
   @media (max-width: 47.99rem) {
     .hx-sc-copyright .apex-copyright-block {
       text-align: start;
