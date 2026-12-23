@@ -46,7 +46,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Healthcare: find the right care today, a doctor taking new patients, nine locations, help with bills, classes and visiting hours."}'
+      value: '{"description":"APEX Healthcare: find the right care today, a doctor taking new patients, nine locations, help with bills, classes and visiting hours.","robots":"index, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -63,9 +63,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>340 providers across nine locations, and 128 of them are taking new patients today.</p>'
@@ -118,9 +115,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>Four ways to be seen</h2>'
@@ -152,9 +146,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -171,9 +162,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>If this is a medical emergency, call 911.</p>'
@@ -211,9 +199,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>For a problem that cannot wait for your own doctor. Three clinics, open 8am to 8pm every day.</p><p><a href="/locations/urgent-care-riverside">Urgent Care Riverside</a></p>'
@@ -251,9 +236,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>See a clinician from home, 7am to 11pm every day. Usually under an hour, and $49 without insurance.</p><p><a href="/virtual-care">Virtual care</a></p>'
@@ -291,9 +273,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>For checkups, ongoing care and anything that keeps coming back. Most visits are within 48 hours.</p><p><a href="/request-an-appointment">Request an appointment</a></p>'
@@ -346,9 +325,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Worried about the cost of any of these? <a href="/financial-assistance-and-price-transparency">Read about financial assistance first</a>.</p>'
@@ -374,9 +350,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>Find a location</h2>'
@@ -408,9 +381,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_tab_section:
             -
               entity:
@@ -427,9 +397,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -446,9 +413,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -465,9 +429,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p><strong>Kingsbridge. Open 24 hours.</strong> Our largest building: inpatient care, surgery, maternity, imaging and the main visitor desk.</p><dl><dt>Address</dt><dd>1200 Riverside Parkway, Kingsbridge</dd><dt>Hours</dt><dd>Open 24 hours</dd><dt>Parking</dt><dd>Free visitor parking in the garage, levels 2 and 3</dd><dt>By bus</dt><dd>Routes 4 and 11 stop at the front doors</dd></dl>'
@@ -506,9 +467,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_healthcare:healthcare-place-medical-center-e23e30'
@@ -590,9 +548,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -609,9 +564,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -628,9 +580,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p><strong>Kingsbridge. 8am to 8pm, every day.</strong> Walk in without an appointment. X-ray and lab tests are in the same building.</p><dl><dt>Address</dt><dd>1210 Riverside Parkway, Kingsbridge</dd><dt>Hours</dt><dd>8am to 8pm, every day</dd><dt>Parking</dt><dd>Free lot beside the clinic</dd><dt>By bus</dt><dd>Route 4, Riverside stop</dd></dl>'
@@ -669,9 +618,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_healthcare:healthcare-place-riverside-dee87c'
@@ -753,9 +699,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -772,9 +715,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -791,9 +731,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p><strong>Eastfield. 8am to 6pm, Monday to Friday.</strong> Family doctors and pediatricians for all ages, with early appointments on Tuesdays.</p><dl><dt>Address</dt><dd>45 Marketplace Drive, Eastfield</dd><dt>Hours</dt><dd>8am to 6pm, Monday to Friday</dd><dt>Parking</dt><dd>Free spaces outside, two with step-free access</dd><dt>By bus</dt><dd>Route 7, Marketplace stop</dd></dl>'
@@ -832,9 +769,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_healthcare:healthcare-place-market-dceb00'
@@ -916,9 +850,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -935,9 +866,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -954,9 +882,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p><strong>Northgate. Visiting 8am to 8pm.</strong> A smaller hospital for planned surgery, rehabilitation and outpatient clinics.</p><dl><dt>Address</dt><dd>92 Foundry Road, Northgate</dd><dt>Hours</dt><dd>Visiting 8am to 8pm</dd><dt>Parking</dt><dd>Free garage, level 1 is for visitors</dd><dt>By bus</dt><dd>Route 11, Foundry Road stop</dd></dl>'
@@ -995,9 +920,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_healthcare:healthcare-place-foundry-46635f'
@@ -1079,9 +1001,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -1098,9 +1017,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -1117,9 +1033,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p><strong>Kingsbridge. 8am to 5pm, Monday to Friday.</strong> Cardiology appointments, tests and cardiac rehabilitation under one roof.</p><dl><dt>Address</dt><dd>1220 Riverside Parkway, Kingsbridge</dd><dt>Hours</dt><dd>8am to 5pm, Monday to Friday</dd><dt>Parking</dt><dd>Garage, level 4, with a covered bridge</dd><dt>By bus</dt><dd>Routes 4 and 11 stop at the front doors</dd></dl>'
@@ -1158,9 +1071,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_healthcare:healthcare-place-heart-bac70b'
@@ -1242,9 +1152,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -1261,9 +1168,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -1280,9 +1184,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p><strong>Kingsbridge. 7am to 6pm, Monday to Friday.</strong> Treatment rooms that face the garden, and a family lounge on every floor.</p><dl><dt>Address</dt><dd>1230 Riverside Parkway, Kingsbridge</dd><dt>Hours</dt><dd>7am to 6pm, Monday to Friday</dd><dt>Parking</dt><dd>Free reserved spaces on treatment days</dd><dt>By bus</dt><dd>Route 4, Cancer Center stop</dd></dl>'
@@ -1321,9 +1222,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_healthcare:healthcare-place-cancer-654eb8'
@@ -1423,9 +1321,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>Doctors taking new patients</h2>'
@@ -1457,9 +1352,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -1476,9 +1368,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><strong>Family Medicine</strong></p><p>Primary Care Kingsbridge Central. English and Twi.</p><p>Accepting new patients</p><p><a href="/find-a-doctor">See Amara Osei</a></p>'
@@ -1537,9 +1426,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><strong>Cardiology</strong></p><p>Heart and Vascular Center. English and Spanish.</p><p>Accepting new patients</p><p><a href="/find-a-doctor">See Daniel Reyes</a></p>'
@@ -1598,9 +1484,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><strong>Obstetrics and Gynecology</strong></p><p>APEX Medical Center. English and Yoruba.</p><p>Accepting new patients</p><p><a href="/find-a-doctor">See Ruth Adeyemi</a></p>'
@@ -1659,9 +1542,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><strong>Pediatrics</strong></p><p>Primary Care Eastfield. English and Igbo.</p><p>Accepting new patients</p><p><a href="/find-a-doctor">See Daniel Okonkwo</a></p>'
@@ -1735,9 +1615,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_main:
             -
               entity:
@@ -1754,9 +1631,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h3>Nobody is asked to choose between care and rent</h3><p>We publish what things cost before you book, and we accept most plans in the county.</p><h3>Applying for financial assistance takes one form.</h3><p>If you are putting off a visit because of the money, that is the thing to tell us first.</p>'
@@ -1821,9 +1695,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>What we treat</h2>'
@@ -1855,9 +1726,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_carousel_body:
             -
               entity:
@@ -1874,9 +1742,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Clinic visits, tests and a supervised rehabilitation gym.</p>'
@@ -1920,9 +1785,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A doctor who knows your history, at a neighborhood office.</p>'
@@ -1966,9 +1828,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>From the first appointment to the first week at home.</p>'
@@ -2012,9 +1871,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Specialists and therapists who plan recovery together.</p>'
@@ -2058,9 +1914,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Hips, knees and backs, with therapy in the same building.</p>'
@@ -2104,9 +1957,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Treatment, support and a family lounge on every floor.</p>'
@@ -2186,9 +2036,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>How your visits went</h2>'
@@ -2220,9 +2067,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -2239,9 +2083,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><strong>Seen within 48 hours</strong></p><p>Our goal was 90%. Booked visits with a primary care doctor.</p>'
@@ -2273,9 +2114,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><strong>Average waiting room time</strong></p><p>Our goal was 20 minutes or less at the urgent care clinics.</p>'
@@ -2307,9 +2145,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><strong>Quiet at night</strong></p><p>Our goal was 62%. Worse than planned, so overnight cleaning hours changed.</p>'
@@ -2341,9 +2176,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><strong>Bills that matched the estimate</strong></p><p>Our goal was 95%. The estimate is the one sent before the visit.</p>'
@@ -2390,9 +2222,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Sample figures for one year, from invented patient surveys.</p>'
@@ -2418,9 +2247,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -2437,9 +2263,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2>Inside our buildings</h2>'
@@ -2465,9 +2288,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_section:
                     -
                       entity:
@@ -2484,9 +2304,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_slideshow_body:
                             -
                               entity:
@@ -2503,9 +2320,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>A nurse sits down with you before you go home.</p>'
@@ -2543,9 +2357,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_slideshow_body:
                             -
                               entity:
@@ -2562,9 +2373,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Books and blocks while you wait at Primary Care Eastfield.</p>'
@@ -2602,9 +2410,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_slideshow_body:
                             -
                               entity:
@@ -2621,9 +2426,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Every treatment room faces the trees.</p>'
@@ -2661,9 +2463,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_slideshow_body:
                             -
                               entity:
@@ -2680,9 +2479,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Stay dry from garage level 4 to the Heart and Vascular Center.</p>'
@@ -2742,9 +2538,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>The nurse sat down before she said anything. She explained each step twice, once for me and once for my daughter, and nobody looked at the clock.</p><p>When I called back the next day with a question, she remembered it.</p>'
@@ -2830,9 +2623,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -2849,9 +2639,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2>From our health library</h2>'
@@ -2883,9 +2670,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_views:
                     -
                       target_id: fw_links_library
@@ -2913,9 +2697,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2>Classes and groups</h2>'
@@ -2947,9 +2728,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_accordion_section:
                     -
                       entity:
@@ -2966,9 +2744,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_accordion_body:
                             -
                               entity:
@@ -2985,9 +2760,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Four Tuesdays from January 12, 2027, 6pm, at APEX Medical Center. $40 for a couple.</p>'
@@ -3016,9 +2788,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_accordion_body:
                             -
                               entity:
@@ -3035,9 +2804,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Wednesday, January 20, 2027, 10am, at Primary Care Eastfield. Free.</p>'
@@ -3066,9 +2832,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_accordion_body:
                             -
                               entity:
@@ -3085,9 +2848,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Every other Thursday from January 21, 2027, 7pm, online. Free.</p>'
@@ -3116,9 +2876,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_accordion_body:
                             -
                               entity:
@@ -3135,9 +2892,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Saturday, February 6, 2027, 9am, at North Hospital. $15, and children over 12 are welcome.</p>'
@@ -3166,9 +2920,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_accordion_body:
                             -
                               entity:
@@ -3185,9 +2936,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Tuesday, February 16, 2027, 10am, at Primary Care Eastfield. Free, babies welcome.</p>'
@@ -3216,9 +2964,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_accordion_body:
                             -
                               entity:
@@ -3235,9 +2980,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Last Thursday of each month, from February 25, 2027, 6pm, online. Free.</p>'
@@ -3332,9 +3074,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_card_left:
             -
               entity:
@@ -3351,9 +3090,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link_new_tab:
                     -
                       value: false
@@ -3379,9 +3115,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h3>8am to 8pm, two visitors at a time</h3><p>One support person may stay overnight. Parking in the garage is free for visitors.</p><h3>Respiratory virus season, December 1 to March 31</h3><p>Masks are not required at the moment. If that changes we will say so here and at every entrance.</p><p><a href="/patients-and-visitors">Plan your visit</a></p>'
