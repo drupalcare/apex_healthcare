@@ -1,0 +1,298 @@
+/* cspell:ignore vvjt */
+/**
+ * @file
+ * APEX Healthcare: The home page.
+ */
+
+.hx-pg-home .apex-page {
+  --apex-h2-font-size: clamp(1.75rem, 1.471rem + 1.143vw, 2.5rem);
+}
+
+/* Section headings take the heading color, beating the Paragraphs Bundles inherit rule. */
+.hx-pg-home .paragraphs-bundles .pb-ui-inner h2 {
+  color: var(--r-heading);
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:has(h2) {
+  padding-block: clamp(80px, 10vw, 144px) var(--apex-px24);
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-hero-mist + .hx-sc-prose-simple:has(h2) {
+  padding-block-start: clamp(40px, 5vw, 72px);
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-tide) {
+  padding-block: 0;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-tide) h2 {
+  position: absolute;
+  overflow: hidden;
+  margin: -1px;
+  padding: 0;
+  white-space: nowrap;
+  inline-size: 1px;
+  block-size: 1px;
+  clip-path: inset(50%);
+}
+
+/* Page intro. */
+.hx-pg-home .paragraphs-bundles.pb-sl.hx-sc-features-grid-figures,
+.hx-pg-home .paragraphs-bundles.pb-sl.hx-sc-features-grid-icon-cards,
+.hx-pg-home .paragraphs-bundles.pb-sl.hx-sc-features-grid-layout,
+.hx-pg-home .paragraphs-bundles.pb-sl.hx-sc-tabs-text-side {
+  padding-block: 0;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:not(:has(h2)) p {
+  margin-block: 0;
+}
+/* Home: "Find a location" tabs. The long chains beat the unlayered Paragraphs Bundles and apex_patterns tab rules. */
+@media (min-width: 62rem) {
+  .hx-pg-home .paragraphs-bundles.pb-sl.pb-sl-tabs.hx-sc-tabs-text-side.pb-sl-tabs--text.pb-sl-tabs--vertical.pb-sl-tabs--text.pb-sl-tabs--vertical .pb-tabs__tabset.pb-u-vertical-tabs.pb__992 {
+    gap: 0;
+  }
+
+  .hx-pg-home .paragraphs-bundles.pb-sl.pb-sl-tabs.hx-sc-tabs-text-side.pb-sl-tabs--text.pb-sl-tabs--vertical .pb-tabs__tabset.pb-u-vertical-tabs.pb__992 > .pb-tabs__tablist {
+    flex: 0 0 30%;
+    inline-size: 30%;
+    max-inline-size: 30%;
+    padding: 0;
+    gap: 0;
+  }
+}
+
+/* Home: "Find a location" tabs. The long chains beat the unlayered Paragraphs Bundles and apex_patterns tab rules. */
+.hx-pg-home .paragraphs-bundles.pb-sl.pb-sl-tabs.hx-sc-tabs-text-side .pb-tabs__panels .pb-tabs__panel {
+  padding: 0;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel .pb-two-columns {
+  column-gap: 40px;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel .pb-col-left .apex-field--text-formatted > p {
+  margin: 0;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel .pb-col-left dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 20px 0 0;
+  column-gap: 11px;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel .pb-col-left dt {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel .pb-col-left dd {
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel .pb-col-left dt:nth-of-type(even),
+.hx-pg-home .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel .pb-col-left dd:nth-of-type(even) {
+  grid-column: 2;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel .pb-col-left dt:nth-of-type(odd),
+.hx-pg-home .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel .pb-col-left dd:nth-of-type(odd) {
+  grid-column: 1;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel .pb-col-left dt:nth-of-type(-n + 2) {
+  grid-row: 1;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel .pb-col-left dd:nth-of-type(-n + 2) {
+  grid-row: 2;
+  margin-block-end: 11px;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel .pb-col-left dt:nth-of-type(n + 3) {
+  grid-row: 3;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel .pb-col-left dd:nth-of-type(n + 3) {
+  grid-row: 4;
+}
+
+@media (max-width: 61.99rem) {
+  .hx-pg-home main {
+    --apex-text-base: 1.125rem;
+    --apex-text-xl: 1.5rem;
+
+    font-size: var(--apex-text-base);
+  }
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-home .paragraphs-bundles.hx-sc-hero-mist.pb-hero--h700 .pb-svg--art svg {
+    inline-size: 100%;
+    block-size: 700px;
+  }
+}
+
+/* Home: pair band. */
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns {
+  padding-block: 72px;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns .pb-two-columns {
+  column-gap: 40px;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns .pb-layout-col__content {
+  gap: 24px;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns .pb-layout-col__content > .paragraphs-bundles.pb-sl {
+  padding-block: 0;
+}
+
+/* Beats the h3 size and the 0,3,0 padding Paragraphs Bundles gives the accordion button. */
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns .pb-accordion .pb-accordion__heading {
+  margin-block-end: 6.3px;
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns .pb-accordion .pb-accordion__button {
+  font-size: 1.125rem;
+  line-height: 1.55;
+  padding-block: 0;
+  padding-inline: 16px;
+  min-block-size: 48px;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns .pb-accordion .pb-accordion__pane p {
+  margin-block: 0;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns .vvj-pattern.vvjt.vvj-pattern--vvjt-contents {
+  padding: 0;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns .vvj-pattern.vvjt.vvj-pattern--vvjt-contents .tab-buttons {
+  flex-direction: row;
+  flex-wrap: wrap;
+  inline-size: 100%;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns .vvj-pattern.vvjt.vvj-pattern--vvjt-contents .tab-panes {
+  padding: 36px;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns .pb-accordion .pb-grid__expand-button {
+  display: none;
+}
+
+/* Beats the 360px cap that vvjt-vertical.css sets on the buttons (0,5,0). */
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns .vvjt.vertical.max-w .vvjt-inner .tab-buttons {
+  max-inline-size: none;
+  flex: 0 1 auto;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns .vvjt .tab-buttons .button {
+  padding-block: 8px;
+  padding-inline: 22px;
+  font-size: 1rem;
+}
+
+/* The views tab panes carry text only, so the image the view prints is hidden. */
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns .vvjt .vvjt-pane-inner .vvj-media {
+  display: none;
+}
+
+/* Home: gallery and patient quote pair; the heading is for screen readers only. */
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns:has(.pb-pattern--slideshow-tide) .pb-two-columns {
+  align-items: center;
+  column-gap: clamp(32px, 5vw, 72px);
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns:has(.pb-pattern--slideshow-tide) .pb-col-left .pb-layout-col__content {
+  gap: 0;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns:has(.pb-pattern--slideshow-tide) .pb-col-left .pb-layout-col__content > .paragraph:first-child {
+  position: absolute;
+  overflow: hidden;
+  margin: -1px;
+  white-space: nowrap;
+  inline-size: 1px;
+  block-size: 1px;
+  clip-path: inset(50%);
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns:has(.pb-pattern--slideshow-tide) .pb-pattern--slideshow-tide > .pb-ui-inner {
+  padding: 0;
+}
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures .pb-content__full > .field--name-pb-content-body > p,
+.apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures .pb-content__full > .field--name-pb-content-body > p > strong,
+.apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards h3.pb-content__title > .field--name-pb-content-title {
+  line-height: 1.55;
+}
+
+/* Home: the billing band inside the page gutter, its link as a button. */
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-band-image-background-side-sheet {
+  inline-size: auto;
+  margin-inline: clamp(16px, 3.4vw, 48px);
+}
+
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-band-image-background-side-sheet .field--name-pb-content-link a {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 22px;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: 700;
+  min-block-size: 46px;
+}
+
+.hx-pg-home .apex-main .paragraphs-bundles .vvj-text > :is(.vvj-kicker, .vvj-title) {
+  display: block;
+}
+/* Patients: the opening words and slides keep the page margins. */
+@media (min-width: 62rem) {
+  /* Questions: two equal columns. */
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-mist.pb-hero--h700.pb-hero--h700 .pb-svg--art,
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-mist.pb-hero--h700.pb-hero--h700 .pb-svg--art svg:not(svg svg) {
+    block-size: 540px;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__tablist {
+    align-content: space-between;
+    align-self: stretch;
+    block-size: 100%;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet {
+    padding-block: 24px;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  .hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns .vvj-tabs.vvj-tabs {
+    margin-block: 0;
+  }
+
+  .hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns .vvj-pattern.vvjt.vvj-pattern--vvjt-contents .tab-panes {
+    padding: 20px;
+  }
+
+  /* Home: "four ways" cards 2 to 4. */
+  .hx-pg-home .hx-sc-features-grid-layout .pb-grid__wrapper > .paragraphs-bundles:not(:first-child) .pb-image__desc p {
+    margin-block: 0;
+    line-height: 1.55;
+  }
+
+  .hx-pg-home .hx-sc-features-grid-layout .pb-grid__wrapper > .paragraphs-bundles:not(:first-child) .pb-image__desc p + p {
+    margin-block-start: 14px;
+  }
+}

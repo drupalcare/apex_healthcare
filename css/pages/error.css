@@ -1,0 +1,58 @@
+/* cspell:ignore vvjt */
+/**
+ * @file
+ * APEX Healthcare: Error pages (403, 404).
+ */
+
+/* An empty label field prints an empty pill. */
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
+    padding-block-start: 8rem;
+  }
+}
+
+/* Class dates: one tile for each day. */
+body .apex-page .apex-main .hx-pg-error-page .node__content,
+body .apex-page .apex-main .hx-pg-error-page.node__content {
+  display: grid;
+  margin: 48px max(16px, 3vw) 60px;
+  border: 1px solid var(--r-border);
+}
+
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro,
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
+  align-content: center;
+  margin: 0;
+  padding: clamp(24px, 3.6vw, 52px);
+}
+
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro::before {
+  content: none;
+}
+
+:is(body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro, body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links) :is(.pb-ui-inner, .pb-content__full, h1, p) {
+  margin: 0;
+  padding: 0;
+  text-align: start;
+}
+
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro p {
+  margin-block-start: 16px;
+}
+
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links .pb-content__full.pb-content__full {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-error-page .node__content,
+  body .apex-page .apex-main .hx-pg-error-page.node__content {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    min-block-size: 530px;
+  }
+}
+
+/* Patients: the opening words and slides keep the page margins. */
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+  border-radius: 0;
+}

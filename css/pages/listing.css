@@ -1,0 +1,458 @@
+/* cspell:ignore vvjt */
+/**
+ * @file
+ * APEX Healthcare: Listing pages: a list of records.
+ */
+
+/* PB Content result: title left, excerpt right. */
+.hx-pg-listing-questions .hx-sc-rows-vvja-faq .vvja-button.vvja-button {
+  display: flex;
+  align-items: center;
+  min-height: 0;
+  padding: 0.5rem 1.375rem;
+}
+
+.hx-pg-listing-questions .hx-sc-rows-vvja-faq .vvja-button .vvj-title {
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+
+.hx-pg-listing-questions .hx-sc-rows-vvja-faq .vvja-button .vvj-num {
+  font-size: 1rem;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-listing-questions .node__content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    column-gap: 4.5rem;
+  }
+
+  .hx-pg-listing-questions .node__content > :not(.hx-sc-rows-vvja-faq) {
+    grid-column: 1 / -1;
+  }
+}
+
+/* PB Content result: title left, excerpt right. */
+.hx-pg-listing-questions .hx-sc-rows-vvja-faq .vvja {
+  position: relative;
+  padding: 0;
+}
+
+.hx-pg-listing-questions .hx-sc-rows-vvja-faq .global-toggle {
+  position: absolute;
+  inset-block-start: -3rem;
+  inset-inline-end: 0;
+}
+
+.hx-pg-listing-questions .hx-sc-rows-vvja-faq h2.pb-content__title {
+  margin-block: 0 0.5rem;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.hx-pg-listing-questions .hx-sc-intro-simple-lede {
+  margin-block-end: 4rem;
+}
+
+.hx-pg-listing-questions .hx-sc-rows-vvja-faq + .hx-sc-rows-vvja-faq {
+  margin-block-start: 3.5rem;
+}
+
+.hx-pg-listing-questions .hx-sc-rows-vvja-faq + .hx-sc-prose-simple-action-band {
+  margin-block-start: 4rem;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-listing-questions .node__content {
+    row-gap: 3.5rem;
+  }
+
+  .hx-pg-listing-questions .hx-sc-intro-simple-lede {
+    margin-block-end: 1rem;
+  }
+
+  .hx-pg-listing-questions .hx-sc-rows-vvja-faq + .hx-sc-rows-vvja-faq {
+    margin-block-start: 0;
+  }
+
+  .hx-pg-listing-questions .hx-sc-rows-vvja-faq + .hx-sc-prose-simple-action-band {
+    margin-block-start: 4.5rem;
+  }
+}
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-listing-health-library .paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette {
+  padding-block-end: 8.5rem;
+}
+
+.apex-page .hx-pg-listing-doctors .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
+  padding-block-end: 10rem;
+}
+
+.apex-page .hx-pg-listing-health-library .paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette {
+  padding-block-start: 6rem;
+}
+
+.apex-page .hx-pg-listing-health-library .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
+  padding-block-start: 8.5rem;
+}
+
+.apex-page .hx-pg-listing-health-library.hx-pg-listing-health-library .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > h2 {
+  font-size: clamp(1.75rem, 1.4714rem + 1.14vw, 2.5rem);
+  line-height: 1;
+}
+/* News list: the heading keeps off the page edge on small screens. */
+@media (max-width: 61.99rem) {
+  .apex-page .apex-main .hx-pg-listing-news .hx-sc-rows-views-changelog.hx-sc-rows-views-changelog .pb-content__full > .pb-content__title {
+    padding-inline: var(--apex-region-padding-inline, 16px);
+  }
+}
+
+/* Doctor directory: the search heading sits right above its field. */
+.apex-page .apex-main .hx-pg-listing-doctors .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
+  padding-block-end: 0.5rem;
+}
+
+.apex-page .apex-main .hx-pg-listing-doctors .paragraphs-bundles.hx-sc-facts-widget-search.hx-sc-facts-widget-search {
+  padding-block-start: 0.5rem;
+}
+
+/* Short facts on a card: a small chip. */
+body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvjt.vvjt.vvjt .vvj-summary ul {
+  display: grid;
+  gap: 16px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvjt.vvjt.vvjt .vvj-summary li {
+  margin: 0;
+  padding: 0;
+}
+
+body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvjt.vvjt.vvjt .vvj-summary li a {
+  display: block;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents {
+  padding-block: 72px;
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvjt.vvjt.vvjt .vvj-summary ul {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-doctors .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-sticky-aside .pb-two-columns.pb-two-columns {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 16px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-doctors .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-sticky-aside .pb-col-right .pb-layout-col__content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+
+/* Patient questions: the four lists share one white ground. */
+body .apex-page .apex-main .hx-pg-listing-questions.node__content,
+body .apex-page .apex-main .hx-pg-listing-questions .node__content {
+  background-color: var(--apex-scheme-ink-light);
+}
+
+/* Waiting times. */
+body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-centered.hx-sc-hero-centered.hx-sc-hero-centered {
+  padding: 48px max(16px, 3vw) 40px;
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-centered.hx-sc-hero-centered :is(.hero-bundle-inner, .pb-hero__text-wrapper, .pb-svg--art) {
+    block-size: 500px;
+    min-block-size: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-centered.hx-sc-hero-centered .pb-svg--art {
+    position: relative;
+    display: block;
+    overflow: hidden;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-centered.hx-sc-hero-centered .pb-svg--art svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline: 0;
+    inline-size: 100%;
+    block-size: auto;
+    translate: 0 -50%;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-centered.hx-sc-hero-centered .pb-hero__text-wrapper {
+    align-content: flex-start;
+    align-items: flex-start;
+    justify-content: center;
+  }
+}
+
+/* Waiting times. */
+body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-centered.hx-sc-hero-centered .pb-hero__text-inner.pb-hero__text-inner {
+  inset-block: 0 auto;
+  margin-block: 0;
+  padding-block: 32px 0;
+  transform: translate(-50%, 0);
+}
+
+body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-centered.hx-sc-hero-centered .field--name-pb-content-body p {
+  margin-block: 0;
+}
+
+/* Class dates: one tile for each day. */
+body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns ol > li {
+  margin: 0;
+  padding: 12px 8px;
+  text-align: center;
+  border: 1px solid var(--r-border);
+}
+
+body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns ol > li::marker {
+  content: none;
+}
+
+body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns ol > li > strong {
+  display: block;
+  font-size: 1.75rem;
+  line-height: 1.3;
+}
+
+body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns p {
+  margin-block: 0;
+  font-weight: 600;
+}
+/* Patients: the opening words and slides keep the page margins. */
+@media (max-width: 61.99rem) {
+  :is(body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption, body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-centered.hx-sc-hero-centered.hx-sc-hero-centered) :is(.hero-bundle-inner, .pb-ui-row:has(> .pb-svg--art), .pb-hero__text-wrapper) {
+    overflow: visible;
+    block-size: auto;
+    min-block-size: 0;
+    max-block-size: none;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-doctors .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-svg--art {
+    aspect-ratio: 3 / 2;
+  }
+
+  :is(body .apex-page .apex-main .hx-pg-listing-doctors .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel, body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption) .pb-svg--art svg:not(svg svg) {
+    inline-size: auto;
+    block-size: 100%;
+  }
+
+  :is(body .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog, body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents, body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline) > .pb-ui-inner.pb-ui-inner {
+    padding-inline: max(16px, 3vw);
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-centered.hx-sc-hero-centered .hero-bundle-inner {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 24px;
+    block-size: auto;
+    min-block-size: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-centered.hx-sc-hero-centered :is(.hero-bundle-inner > .pb-ui-row, .pb-hero__text-inner.pb-hero__text-inner) {
+    position: static;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+    margin: 0;
+    padding: 0;
+    transform: none;
+  }
+}
+
+/* Patients: the opening words and slides keep the page margins. */
+body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-centered.hx-sc-hero-centered .pb-ui-row:has(> .pb-svg--art) {
+  inline-size: 100%;
+  margin-inline: 0;
+  inset-inline: auto;
+  transform: none;
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-listing-classes .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns.pb-two-columns {
+    column-gap: 72px;
+  }
+
+  /* Questions: two equal columns. */
+  body .apex-page .apex-main .hx-pg-listing-questions .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq:nth-child(even) .pb-content__full.pb-content__full > * {
+    inline-size: auto;
+    margin-inline-end: 0;
+    padding-inline-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-questions .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq:nth-child(odd) .pb-content__full.pb-content__full > * {
+    inline-size: auto;
+    margin-inline-start: 0;
+    padding-inline-start: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog .pb-content__full.pb-content__full {
+    grid-template-columns: 252px minmax(0, 1fr);
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-doctors .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel :is(.hero-bundle-inner, .pb-hero__text-wrapper, .pb-svg--art) {
+    block-size: 500px;
+    min-block-size: 0;
+  }
+}
+
+/* Patients: the opening words and slides keep the page margins. */
+body .apex-page .apex-main .hx-pg-listing-doctors .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-svg--art {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  inline-size: 100%;
+  max-inline-size: none;
+  border-radius: 0;
+}
+
+body .apex-page .apex-main .hx-pg-listing-doctors .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-svg--art svg:not(svg svg) {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 50%;
+  inline-size: 100%;
+  max-inline-size: none;
+  block-size: auto;
+  max-block-size: none;
+  translate: -50% -50%;
+}
+
+body .apex-page .apex-main .hx-pg-listing-questions .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band {
+  margin-block-start: -72px;
+  padding-block-start: 36px;
+}
+
+body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvjt.vvjt.vvjt .vvj-summary.vvj-summary {
+  max-inline-size: none;
+}
+
+body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvjt.vvjt.vvjt .vvj-summary > p {
+  max-inline-size: 507px;
+}
+
+body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette {
+  padding-block-start: 2rem;
+  padding-block-end: 7.5rem;
+}
+
+.apex-page .apex-main .hx-pg-listing-health-library .hx-sc-rows-vvjt-contents .vvjt-pane .vvj-link:empty {
+  display: none;
+}
+
+.apex-page .apex-main .hx-pg-listing-health-library .hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvjt-pane .vvj-summary {
+  margin-block-end: 0;
+}
+
+.apex-page .apex-main .hx-pg-listing-health-library .hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .pb-content__title {
+  margin-block-end: 0.5rem;
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-u-image-full > .pb-svg--art {
+    block-size: 257px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__action.pb-hero__action {
+    margin-block-start: 24px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-sl-widget .apex-wg-search__title.apex-wg-search__title {
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-sl-widget .apex-wg-search__label.apex-wg-search__label {
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-sl-widget {
+    padding-block-end: 24px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents {
+    padding-block: 40px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvjt.vvjt.vvjt .tab-buttons .vvjt-button.vvjt-button {
+    font-size: 1rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvjt.vvjt.vvjt .vvj-summary ul {
+    gap: 4px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvjt.vvjt.vvjt .vvj-summary li a {
+    display: inline-block;
+    padding: 6px 0;
+    border-radius: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row:not(:first-child) .views-field-apex-summary {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 5;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .view-content {
+    gap: 19.5px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row {
+    padding-block: 19.5px;
+    row-gap: 6.5px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row:not(:first-child) .views-field-apex-featured-image {
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row .views-field-title {
+    font-size: 0.98rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette {
+    padding-block-end: 72px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvjt.vvjt.vvjt .tab-buttons .vvjt-button.vvjt-button {
+    block-size: 46px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-health-library .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvj-tabs.vvj-tabs.vvj-tabs {
+    margin-block-end: 0;
+  }
+}
+
+/* Full-width bands bleed sideways through a clip, not a layout wrapper. */
+body .apex-page .apex-main .hx-pg-listing-questions .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq {
+  clip-path: none;
+}
+
+/* The parts at the right must not paint over the part at their left. */
+body .apex-page .apex-main .hx-pg-listing-doctors .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-facts-widget-search),
+body .apex-page .apex-main .hx-pg-listing-doctors .hx-sc-facts-widget-search.hx-sc-facts-widget-search {
+  clip-path: inset(0 -100vmax);
+}

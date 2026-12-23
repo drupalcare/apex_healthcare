@@ -1,0 +1,114 @@
+/* cspell:ignore vvjt */
+/**
+ * @file
+ * APEX Healthcare: Contact pages.
+ */
+
+/* PB Content result: title left, excerpt right. */
+@media (min-width: 62rem) {
+  .hx-pg-contact-us .node__content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    column-gap: clamp(2rem, 5vw, 4.5rem);
+    row-gap: 2rem;
+  }
+
+  /* The page class is repeated to beat the pb-content body rule that zeroes the padding. */
+  .hx-pg-contact-us.hx-pg-contact-us.hx-pg-contact-us .node__content {
+    padding-inline: clamp(16px, 3vw, 48px);
+    padding-block-end: clamp(40px, 5vw, 72px);
+  }
+
+  .hx-pg-contact-us .node__content > .paragraphs-bundles.hx-sc-prose-simple dl {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    margin: 0;
+  }
+
+  .hx-pg-contact-us .node__content > .paragraphs-bundles.hx-sc-prose-simple :is(dt, dd) {
+    margin: 0;
+    padding-block: 0.5rem;
+  }
+
+  .hx-pg-contact-us .node__content > .paragraphs-bundles.hx-sc-prose-simple dt {
+    padding-inline-end: 1.5rem;
+  }
+
+  .hx-pg-contact-us .node__content > .paragraphs-bundles.hx-sc-band-image .pb-svg--art svg {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .hx-pg-contact-us.hx-pg-contact-us .node__content > .paragraphs-bundles.hx-sc-prose-simple .pb-content__full {
+    display: block;
+  }
+
+  .hx-pg-contact-us .paragraphs-bundles.pb-sl-form > .pb-ui-inner {
+    padding: 2rem;
+  }
+
+  .hx-pg-contact-us.hx-pg-contact-us.hx-pg-contact-us .node__content > .paragraphs-bundles:not(.pb-sl-text) .pb-content__full {
+    padding-inline: 0;
+  }
+
+  .hx-pg-contact-us .node__content > * {
+    grid-column: 1 / -1;
+  }
+
+  .hx-pg-contact-us .node__content > .pb-sl-text--lede {
+    margin-inline: calc(-1 * clamp(16px, 3vw, 48px));
+  }
+
+  .hx-pg-contact-us .node__content > .paragraphs-bundles.hx-sc-prose-simple {
+    grid-row: 2;
+    grid-column: 1;
+    margin-block-start: clamp(40px, 5vw, 72px);
+  }
+
+  .hx-pg-contact-us .node__content > .paragraphs-bundles.hx-sc-band-image {
+    grid-row: 3;
+    grid-column: 1;
+  }
+
+  .hx-pg-contact-us .node__content > .paragraphs-bundles.pb-sl-form {
+    grid-row: 2 / span 2;
+    grid-column: 2;
+    margin-block-start: clamp(40px, 5vw, 72px);
+    padding-block: 0;
+  }
+
+  .apex-page .hx-pg-contact-us .paragraphs-bundles.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel {
+    padding-block-end: 8.5rem;
+  }
+}
+
+/* Contact and directions: the label and its answer on one ruled row. */
+body .apex-page .apex-main .hx-pg-contact-us .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-image.hx-sc-band-image .pb-image__wrapper {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  inline-size: 100%;
+  aspect-ratio: 640 / 438;
+  border-radius: 20px;
+}
+
+body .apex-page .apex-main .hx-pg-contact-us .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-image.hx-sc-band-image .pb-image__wrapper svg:not(svg svg) {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 50%;
+  inline-size: 100%;
+  max-inline-size: none;
+  block-size: auto;
+  max-block-size: none;
+  translate: -50% -50%;
+}
+
+body .apex-page .apex-main .hx-pg-contact-us .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-image.hx-sc-band-image .pb-image__wrapper .pb-svg {
+  position: static;
+}
+
+body .apex-page .apex-main .hx-pg-contact-us .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-image.hx-sc-band-image .pb-image__wrapper svg {
+  inset-block-start: 0;
+  translate: -50% 0;
+}

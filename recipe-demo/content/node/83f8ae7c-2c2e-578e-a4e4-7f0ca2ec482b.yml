@@ -2244,7 +2244,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p><strong>Seen within 48 hours</strong></p><p>Our goal was 90. Booked visits with a primary care doctor.</p>'
+                      value: '<p><strong>Seen within 48 hours</strong></p><p>Our goal was 90%. Booked visits with a primary care doctor.</p>'
                       format: fw_basic
                   pb_content_title:
                     -
@@ -2312,7 +2312,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p><strong>Quiet at night</strong></p><p>Our goal was 62. Worse than planned, so overnight cleaning hours changed.</p>'
+                      value: '<p><strong>Quiet at night</strong></p><p>Our goal was 62%. Worse than planned, so overnight cleaning hours changed.</p>'
                       format: fw_basic
                   pb_content_title:
                     -
@@ -2346,7 +2346,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p><strong>Bills that matched the estimate</strong></p><p>Our goal was 95. The estimate is the one sent before the visit.</p>'
+                      value: '<p><strong>Bills that matched the estimate</strong></p><p>Our goal was 95%. The estimate is the one sent before the visit.</p>'
                       format: fw_basic
                   pb_content_title:
                     -

@@ -1,0 +1,187 @@
+/* cspell:ignore vvjt */
+/**
+ * @file
+ * APEX Healthcare: Landing pages: one topic, sector or campaign each.
+ */
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-landing-get-care .paragraphs-bundles.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder,
+.apex-page .hx-pg-landing-services .paragraphs-bundles.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder {
+  padding-block-start: 1rem;
+}
+
+.apex-page .hx-pg-landing-patients .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing {
+  padding-block-start: 4.5rem;
+}
+
+.apex-page .hx-pg-landing-locations .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top {
+  padding-block-start: 5.5rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-landing-patients .paragraphs-bundles.hx-sc-features-grid-tasks.hx-sc-features-grid-tasks.hx-sc-features-grid-tasks {
+    padding-block-end: 6rem;
+  }
+
+  .apex-page .hx-pg-landing-locations .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top {
+    padding-block-end: 6.5rem;
+  }
+
+  .apex-page .hx-pg-landing-patients .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing {
+    padding-block-start: 5.5rem;
+  }
+
+  .apex-page .hx-pg-landing-locations .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
+  .apex-page .hx-pg-landing-patients .paragraphs-bundles.hx-sc-prose-simple-lead.hx-sc-prose-simple-lead.hx-sc-prose-simple-lead {
+    padding-block-start: 8.5rem;
+  }
+}
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-landing-patients.hx-pg-landing-patients .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links .pb-link-section.paragraph--type--link-section-bundle > .field--name-pb-content-link-section-url > a {
+  font-size: clamp(1rem, 1.1714rem - 0.19vw, 1.125rem);
+}
+
+.apex-page .hx-pg-landing-patients.hx-pg-landing-patients .paragraphs-bundles.hx-sc-prose-simple-lead.hx-sc-prose-simple-lead .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-size: clamp(1.2144rem, 1.147rem + 0.276vw, 1.3958rem);
+}
+
+.apex-page .hx-pg-landing-patients.hx-pg-landing-patients .paragraphs-bundles.hx-sc-prose-simple-lead.hx-sc-prose-simple-lead h1.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(1.8431rem, 1.6409rem + 0.829vw, 2.3875rem);
+}
+/* Careers: the roles list and the team picture share one blue band. */
+@media (min-width: 62rem) {
+  .hx-pg-landing-patients .apex-page .apex-main :is(.node__content, article):has(> [class*="hx-sc-"]) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 0;
+  }
+
+  .hx-pg-landing-patients .apex-page .apex-main :is(.node__content, article):has(> [class*="hx-sc-"]) > * {
+    grid-column: 1 / -1;
+    min-inline-size: 0;
+  }
+
+  .hx-pg-landing-patients .apex-page .apex-main :is(.node__content, article):has(> [class*="hx-sc-"]) > :nth-child(1) {
+    position: relative;
+    z-index: 1;
+    grid-row: 1;
+    grid-column: 1;
+  }
+
+  .hx-pg-landing-patients .apex-page .apex-main :is(.node__content, article):has(> [class*="hx-sc-"]) > :nth-child(2) {
+    grid-row: 1;
+    grid-column: 2;
+    padding-block-start: 72px;
+  }
+}
+
+/* Patients and visitors: a plain first paragraph. */
+.hx-pg-landing-patients .apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple-lead p::first-letter {
+  /* stylelint-disable-next-line property-disallowed-list -- undoes a float set by Paragraphs Bundles */
+  float: none;
+  margin: 0;
+  padding: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+/* Waiting times. */
+body .apex-page .apex-main .hx-pg-landing-get-care .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet {
+  overflow: hidden;
+  inline-size: auto;
+  margin: 72px max(16px, 3vw) 24px;
+  padding-block: 0;
+  border-radius: 20px;
+}
+
+body .apex-page .apex-main .hx-pg-landing-get-care .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet .field--name-pb-content-link > a {
+  display: inline-block;
+  padding: 10px 24px;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-landing-get-care .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet > .pb-svg--background {
+    position: absolute;
+    inset-block: 0;
+    inset-inline: 0 40%;
+    overflow: hidden;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-get-care .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet > .pb-svg--background svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 50%;
+    inline-size: auto;
+    min-inline-size: 100%;
+    max-inline-size: none;
+    block-size: 100%;
+    translate: -50% 0;
+  }
+}
+
+/* Class dates: one tile for each day. */
+body .apex-page .apex-main .hx-pg-landing-locations .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-top) {
+  margin: 0;
+  padding-block: 72px 0;
+}
+
+body .apex-page .apex-main .hx-pg-landing-locations .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top {
+  padding-block: 48px 72px;
+}
+
+body .apex-page .apex-main .hx-pg-landing-locations .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-callout-alert-bulletin.hx-sc-callout-alert-bulletin.hx-sc-callout-alert-bulletin {
+  padding-inline: max(16px, 3vw);
+}
+/* Patients: the opening words and slides keep the page margins. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-landing-patients .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-lead.hx-sc-prose-simple-lead.hx-sc-prose-simple-lead > .pb-ui-inner.pb-ui-inner {
+    padding-inline: 75px 36px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-patients .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-slideshow-tide.hx-sc-band-slideshow-tide.hx-sc-band-slideshow-tide > .pb-ui-inner.pb-ui-inner {
+    padding-inline: 0;
+  }
+
+  /* Questions: two equal columns. */
+  body .apex-page .apex-main .hx-pg-landing-get-care .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet > .pb-ui-inner.pb-ui-inner {
+    grid-column: 1 / -1;
+    justify-self: end;
+    inline-size: 40%;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-get-care .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio > .pb-3d-carousel__inner.pb-3d-carousel__inner {
+    block-size: 490px;
+    padding-inline-end: 0;
+    perspective-origin: 50% 50%;
+    mask-image: linear-gradient(90deg, transparent 3%, #000 15%, #000 85%, transparent 97%);
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-get-care .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-3d-carousel__ring.pb-3d-carousel__ring {
+    inline-size: 100%;
+    block-size: 420px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-get-care .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-3d-carousel__options.pb-3d-carousel__options {
+    inset: auto 0 0;
+    justify-content: center;
+    inline-size: auto;
+    block-size: 60px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-get-care .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-3d-carousel__options > .pb-3d-carousel__options-inner.pb-3d-carousel__options-inner {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+/* Patients: the opening words and slides keep the page margins. */
+body .apex-page .apex-main .hx-pg-landing-locations .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top .pb-layout-col__content {
+  align-content: start;
+  justify-content: flex-start;
+}

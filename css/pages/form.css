@@ -1,0 +1,93 @@
+/* cspell:ignore vvjt */
+/**
+ * @file
+ * APEX Healthcare: Form pages.
+ */
+
+/* Location facts fill their column. */
+@media (min-width: 62rem) {
+  body.hx-pg-form-appointment .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside .pb-two-columns--l3-l9 {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  body.hx-pg-form-appointment .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside .pb-two-columns--l3-l9 > [data-col] {
+    grid-column: auto;
+    inline-size: auto;
+    max-inline-size: none;
+  }
+}
+
+/* Appointment request: the emergency note is a slim banner. */
+.apex-page .apex-main .hx-pg-form-appointment .paragraphs-bundles.pb-sl-alert--standing {
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 20px;
+}
+
+.apex-page .apex-main .hx-pg-form-appointment .paragraphs-bundles.pb-sl-alert--standing > .pb-ui-inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0;
+  border: 0;
+}
+
+.apex-page .apex-main .hx-pg-form-appointment .paragraphs-bundles.pb-sl-alert--standing .pb-alert__content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 16px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+.apex-page .apex-main .hx-pg-form-appointment .paragraphs-bundles.pb-sl-alert--standing :is(h2, p) {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* News list: the heading keeps off the page edge on small screens. */
+.apex-page .apex-main .hx-pg-form-appointment .paragraphs-bundles.pb-sl-alert--standing .pb-alert__content * {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-block-size: 0;
+}
+
+/* Appointment. */
+body .apex-page .apex-main .hx-pg-form-appointment .hx-sc-features-two-columns-sticky-aside .pb-col-left .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles > .pb-simple__inner.pb-simple__inner {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+body .apex-page .apex-main .hx-pg-form-appointment .hx-sc-features-two-columns-sticky-aside :is(.pb-col-left, .pb-col-right) .pb-layout-col__content {
+  gap: 24px;
+}
+
+body .apex-page .apex-main .hx-pg-form-appointment .hx-sc-features-two-columns-sticky-aside .pb-col-left .paragraphs-bundles.paragraphs-bundles .pb-image__wrapper {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  inline-size: 100%;
+  aspect-ratio: 656 / 368;
+  border-radius: 20px;
+}
+
+body .apex-page .apex-main .hx-pg-form-appointment .hx-sc-features-two-columns-sticky-aside .pb-col-left .paragraphs-bundles.paragraphs-bundles .pb-image__wrapper svg:not(svg svg) {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 50%;
+  inline-size: 100%;
+  max-inline-size: none;
+  block-size: auto;
+  max-block-size: none;
+  translate: -50% -50%;
+}
+
+body .apex-page .apex-main .hx-pg-form-appointment .hx-sc-features-two-columns-sticky-aside .pb-col-left .paragraphs-bundles.paragraphs-bundles .pb-image__wrapper .pb-svg {
+  position: static;
+}

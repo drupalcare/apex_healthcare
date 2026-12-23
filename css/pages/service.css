@@ -1,0 +1,64 @@
+/* cspell:ignore vvjt */
+/**
+ * @file
+ * APEX Healthcare: Service and programme pages.
+ */
+
+/* Virtual care, phone: band spacing. Page-scoped rules beat the shipped .pb-sl + .pb-sl gap (0,4,0). */
+@media (max-width: 61.99rem) {
+  .hx-pg-service-virtual-care .paragraphs-bundles.pb-sl.pb-sl.hx-sc-features-two-columns-facing,
+  .hx-pg-service-virtual-care .paragraphs-bundles.pb-sl.pb-sl.hx-sc-features-two-columns-media-row,
+  .hx-pg-service-virtual-care .paragraphs-bundles.pb-sl.pb-sl.hx-sc-tabs-text-top,
+  .hx-pg-service-virtual-care .paragraphs-bundles.pb-sl.pb-sl.hx-sc-features-grid-icon-cards {
+    padding-block: 2.5rem 4.9rem;
+  }
+}
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-service-virtual-care.hx-pg-service-virtual-care .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-size: clamp(0.9375rem, 0.9143rem + 0.0952vw, 1rem);
+}
+
+.apex-page .hx-pg-service-virtual-care.hx-pg-service-virtual-care .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row h2.pb-content__title > .field--name-pb-content-title {
+  font-size: 1.75rem;
+}
+
+/* News rows: the subject is a small chip. */
+.apex-page .apex-main .hx-pg-service-virtual-care .hx-sc-hero-capsule.hx-sc-hero-capsule .pb-u-image-full > .pb-svg {
+  position: absolute;
+  inset-block: 0;
+  inset-inline: 0 16px;
+  overflow: hidden;
+  border-radius: 999px;
+}
+
+.apex-page .apex-main .hx-pg-service-virtual-care .hx-sc-hero-capsule.hx-sc-hero-capsule .pb-u-image-full > .pb-svg > svg {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 50%;
+  translate: -50% 0;
+  inline-size: auto;
+  max-inline-size: none;
+  block-size: 100%;
+}
+
+.apex-page .apex-main .hx-pg-service-virtual-care .hx-sc-band-accordion-stage.hx-sc-band-accordion-stage > .pb-ui-inner {
+  padding-inline: 0;
+}
+/* Virtual care: the first price is large. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-service-virtual-care .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-two-columns {
+    column-gap: 52px;
+  }
+}
+
+/* Virtual care: the first price is large. */
+body .apex-page .apex-main .hx-pg-service-virtual-care .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row dl > :is(dt, dd):first-of-type {
+  grid-column: 1 / -1;
+}
+
+body .apex-page .apex-main .hx-pg-service-virtual-care .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row dl > dd:first-of-type {
+  font-size: clamp(4rem, 7vw, 6rem);
+  font-weight: 700;
+  line-height: 1;
+}
