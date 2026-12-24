@@ -42,7 +42,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Healthcare is a free Drupal theme demo. The hospital, its people, prices and results are invented, and nothing here is medical advice.","robots":"index, follow"}'
+      value: '{"description":"APEX Healthcare is a free Drupal theme demo. The hospital, its people, prices and results are invented, and nothing here is medical advice."}'
   pb_content_type_body:
     -
       entity:

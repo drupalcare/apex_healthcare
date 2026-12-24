@@ -65,9 +65,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -84,9 +81,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_healthcare:healthcare-doctor-okonkwo-efab7f'
@@ -115,9 +109,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Pediatrics</p><p>Dr. Okonkwo is a pediatrician at Primary Care Eastfield, a neighborhood office where family doctors and pediatricians see all ages. He speaks English and Igbo.</p><p>Accepting new patients</p>'
@@ -206,9 +197,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<dl><dt>Specialty</dt><dd>Pediatrics</dd><dt>Place</dt><dd>Primary Care Eastfield, 8am to 6pm, Monday to Friday</dd><dt>Languages</dt><dd>English and Igbo</dd><dt>New patients</dt><dd>Accepting new patients</dd></dl>'
@@ -246,9 +234,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Bring a list of the medicines you take and the questions you want answered. Eastfield offers early appointments on Tuesdays. If you need an interpreter, call 555-0180 for free language help.</p>'
@@ -289,9 +274,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>More doctors taking new patients</h2>'
@@ -323,9 +305,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_display_bg_opacity:
             -
               value: 100
@@ -348,9 +327,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_url:
                     -
                       title: 'Amara Osei, MD, Family Medicine'
@@ -375,9 +351,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_url:
                     -
                       title: 'Daniel Reyes, MD, Cardiology'
@@ -402,9 +375,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_url:
                     -
                       title: 'Ruth Adeyemi, MD, Obstetrics and Gynecology'
@@ -419,4 +389,4 @@ default:
       value: 'Daniel Okonkwo, MD, is a pediatrician at Primary Care Eastfield. He speaks English and Igbo and is accepting new patients, with early appointments on Tuesdays.'
   field_meta_tags:
     -
-      value: '{"description":"Daniel Okonkwo, MD, is a pediatrician at Primary Care Eastfield. He speaks English and Igbo and is accepting new patients, with early appointments on Tuesdays."}'
+      value: '{"description":"Daniel Okonkwo, MD, is a pediatrician at Primary Care Eastfield. He speaks English and Igbo, takes new patients and has early appointments on Tuesdays."}'

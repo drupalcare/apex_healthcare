@@ -46,7 +46,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Healthcare: find the right care today, a doctor taking new patients, nine locations, help with bills, classes and visiting hours.","robots":"index, follow"}'
+      value: '{"description":"APEX Healthcare: find the right care today, a doctor taking new patients, nine locations, help with bills, classes and visiting hours."}'
   pb_content_type_body:
     -
       entity:
