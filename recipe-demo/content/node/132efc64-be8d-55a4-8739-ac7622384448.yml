@@ -23,7 +23,7 @@ default:
       value: 'About this design'
   created:
     -
-      value: 1797226853
+      value: 1798175411
   promote:
     -
       value: false
@@ -42,7 +42,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Healthcare is a free Drupal theme demo. The hospital, its people, prices and results are invented, and nothing here is medical advice."}'
+      value: '{"description":"APEX Healthcare is a free Drupal theme demo. The hospital, its people, prices and results are invented, and nothing here is medical advice.","robots":"noindex, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -59,6 +59,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>A sample hospital website, built to show what the APEX Healthcare theme can do. Everything on it is invented.</p>'
@@ -96,6 +99,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<h2>What this is</h2>'
@@ -121,6 +127,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_tab_section:
             -
               entity:
@@ -137,6 +146,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -153,6 +165,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -169,6 +184,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_healthcare:healthcare-care-team-bf6af0'
@@ -197,6 +215,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>The hospital, its doctors, locations, prices, stories and results are invented. Nothing on this site is an offer, and nothing here is medical advice.</p><dl><dt>Hospital</dt><dd>Invented</dd><dt>Stories</dt><dd>Marked Sample</dd></dl>'
@@ -290,6 +311,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -306,6 +330,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -322,6 +349,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_healthcare:healthcare-help-line-3d1d5a'
@@ -350,6 +380,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>The contact and appointment forms are drawn to show how the theme looks. They send nothing and keep no data. For a real question about care, call a real clinic.</p><dl><dt>Forms</dt><dd>Send nothing</dd><dt>Data</dt><dd>None kept</dd></dl>'
@@ -444,6 +477,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -460,6 +496,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -476,6 +515,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_healthcare:healthcare-library-3e4b12'
@@ -504,6 +546,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>APEX Healthcare is a free theme on Drupal.org. Flash Web Center builds Drupal sites like this one for real organizations.</p><dl><dt>Theme</dt><dd>APEX Healthcare</dd><dt>Where</dt><dd>Drupal.org</dd></dl>'
@@ -616,6 +661,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<h2>This demo in four numbers</h2>'
@@ -647,6 +695,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_grid_body:
             -
               entity:
@@ -663,6 +714,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>9</p><h3>Locations</h3><p>Hospitals, specialty centers and clinics, all invented.</p>'
@@ -688,6 +742,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>340</p><h3>Providers</h3><p>A sample figure for an invented hospital.</p>'
@@ -713,6 +770,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>128</p><h3>Taking new patients</h3><p>A sample figure, shown in the directory.</p>'
@@ -738,6 +798,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>3</p><h3>Urgent care clinics</h3><p>Riverside, Eastfield and Northgate.</p>'
@@ -778,6 +841,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Sample figures for an invented hospital.</p>'
@@ -803,6 +869,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_title:
             -
               value: 'More about the site'
@@ -831,6 +900,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_link_section_url:
                     -
                       title: 'About us'
@@ -855,6 +927,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_link_section_url:
                     -
                       title: 'Patient stories'
@@ -879,6 +954,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_link_section_url:
                     -
                       title: News
@@ -903,6 +981,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_link_section_url:
                     -
                       title: Careers
@@ -927,6 +1008,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_link_section_url:
                     -
                       title: 'Contact us'
@@ -951,6 +1035,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_link_section_url:
                     -
                       title: Quality

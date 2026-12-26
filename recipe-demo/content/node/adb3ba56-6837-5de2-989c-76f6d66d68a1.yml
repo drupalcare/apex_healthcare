@@ -22,7 +22,7 @@ default:
       value: 'How quiet nights began (Sample)'
   created:
     -
-      value: 1797226853
+      value: 1798175411
   promote:
     -
       value: false
@@ -67,7 +67,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<h3>Sample</h3><p>A night nurse listens at 3am</p><p>Joy hands over to the day team as the sun comes up.</p>'
+              value: '<h2>Sample</h2><p>A night nurse listens at 3am</p><p>Joy hands over to the day team as the sun comes up.</p>'
               format: fw_basic
           pb_content_svg_hero:
             -

@@ -28,7 +28,7 @@ default:
       value: 'Patients and visitors'
   created:
     -
-      value: 1797226853
+      value: 1798175411
   promote:
     -
       value: false
@@ -163,7 +163,7 @@ default:
                               value: below
                           pb_content_title_tag:
                             -
-                              value: h3
+                              value: h2
                           pb_display_bg_opacity:
                             -
                               value: 100
@@ -222,7 +222,7 @@ default:
                               value: below
                           pb_content_title_tag:
                             -
-                              value: h3
+                              value: h2
                           pb_display_bg_opacity:
                             -
                               value: 100
@@ -281,7 +281,7 @@ default:
                               value: below
                           pb_content_title_tag:
                             -
-                              value: h3
+                              value: h2
                           pb_display_bg_opacity:
                             -
                               value: 100
@@ -340,7 +340,7 @@ default:
                               value: below
                           pb_content_title_tag:
                             -
-                              value: h3
+                              value: h2
                           pb_display_bg_opacity:
                             -
                               value: 100
@@ -1509,12 +1509,6 @@ default:
                     -
                       value: '<h3>8am to 8pm, two visitors at a time</h3><p>One support person may stay overnight. Parking in the garage is free for visitors.</p><h3>Respiratory virus season, December 1 to March 31</h3><p>Masks are not required at the moment. If that changes we will say so here and at every entrance.</p><p><a href="/locations-and-directions">Find the building</a></p>'
                       format: fw_basic
-                  pb_content_link:
-                    -
-                      title: 'Find the building'
-                      options: {  }
-                      target_uuid: c04936a6-3a8b-5116-bc58-c6da3ee5f5c8
-                      uri: 'internal:/locations-and-directions'
                   pb_content_link_new_tab:
                     -
                       value: false

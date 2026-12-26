@@ -22,7 +22,7 @@ default:
       value: "Lena Hartwell's story (Sample)"
   created:
     -
-      value: 1797226853
+      value: 1798175411
   promote:
     -
       value: false
@@ -67,7 +67,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<h3>Sample</h3><p>The answer, written down</p><p>Lena and her mother talk with a nurse beside a window.</p>'
+              value: '<h2>Sample</h2><p>The answer, written down</p><p>Lena and her mother talk with a nurse beside a window.</p>'
               format: fw_basic
           pb_content_svg_hero:
             -

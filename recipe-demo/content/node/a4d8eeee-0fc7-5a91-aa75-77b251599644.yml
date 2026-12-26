@@ -19,7 +19,7 @@ default:
       value: 'Financial assistance and price transparency'
   created:
     -
-      value: 1797226853
+      value: 1798175411
   promote:
     -
       value: false
@@ -52,6 +52,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>We publish what things cost before you book. If the cost is the reason you are putting off a visit, tell us first.</p>'
@@ -92,6 +95,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_svg_image:
             -
               value: 'apex_healthcare:healthcare-assist-93971d'
@@ -119,6 +125,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<h2>From worry to a plan</h2>'
@@ -144,6 +153,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<ol><li>See the price<p>Look at what the visit should cost before you book it.</p></li><li>Tell us early<p>If a bill is the reason you are hesitating, say so before the visit.</p></li><li>Fill in one form<p>Applying for financial assistance takes one form.</p></li><li>Ask for help<p>Call the front desk at 555-0140 if you would like to talk it through.</p></li></ol>'
@@ -175,6 +187,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -191,6 +206,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_display_bg_opacity:
                     -
                       value: 100
@@ -213,6 +231,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#price-transparency'
@@ -236,6 +257,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#your-estimate'
@@ -259,6 +283,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#insurance'
@@ -282,6 +309,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#no-insurance'
@@ -305,6 +335,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#a-bill-that-does-not-match'
@@ -328,6 +361,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#talk-to-us'
@@ -352,6 +388,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h3 id="price-transparency">Price transparency</h3><p>We publish what things cost before you book, so you can compare and plan.</p>'
@@ -377,6 +416,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h3 id="your-estimate">Your estimate</h3><p>The estimate for your visit is sent to you before the day, so you can ask about it while there is still time.</p>'
@@ -402,6 +444,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h3 id="insurance">Insurance</h3><p>We accept most plans in the county. To ask about yours, call the front desk at 555-0140 before you book.</p>'
@@ -427,6 +472,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h3 id="no-insurance">No insurance</h3><p>A video visit is $49 without insurance. You can apply for financial assistance with one form, and you can ask before you book.</p>'
@@ -452,6 +500,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h3 id="a-bill-that-does-not-match">A bill that does not match</h3><p>Call the front desk at 555-0140 and tell us about both the estimate and the bill.</p>'
@@ -477,6 +528,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h3 id="talk-to-us">Talk to us</h3><p>Free language help is on 555-0180, so you can ask in the language you know best.</p>'
@@ -550,6 +604,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<h2>Questions about cost</h2>'
@@ -581,6 +638,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_views:
             -
               target_id: fw_faq_questions_2
@@ -607,6 +667,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Write to us, or call the front desk at 555-0140.</p>'

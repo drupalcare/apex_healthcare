@@ -1063,7 +1063,7 @@
   font-size: 1.125rem;
 }
 
-.apex-page .apex-main .paragraphs-bundles.hx-sc-band-slideshow-tide.hx-sc-band-slideshow-tide h3.pb-content__title.pb-content__title--below > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-slideshow-tide.hx-sc-band-slideshow-tide :is(h2, h3).pb-content__title.pb-content__title--below > .field--name-pb-content-title,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-callout-alert-bulletin.hx-sc-callout-alert-bulletin .pb-content__full > .field--name-pb-content-body > p:first-child,
 .apex-page .hx-pg-landing-locations.hx-pg-landing-locations .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc > .field--name-pb-content-body > p,
 .apex-page .hx-pg-landing-locations.hx-pg-landing-locations .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc > .field--name-pb-content-body > p > a,
@@ -2391,4 +2391,11 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
 body .apex-page .apex-main .hx-pg-landing-locations .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-top),
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-image-wide.hx-sc-gallery-image-wide.hx-sc-gallery-image-wide {
   clip-path: inset(0 -100vmax);
+}
+
+/* Story pages: the "Sample" label in the hero caption is an h2 (the first
+   level under the h1) and keeps the h3 size it was designed at. */
+.apex-page :is(.hx-pg-project-lena-hartwell, .hx-pg-project-quiet-hours) .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption .field--name-pb-content-body h2 {
+  font-size: var(--apex-h3-font-size);
+  line-height: calc(var(--apex-h3-line-height) * var(--apex-font-lh-adjust));
 }

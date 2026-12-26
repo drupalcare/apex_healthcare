@@ -1,15 +1,15 @@
 _meta:
   version: '1.0'
   entity_type: path_alias
-  uuid: c4cfd427-8a94-4ec9-936a-5236ddbbde97
+  uuid: d472466a-ab19-444e-8a9e-3bec616cc47b
   default_langcode: en
 default:
   path:
     -
-      value: /webform/fw_contact/confirmation
+      value: /webform/fw_contact/drafts
   alias:
     -
-      value: /form/fw-contact/confirmation
+      value: /form/fw-contact/drafts
   status:
     -
       value: true
