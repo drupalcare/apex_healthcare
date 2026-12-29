@@ -2,7 +2,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: apex_healthcare_scheme
-label: apex_healthcare_scheme
+label: 'APEX Healthcare'
 description: ''
 weight: 0
 created: 1797226984
