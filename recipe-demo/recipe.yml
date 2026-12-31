@@ -30,6 +30,104 @@ install:
 config:
   strict: true
   actions:
+    block.block.apex_healthcare_page_title:
+      setProperties:
+        visibility:
+          request_path:
+            id: request_path
+            negate: true
+            pages: |-
+              <front>
+              /about-this-design
+              /about-us
+              /billing-and-payment
+              /careers
+              /classes-and-events
+              /classes-and-events/caregiver-support-group
+              /classes-and-events/childbirth-preparation
+              /classes-and-events/living-well-with-diabetes
+              /contact
+              /financial-assistance-and-price-transparency
+              /find-a-doctor
+              /find-a-doctor/amara-osei
+              /find-a-doctor/daniel-okonkwo
+              /find-a-doctor/daniel-reyes
+              /find-a-doctor/ruth-adeyemi
+              /get-care-now
+              /health-library
+              /health-library/getting-ready-for-a-checkup
+              /health-library/helping-a-parent-choose-a-doctor
+              /health-library/questions-to-ask-about-a-new-medicine
+              /health-library/reading-your-test-results-in-myapex
+              /locations-and-directions
+              /locations/apex-medical-center
+              /locations/cancer-center
+              /locations/heart-and-vascular-center
+              /locations/urgent-care-eastfield
+              /locations/urgent-care-northgate
+              /locations/urgent-care-riverside
+              /medical-records-and-patient-portal
+              /news
+              /news/new-visitor-check-in
+              /news/quiet-hours-at-night
+              /news/winter-visiting-and-masks
+              /patient-faqs
+              /patients-and-visitors
+              /quality-and-patient-experience
+              /request-an-appointment
+              /search
+              /services-and-specialties
+              /services/heart-and-vascular
+              /services/neurology-and-stroke
+              /services/primary-care
+              /services/womens-health-and-maternity
+              /sitemap
+              /stories
+              /stories/lena-hartwell
+              /stories/marisol
+              /stories/quiet-hours
+              /user/login
+              /virtual-care
+    metatag.metatag_defaults.front:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.title: 'Drupal Healthcare Theme Demo | APEX Healthcare'
+    metatag.metatag_defaults.global:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.description: 'APEX Healthcare: an introduction to the site, its pages and how to get in touch.'
+        tags.og_image: '[site:url]themes/contrib/apex_healthcare/images/social-card.png'
+        tags.twitter_cards_image: '[site:url]themes/contrib/apex_healthcare/images/social-card.png'
+    simple_sitemap.bundle_settings.default.node.apex_announcement:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_article:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_case_study:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_event:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_faq:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_landing_page:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_location:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_person:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_service:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.pb_content:
+      simpleConfigUpdate:
+        index: false
     views.view.apex_vl_announcement:
       setProperties:
         display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'Announcement (card layout) on the APEX Healthcare site: browse the full list and open any entry to read it in full.'
